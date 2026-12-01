@@ -553405,5 +553405,1242 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "81e8167f3622",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/Rekord-w-hipotekach-Splacaja-sie-jak-zloto-9237450.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Rekord w hipotekach. Spłacają się jak złoto",
+    "body_orig": "Najnowsze dane o jakości spłat w kredytach hipotecznych znowu szokują. Zarówno w dobry, jak i zły sposób. Z każdych 100 tys. zł hipotek problemy ze spłatą dotyczą tylko… 1010 zł. Złotowe zobowiązania spłacają się fenomenalnie. We „frankach” natomiast spotkamy liczby jak z horrorów.",
+    "published": "2026-12-01T05:00:00",
+    "fetched": "2026-12-01T06:27:19.639646",
+    "title_uk": "Проблеми зі сплатою іпотек у Польщі знижуються",
+    "summary_uk": "Згідно з новими даними, проблеми зі сплатою іпотек у Польщі становлять лише €1.01 тис. на кожні €100 тис. кредиту. Це свідчить про високу якість сплат у злотих, тоді як ситуація з франками є складнішою. Такі показники можуть вплинути на ринок іпотеки в країні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Ситуація з іпотеками може вплинути на споживчий попит, що важливо враховувати при плануванні закупівель.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зниження проблем зі сплатою іпотек може позитивно вплинути на споживчі витрати, що варто врахувати при плануванні промо-акцій."
+    },
+    "tags": [
+      "FMCG",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Проблеми зі сплатою іпотек у Польщі знижуються",
+    "summary": "Згідно з новими даними, проблеми зі сплатою іпотек у Польщі становлять лише €1.01 тис. на кожні €100 тис. кредиту. Це свідчить про високу якість сплат у злотих, тоді як ситуація з франками є складнішою. Такі показники можуть вплинути на ринок іпотеки в країні.",
+    "link": "https://www.bankier.pl/wiadomosc/Rekord-w-hipotekach-Splacaja-sie-jak-zloto-9237450.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "66f22cfb34b3",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/Najwyzej-oprocentowane-lokaty-na-miesiac-grudzien-2026-r-Rok-zamykamy-z-4-na-szczycie-9237395.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Najlepsze lokaty miesięczne. Stawka sięga 4%, ale skorzystają z niej nie tylko nowi klienci",
+    "body_orig": "Kiedyś jedne z wyżej oprocentowanych lokat, obecnie – oferta zdecydowanie ustępująca depozytom na dłuższe okresy. Na lokatach miesięcznych można obecnie zyskać do 4 proc. w skali roku. Taką propozycję mają dwa banki na rynku. Plusem jest brak wymogu dotyczącego statusu klienta.",
+    "published": "2026-12-01T05:00:00",
+    "fetched": "2026-12-01T06:27:19.639656",
+    "title_uk": "Польські банки пропонують до 4% на місячні депозити",
+    "summary_uk": "Два польські банки пропонують місячні депозити з відсотковою ставкою до 4% річних. Ця пропозиція доступна для всіх клієнтів, без вимог щодо статусу. Місячні депозити поступаються за прибутковістю довгостроковим варіантам.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Високі ставки на депозити можуть зменшити споживчий попит, що вплине на обсяги продажів. Рекомендується переглянути стратегії продажів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Польські банки пропонують до 4% на місячні депозити",
+    "summary": "Два польські банки пропонують місячні депозити з відсотковою ставкою до 4% річних. Ця пропозиція доступна для всіх клієнтів, без вимог щодо статусу. Місячні депозити поступаються за прибутковістю довгостроковим варіантам.",
+    "link": "https://www.bankier.pl/wiadomosc/Najwyzej-oprocentowane-lokaty-na-miesiac-grudzien-2026-r-Rok-zamykamy-z-4-na-szczycie-9237395.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d67b93ac5a0a",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/Koniec-starych-kodow-PKD-2007-to-juz-ostatnie-tygodnie-na-zmiane-Jak-uniknac-bledow-9237407.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Koniec starych kodów PKD - to ostatnie tygodnie na zmianę. Jak uniknąć błędów?",
+    "body_orig": "Przedsiębiorcy, którzy jeszcze nie zaktualizowali swoich kodów PKD do nowej klasyfikacji, muszą zrobić to do końca roku. Maruderów czeka automatyczne przekwalifikowanie, które jednak może przynieść więcej szkody niż pożytku. Lepiej wcześniej o to zadbać i zmienić kody samodzielnie. Na co warto zwrócić uwagę?",
+    "published": "2026-12-01T05:00:00",
+    "fetched": "2026-12-01T06:27:19.639666",
+    "title_uk": "Останні тижні для оновлення кодів PKD у Польщі",
+    "summary_uk": "Підприємці в Польщі повинні оновити свої коди PKD до кінця року. Ті, хто не встигне, підлягатимуть автоматичному перекваліфікуванню, що може призвести до негативних наслідків. Рекомендується самостійно внести зміни, щоб уникнути помилок.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори в Польщі повинні перевірити свої коди PKD, щоб уникнути автоматичних змін, які можуть вплинути на бізнес-процеси.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Останні тижні для оновлення кодів PKD у Польщі",
+    "summary": "Підприємці в Польщі повинні оновити свої коди PKD до кінця року. Ті, хто не встигне, підлягатимуть автоматичному перекваліфікуванню, що може призвести до негативних наслідків. Рекомендується самостійно внести зміни, щоб уникнути помилок.",
+    "link": "https://www.bankier.pl/wiadomosc/Koniec-starych-kodow-PKD-2007-to-juz-ostatnie-tygodnie-na-zmiane-Jak-uniknac-bledow-9237407.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "707a55d3714e",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/tylko-w-300gospodarce/co-piaty-inzynier-szuka-pracy-za-granica-mlodzi-moga-powiedziec-co-polska-robi-zle",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Co piąty inżynier szuka pracy za granicą. Młodzi mogą powiedzieć, co Polska robi źle",
+    "body_orig": "Polska potrzebuje młodych talentów, aby realizować swoje ambicje gospodarcze i technologiczne. Nie wystarczy jednak wykształcić specjalistów STEM. Trzeba również wiedzieć, czego potrzebują, aby chcieli wykorzystać swoje kompetencje w kraju. A żeby się tego dowiedzieć, należy zapytać ich samych.\nPolska przygotowuje się do rozpoczęcia megainwestycji, takich jak CPK, elektrownia jądrowa w Choczewie czy rozbudowa warszawskiego metra. Potrzebni są nie tylko szeregowi pracownicy, ale również specjaliści związani ze STEM: nauką, technologią, inżynierią i matematyką. To grupa szczególnie istotna dla energetyki, cyfryzacji, przemysłu, sztucznej inteligencji i innych sektorów opartych na specjalistycznych kompetencjach.\nCzego potrzebują, by zostać w Polsce lub wrócić do kraju i tutaj rozwijać swoją karierę zawodową lub naukową? O to właśnie pytają autorzy badania realizowanego przez Forum STEM przy finansowym wsparciu Fundacji Deloitte Polska. Badacze chcą zebrać co najmniej 2 000 odpowiedzi do stycznia 2027 roku.\nKształcimy ich na polskich uczelniach, a później... eksportujemy kompetencje\nNa poziomie przedsiębiorstw polskie firmy konkurują z zagranicznymi pracodawcami o pracowników. Na poziomie państwa Polska konkuruje z innymi krajami o kapitał ludzki, potencjał naukowy oraz kompetencje niezbędne do rozwoju gospodarki. Dlatego tak ważne jest tworzenie warunków sprzyjających rozwojowi pracowników. Zagraniczne uczelnie, ośrodki badawcze i przedsiębiorstwa oferują takie możliwości.\nCzęść odpowiedzi na pytania o specjalistów STEM pojawia się już w najnowszym raporcie Manpower „Płace i trendy: nowa era inżyniera”. Ważne jest jednak zastrzeżenie, że Manpower zebrało odpowiedzi 200 specjalistów – konkretnie inżynierów. Forum STEM chce swoim badaniem objąć szerszą grupę osób związanych ze STEM i podejść do tematu od innej strony, uwzględniając również rozwój naukowy i edukacyjny.\nCo piąty inżynier uczestniczący w badaniu Manpower aktywnie poszukuje zatrudnienia w zagranicznej firmie, a 5 proc. respondentów przyjęło już taką ofertę. Głównym powodem podjęcia współpracy był brak równie atrakcyjnej propozycji ze strony polskiego pracodawcy. 9 proc. badanych inżynierów odrzuciło ofertę zagranicznego pracodawcy, a powodem była m.in. niepewność prawna i podatkowa oraz zadowolenie z dotychczasowego miejsca pracy lub projektu.\nZ perspektywy zagranicznych przedsiębiorstw atutem polskich inżynierów jest połączenie wykształcenia technicznego z umiejętnością rozwiązywania problemów. Pracodawcy cenią także znajomość języków obcych i europejskich norm oraz doświadczenie w pracy w rozproszonych zespołach. Rośnie również zainteresowanie specjalistami z kompetencjami w zakresie automatyki, robotyzacji i cyfryzacji produkcji.\nTymczasem polska gospodarka sama będzie potrzebować ludzi o takich kwalifikacjach. Jak tłumaczy Marta Szymańska, ekspertka rynku pracy z Manpower, zdobycie kompetencji właściwych dla doświadczonego inżyniera zajmuje od pięciu do dziesięciu lat. W perspektywie",
+    "published": "2026-11-30T22:57:18",
+    "fetched": "2026-12-01T06:27:23.610205",
+    "title_uk": "Кожен п'ятий інженер з Польщі шукає роботу за кордоном",
+    "summary_uk": "Польща потребує молодих спеціалістів STEM для реалізації економічних амбіцій. За даними Manpower, 20% інженерів активно шукають роботу за кордоном, а 5% вже прийняли пропозиції. Основна причина — відсутність конкурентних пропозицій від польських роботодавців. Дослідження Forum STEM планує зібрати 2000 відповідей до 2027 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори в Польщі можуть зіткнутися з дефіцитом кваліфікованих кадрів, що вплине на їхні операційні можливості. Рекомендується переглянути стратегії залучення та утримання талантів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Кожен п'ятий інженер з Польщі шукає роботу за кордоном",
+    "summary": "Польща потребує молодих спеціалістів STEM для реалізації економічних амбіцій. За даними Manpower, 20% інженерів активно шукають роботу за кордоном, а 5% вже прийняли пропозиції. Основна причина — відсутність конкурентних пропозицій від польських роботодавців. Дослідження Forum STEM планує зібрати 2000 відповідей до 2027 року.",
+    "link": "https://300gospodarka.pl/tylko-w-300gospodarce/co-piaty-inzynier-szuka-pracy-za-granica-mlodzi-moga-powiedziec-co-polska-robi-zle",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "f941d9845517",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/audyt-energetyczny-bez-placenia-z-gory-nfosigw-zmienia-pierwszy-krok-do-dotacji",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Audyt energetyczny bez płacenia z góry. NFOŚiGW zmienia pierwszy krok do dotacji",
+    "body_orig": "Żeby dostać dotację z „Czystego Powietrza”, trzeba najpierw wykonać audyt energetyczny. Problem w tym, że za usługę trzeba było wcześniej zapłacić z własnej kieszeni. Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej (NFOŚiGW) chce usunąć tę barierę. Chodzi o bon na audyt energetyczny, który ma ułatwić osobom o niższych dochodach ubieganie się o dotację z programu „Czyste Powietrze”. Dzięki finansowaniu o wartości ponad 53 mln zł będzie można przeprowadzić 36 tys. audytów w 2027 roku.\n– O skuteczności programu „Czyste Powietrze” decyduje także to, czy mieszkańca stać na pierwszy krok. Dlatego przygotowaliśmy bon na audyt energetyczny, który ułatwi drogę do cieplejszego domu i niższych rachunków. Jego zasady konsultowaliśmy z WFOŚiGW i gminami. Teraz czas, by bony sprawdziły się w codziennej pracy samorządów i przyniosły korzyści mieszkańcom – mówi zastępca prezesa NFOŚiGW Robert Gajda.\nAudyt bez wykładania własnych pieniędzy\nAudyt energetyczny w programie „Czyste Powietrze” jest obowiązkowy, ponieważ wskazuje, jakich prac potrzebuje dom i jaki zakres inwestycji należy uwzględnić we wniosku o dotację. Program przewiduje dofinansowanie jego kosztu, jednak konieczność wcześniejszego opłacenia usługi może być niekiedy barierą dla osób o niższych dochodach. Bon pozwoli wykonać audyt bez wykładania własnych pieniędzy.\nWdrażanie bonu na audyt energetyczny zostanie powierzone gminom. Gmina przeprowadzi wstępną kwalifikację mieszkańca, zleci wykonanie audytu wybranemu audytorowi, a następnie sprawdzi i odbierze dokumentację. Operator pomoże mieszkańcowi przygotować wniosek o dofinansowanie. Bon mogą realizować gminy prowadzące punkt konsultacyjno-informacyjny (PKI), które są również operatorami programu Czyste Powietrze lub zapewnią mieszkańcom pomoc operatora z innej gminy na podstawie porozumienia międzygminnego. Przystąpienie wymaga podpisania z właściwym WFOŚiGW nowego porozumienia lub aneksu do dotychczasowego porozumienia PKI.\nZa każdy prawidłowo wykonany audyt wraz z dokumentem podsumowującym audyt energetyczny (DPAE) gmina otrzyma 1 480 zł ryczałtu. NFOŚiGW za pośrednictwem WFOŚiGW przekaże gminom finansowanie w formie zaliczek lub wypłat ryczałtu. Nowe zasady przewidują także do 50 tys. zł na roczny okres prowadzenia PKI, uwzględniający obsługę bonu. Finansowanie audytów będzie rozliczane odrębnie od kosztów działalności punktu.\n36 tys. audytów w pierwszym roku\nPonad 53 mln zł na pierwszy roczny okres realizacji bonu pozwoli sfinansować 36 tys. audytów wraz z dokumentacją. Odpowiada to potrzebom wszystkich przewidywanych wnioskodawców najwyższego poziomu dofinansowania i połowy wnioskodawców poziomu podwyższonego. Rzeczywiste wykorzystanie środków będzie zależało od udziału gmin i liczby wykonanych audytów.\nBon jest przeznaczony dla osób, które wstępnie kwalifikują się do podwyższonego lub najwyższego poziomu dofinansowania i zamierzają złożyć wniosek o dotację z pomocą operatora. Budynek lub lokal mieszkalny musi znajdować się na terenie g",
+    "published": "2026-11-30T20:58:10",
+    "fetched": "2026-12-01T06:27:23.610234",
+    "title_uk": "Польща запроваджує безкоштовний енергетичний аудит для домогосподарств",
+    "summary_uk": "Народний фонд охорони навколишнього середовища Польщі запроваджує бони на енергетичний аудит для учасників програми «Чисте повітря». Це дозволить провести 36 тис. аудитів до 2027 року без попередньої оплати. Фінансування становитиме понад €11 млн.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Це може збільшити попит на енергетичні рішення та послуги, що відкриває можливості для дистриб'юторів, які працюють у цій сфері.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "інвестиції"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Польща запроваджує безкоштовний енергетичний аудит для домогосподарств",
+    "summary": "Народний фонд охорони навколишнього середовища Польщі запроваджує бони на енергетичний аудит для учасників програми «Чисте повітря». Це дозволить провести 36 тис. аудитів до 2027 року без попередньої оплати. Фінансування становитиме понад €11 млн.",
+    "link": "https://300gospodarka.pl/news/audyt-energetyczny-bez-placenia-z-gory-nfosigw-zmienia-pierwszy-krok-do-dotacji",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2ce86a8fe182",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/inflacja-miesci-sie-w-widelkach-nbp-o-przyszlosci-stop-procentowych-moze-jednak-zdecydowac-rzad",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Inflacja mieści się w widełkach NBP. O przyszłości stóp procentowych może jednak zdecydować rząd",
+    "body_orig": "Inflacja hamuje szybciej, niż przewidywali ekonomiści, a polska gospodarka rozwija się w wolniejszym tempie niż jeszcze kilka miesięcy temu. Według danych GUS inflacja konsumencka wyniosła w listopadzie 3,1 proc., natomiast PKB urósł w III kwartale o 3,5 proc. Najnowsze odczyty przemawiają za utrzymaniem stóp procentowych na dotychczasowym poziomie podczas grudniowego posiedzenia Rady Polityki Pieniężnej (RPP). Znacznie mniej zgodni są jednak ekonomiści w kwestii tego, co Rada zrobi w 2027 roku.\nListopadowa inflacja okazała się pozytywną niespodzianką dla rynku. Ekonomiści spodziewali się wzrostu cen o 3,3 proc. rok do roku, podczas gdy jeszcze w październiku inflacja wynosiła 3,5 proc. Tymczasem w ujęciu miesięcznym ceny towarów i usług konsumpcyjnych spadły o 0,2 proc.\nInflacja mieści się więc w przedziale dopuszczalnych odchyleń od celu inflacyjnego Narodowego Banku Polskiego (NBP), który wynosi 2,5 proc. z tolerancją jednego punktu procentowego w obie strony. Nie wszystkie informacje płynące z najnowszego odczytu GUS są jednak równie optymistyczne.\nTańsze paliwo ciągnie inflację w dół\nZa listopadowy spadek inflacji odpowiadają przede wszystkim ceny paliw, które w ciągu miesiąca obniżyły się aż o 7,6 proc. Choć kierowcy wciąż płacą za tankowanie więcej niż przed rokiem, skala podwyżek wyraźnie zmalała. W listopadzie paliwa były droższe o 10,1 proc. rok do roku, podczas gdy jeszcze miesiąc wcześniej różnica wynosiła 21,7 proc.\nKierowcom sprzyjały zarówno niższe ceny surowców energetycznych na światowych rynkach, jak i obowiązujący w Polsce program „Ceny Paliwa Niżej” (CPN), w ramach którego rząd obniżył stawki VAT i akcyzy na paliwa.\nGorzej wygląda sytuacja w pozostałych kategoriach. Ceny nośników energii wzrosły w listopadzie o 6,5 proc. rok do roku wobec 6,1 proc. w październiku. Skończyła się też trwająca pięć miesięcy deflacja cen żywności. Za żywność i napoje bezalkoholowe konsumenci płacili w listopadzie o 0,3 proc. więcej niż przed rokiem.\nZdaniem ekonomistów Erste Bank Polska w najbliższych miesiącach żywność będzie drożeć szybciej. Przyczynią się do tego m.in. słabsze zbiory w Polsce, wcześniejsze podwyżki cen nawozów oraz wzrost cen na światowych rynkach żywności.\nCo się dzieje z inflacją bazową?\nZ punktu widzenia RPP szczególnie interesująca jest inflacja bazowa, czyli wskaźnik wzrostu cen po wyłączeniu żywności i energii. Pozwala on ocenić, na ile podwyżki cen mają trwały charakter, niezależnie od wahań na rynkach surowców czy sezonowych zmian cen produktów spożywczych.\nEkonomiści nie dysponują jeszcze oficjalnym odczytem tego wskaźnika za listopad, a ich szacunki nieco się różnią. Erste Bank Polska ocenia, że inflacja bazowa utrzymała się na październikowym poziomie 2,9 proc. Credit Agricole i Bank Millennium szacują ją na ok. 3 proc., natomiast mBank na 3-3,1 proc.\nNa razie analitycy nie dostrzegają jednak oznak masowego przenoszenia wyższych kosztów paliw i energii na ceny pozostałych towarów i usług. Eksperci Banku Millennium ni",
+    "published": "2026-11-30T19:39:38",
+    "fetched": "2026-12-01T06:27:23.610267",
+    "title_uk": "Інфляція в Польщі знижується, але прогнози на 2027 рік неоднозначні",
+    "summary_uk": "У листопаді інфляція в Польщі склала 3,1%, що нижче прогнозів економістів. ВВП зріс на 3,5% у третьому кварталі. Зниження цін на паливо вплинуло на зменшення інфляції, проте прогнози щодо подальшого зростання цін на продукти харчування залишаються песимістичними.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Зниження цін на паливо може позитивно вплинути на витрати дистриб'юторів, але зростання цін на продукти харчування варто врахувати в планах закупівель.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зверніть увагу на можливе зростання цін на продукти харчування в найближчі місяці. Це може вплинути на стратегії закупівель та ціноутворення."
+    },
+    "tags": [
+      "ціни-сировина",
+      "FMCG",
+      "логістика"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Інфляція в Польщі знижується, але прогнози на 2027 рік неоднозначні",
+    "summary": "У листопаді інфляція в Польщі склала 3,1%, що нижче прогнозів економістів. ВВП зріс на 3,5% у третьому кварталі. Зниження цін на паливо вплинуло на зменшення інфляції, проте прогнози щодо подальшого зростання цін на продукти харчування залишаються песимістичними.",
+    "link": "https://300gospodarka.pl/news/inflacja-miesci-sie-w-widelkach-nbp-o-przyszlosci-stop-procentowych-moze-jednak-zdecydowac-rzad",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c5fa4a922f72",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/zarabiaja-na-przewozach-ale-brakuje-im-pieniedzy-w-pulapce-znalazly-sie-firmy-transportowe",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Zarabiają na przewozach, ale brakuje im pieniędzy. W pułapce znalazły się firmy transportowe",
+    "body_orig": "Polski transport drogowy powoli wychodzi z dołka. W pierwszych dziewięciu miesiącach 2026 roku przewozy ładunków wzrosły o 1,9 proc. rok do roku, ale przewoźnicy niekoniecznie odczuwają poprawę sytuacji finansowej. Jak wynika z analizy Bibby Financial Services, droższe paliwo, podwyżki opłat drogowych i zmiany w przepisach zmniejszają opłacalność części zleceń. Nawet firmy pozyskujące nowych klientów mogą mieć problemy z finansowaniem kolejnych kursów.\nBranża transportowa ma za sobą trudny okres. Według danych GUS w pierwszych trzech kwartałach 2025 roku przewozy ładunków transportem samochodowym skurczyły się aż o 11,4 proc. Obecne odbicie pozwoliło odrobić zaledwie część tych strat – wolumen przewozów jest nadal o ok. 10 proc. niższy niż w analogicznym okresie 2024 roku.\nPewne ożywienie widać też na europejskiej giełdzie transportowej TIMOCOM. W III kwartale liczba ofert ładunków wzrosła tam o 4,9 proc. rok do roku, podczas gdy liczba ofert wolnej przestrzeni ładunkowej zmniejszyła się o 2,7 proc. Te dane dotyczą jednak aktywności użytkowników konkretnej platformy, a nie całego rynku transportowego.\nPrzewoźnicy chętniej inwestują też w pojazdy. Z danych Polskiego Związku Przemysłu Motoryzacyjnego (PZPM) wynika, że od stycznia do października w Polsce zarejestrowano 29 901 nowych samochodów ciężarowych powyżej 3,5 tony, czyli o 20 proc. więcej niż przed rokiem. Trzeba jednak rozróżnić rozbudowę floty od wymiany wysłużonego taboru.\nDroższe tankowanie uszczupla marże\nO ile po stronie popytu pojawiają się oznaki poprawy, o tyle po stronie kosztów przewoźnicy mają niewiele powodów do optymizmu. Jak wynika z danych TIMOCOM, w III kwartale 2026 roku olej napędowy w Polsce był średnio o 30,1 proc. droższy niż rok wcześniej.\nZ podwyżkami mierzyli się zresztą przewoźnicy w całej Europie. Już w II kwartale średnia cena diesla w UE wynosiła 1,94 euro za litr – o 27 proc. więcej niż przed rokiem. Według autorów raportu IRU, Upply i Transport Intelligence to właśnie rosnące koszty, a nie ożywienie popytu, odpowiadały wówczas przede wszystkim za wzrost europejskich stawek przewozowych.\nW Polsce sytuację miało złagodzić wprowadzenie programu „Ceny Paliwa Niżej”. W jego ramach obniżono VAT i akcyzę oraz wprowadzono ceny maksymalne. Mimo to 3 listopada urzędowy limit ceny oleju napędowego wynosił 8,14 zł brutto za litr.\nJeśli przewoźnik odlicza cały VAT, to obniżka stawki podatku przy niezmienionej cenie netto nie zmniejsza ostatecznego kosztu tankowania. Pozwala jednak wydać mniej pieniędzy przy dystrybutorze. Problem pojawia się zwłaszcza wtedy, gdy przewoźnik aktualizuje stawki za transport np. raz w miesiącu, a w międzyczasie ceny na stacjach gwałtownie rosną.\nTa sama trasa i wyższy rachunek\nKolejnym ciosem dla branży były lutowe podwyżki opłat w systemie e-TOLL. Według Związku Pracodawców Transport i Logistyka Polska stawki wzrosły średnio o ok. 40-42 proc. Jednocześnie do sieci dróg objętych elektronicznym poborem opłat dołączyło 645 km nowych odcinków. Łą",
+    "published": "2026-11-30T17:32:35",
+    "fetched": "2026-12-01T06:27:23.610297",
+    "title_uk": "Польські транспортні компанії стикаються з фінансовими труднощами",
+    "summary_uk": "У першій половині 2026 року обсяги вантажних перевезень у Польщі зросли на 2%, але фінансова ситуація перевізників залишається складною через зростання цін на паливо та дорожні збори. У 2025 році обсяги перевезень зменшилися на 11%. Витрати на дизель у III кварталі 2026 року зросли на 30%.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Зростання витрат на транспортування може призвести до підвищення цін на товари. Розгляньте можливість перегляду контрактів з постачальниками.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зверніть увагу на можливе підвищення цін на товари через зростання витрат на транспортування. Це може вплинути на ваші KPI."
+    },
+    "tags": [
+      "логістика",
+      "ціни-сировина",
+      "дистрибуція"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Польські транспортні компанії стикаються з фінансовими труднощами",
+    "summary": "У першій половині 2026 року обсяги вантажних перевезень у Польщі зросли на 2%, але фінансова ситуація перевізників залишається складною через зростання цін на паливо та дорожні збори. У 2025 році обсяги перевезень зменшилися на 11%. Витрати на дизель у III кварталі 2026 року зросли на 30%.",
+    "link": "https://300gospodarka.pl/news/zarabiaja-na-przewozach-ale-brakuje-im-pieniedzy-w-pulapce-znalazly-sie-firmy-transportowe",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "74382f311886",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gospodarka/amerykanski-lng-plynie-do-europy-przeplacamy-azje-7356845849581728a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Amerykański LNG płynie do Europy. Przepłacamy Azję",
+    "body_orig": "Europa przyciąga większość amerykańskich dostaw LNG, ponieważ różnica między cenami gazu na obu rynkach wzrosła do najwyższego poziomu od czterech lat. Według dostępnych informacji taka sytuacja może ograniczyć liczbę ładunków kierowanych do Azji.",
+    "published": "2026-12-01T06:16:14",
+    "fetched": "2026-12-01T06:27:24.896828",
+    "title_uk": "Американський LNG переважає в Європі через високі ціни в Азії",
+    "summary_uk": "Європа отримує більшість поставок американського LNG, оскільки різниця в цінах на газ між Європою та Азією досягла найвищого рівня за чотири роки. Це може призвести до зменшення обсягів постачання в Азію.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зростання попиту на LNG в Європі може підвищити ціну на газ, що вплине на закупівлі в Польщі. Рекомендується переглянути контракти з постачальниками.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зміна цін на LNG може вплинути на витрати в категоріях, пов'язаних з енергетикою. Рекомендується переглянути стратегії закупівель та планування бюджету."
+    },
+    "tags": [
+      "логістика",
+      "ціни-сировина",
+      "імпорт"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Американський LNG переважає в Європі через високі ціни в Азії",
+    "summary": "Європа отримує більшість поставок американського LNG, оскільки різниця в цінах на газ між Європою та Азією досягла найвищого рівня за чотири роки. Це може призвести до зменшення обсягів постачання в Азію.",
+    "link": "https://www.money.pl/gospodarka/amerykanski-lng-plynie-do-europy-przeplacamy-azje-7356845849581728a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "0439fe81ecaf",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gielda/swinska-nerka-pomogla-nanogroup-kurs-akcji-polskiej-firmy-wystrzelil-7356673574586464a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Świńska nerka pomogła NanoGroup. Kurs akcji polskiej firmy wystrzelił",
+    "body_orig": "NanoGroup poinformowała o udanym przeszczepie świńskiej nerki przechowywanej w systemie NanOX. Po publikacji informacji akcje biotechnologicznej polskiej spółki drożały podczas sesji nawet o 20 proc. – informuje \"Puls Biznesu\". Technologia daje bowiem szanse na lepsze przechowywanie narządów do ratowania życia.",
+    "published": "2026-11-30T18:35:08",
+    "fetched": "2026-12-01T06:27:24.896875",
+    "title_uk": "Акції NanoGroup зросли на 20% після успішного пересадження нирки",
+    "summary_uk": "Польська компанія NanoGroup повідомила про успішний пересадження свинячої нирки, збереженої в системі NanOX. Після цього акції компанії зросли на 20% під час торгів. Технологія обіцяє покращити зберігання органів для порятунку життя.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Акції NanoGroup зросли на 20% після успішного пересадження нирки",
+    "summary": "Польська компанія NanoGroup повідомила про успішний пересадження свинячої нирки, збереженої в системі NanOX. Після цього акції компанії зросли на 20% під час торгів. Технологія обіцяє покращити зберігання органів для порятунку життя.",
+    "link": "https://www.money.pl/gielda/swinska-nerka-pomogla-nanogroup-kurs-akcji-polskiej-firmy-wystrzelil-7356673574586464a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "9d9f193f9f5e",
+    "source": "Anadolu Agency EN",
+    "source_url": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "European stocks close mixed ahead of eurozone inflation data",
+    "body_orig": "Germany’s DAX leads losses among major indexes as German inflation eases and ECB chief Lagarde warns price risks remain tilted to upside",
+    "published": "2026-11-30T18:26:04",
+    "fetched": "2026-12-01T06:27:34.940851",
+    "title_uk": "Європейські акції закрилися змішаними результатами перед даними інфляції",
+    "summary_uk": "Німецький DAX зазнав найбільших втрат серед основних індексів через зниження інфляції в Німеччині. Глава ЄЦБ Крістін Лагард попередила про ризики зростання цін. Інвестори очікують на дані про інфляцію в єврозоні, що можуть вплинути на монетарну політику.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ринок",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Європейські акції закрилися змішаними результатами перед даними інфляції",
+    "summary": "Німецький DAX зазнав найбільших втрат серед основних індексів через зниження інфляції в Німеччині. Глава ЄЦБ Крістін Лагард попередила про ризики зростання цін. Інвестори очікують на дані про інфляцію в єврозоні, що можуть вплинути на монетарну політику.",
+    "link": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b58b44a66647",
+    "source": "Anadolu Agency EN",
+    "source_url": "https://www.aa.com.tr/en/world/global-air-passenger-demand-in-october-down-for-3rd-straight-month/4143164",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Global air passenger demand in October down for 3rd straight month",
+    "body_orig": "Domestic traffic fell 3.5%, while Middle East disruptions limit international growth to 1.6%, says International Air Transport Association",
+    "published": "2026-11-30T16:32:55",
+    "fetched": "2026-12-01T06:27:34.940858",
+    "title_uk": "Попит на авіаперевезення у жовтні знизився третій місяць поспіль",
+    "summary_uk": "Попит на внутрішні авіаперевезення знизився на 4%, а міжнародний зріс лише на 2%. Причини — перебої у роботі на Близькому Сході. Міжнародна асоціація повітряного транспорту повідомила про загальне зниження попиту.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зниження попиту на авіаперевезення може ускладнити логістику для турецьких виробників, які планують експорт до інших країн. Рекомендується переглянути логістичні стратегії.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Попит на авіаперевезення у жовтні знизився третій місяць поспіль",
+    "summary": "Попит на внутрішні авіаперевезення знизився на 4%, а міжнародний зріс лише на 2%. Причини — перебої у роботі на Близькому Сході. Міжнародна асоціація повітряного транспорту повідомила про загальне зниження попиту.",
+    "link": "https://www.aa.com.tr/en/world/global-air-passenger-demand-in-october-down-for-3rd-straight-month/4143164",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ecc1827bd986",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yilin-en-hizli-artisi-goruldu/4143347",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Almanya’da ithalat fiyatlarında enerji maliyetlerinin etkisiyle 4 yılın en hızlı artışı görüldü",
+    "body_orig": "Almanya'da ithalat fiyat endeksi, Orta Doğu'daki çatışmaların tetiklediği enerji maliyetlerindeki sert tırmanışın etkisiyle ekimde yıllık bazda yüzde 12,2 artarak Kasım 2022'den bu yana en yüksek seviyesine ulaştı.",
+    "published": "2026-11-30T20:58:59",
+    "fetched": "2026-12-01T06:27:36.550290",
+    "title_uk": "В Німеччині імпортні ціни зросли на 12,2% через енергетичні витрати",
+    "summary_uk": "У жовтні 2026 року імпортний ціновий індекс у Німеччині зріс на 12% в річному вимірі, досягнувши найвищого рівня з листопада 2022 року. Причиною цього стали різкі коливання енергетичних витрат, викликані конфліктами на Близькому Сході.",
+    "what_it_means": {
+      "ua_importer": "Зростання імпортних цін в Німеччині може вплинути на вартість товарів, що постачаються в Україну. Імпортерам слід переглянути свої цінові стратегії.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "імпорт",
+      "ціни-сировина"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "В Німеччині імпортні ціни зросли на 12,2% через енергетичні витрати",
+    "summary": "У жовтні 2026 року імпортний ціновий індекс у Німеччині зріс на 12% в річному вимірі, досягнувши найвищого рівня з листопада 2022 року. Причиною цього стали різкі коливання енергетичних витрат, викликані конфліктами на Близькому Сході.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yilin-en-hizli-artisi-goruldu/4143347",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "bbbf0174222e",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-it-generation/zf-it-generation-start-up-pitch-bogdan-nicoara-fondatorul-easy-info-tech-platformei-invitatiilanunta-mirii-trimit-invitatii-digitale-aduna-confirmarile-isi-asaza-invitatii-mese-vazut-cat-complicat-23292792",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "ZF IT Generation. Start-up Pitch. Bogdan Nicoară, fondatorul Easy Info Tech şi al platformei invitatiilanunta.ro, prin care mirii trimit invitaţii digitale, adună confirmările şi îşi aşază invitaţii la mese: Am văzut cât de complicat este să organizezi o nuntă în Excel",
+    "body_orig": "Easy Info Tech, o firmă din Piteşti care dezvoltă software la co­mandă, a lansat un produs propriu: platforma invitatiilanunta.ro, pornită de la problemele pe care fondatorul le-a văzut la nunta fratelui său. Pe platformă, mirii trimit invitaţii digitale, adună confirmările şi îşi aşază invitaţii la mese, pentru o sumă fixă de 195 de lei pe eveniment. Potrivit fondatorului, platforma are 16-17 utilizatori, iar ţinta pentru 2027 este de circa 150 de utilizatori şi de 20-30 de parteneri care să o fi folosit.",
+    "published": "2026-12-01T06:00:00",
+    "fetched": "2026-12-01T06:27:38.499635",
+    "title_uk": "Easy Info Tech запускає платформу для організації весільних запрошень",
+    "summary_uk": "Компанія Easy Info Tech з Пітешті представила платформу invitatiilanunta.ro для цифрових запрошень на весілля. За фіксовану плату в 195 леїв, користувачі можуть надсилати запрошення, збирати підтвердження та організовувати розсадку гостей. Наразі платформа має 16-17 активних користувачів, з метою досягти 150 до 2027 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Easy Info Tech запускає платформу для організації весільних запрошень",
+    "summary": "Компанія Easy Info Tech з Пітешті представила платформу invitatiilanunta.ro для цифрових запрошень на весілля. За фіксовану плату в 195 леїв, користувачі можуть надсилати запрошення, збирати підтвердження та організовувати розсадку гостей. Наразі платформа має 16-17 активних користувачів, з метою досягти 150 до 2027 року.",
+    "link": "https://www.zf.ro/zf-it-generation/zf-it-generation-start-up-pitch-bogdan-nicoara-fondatorul-easy-info-tech-platformei-invitatiilanunta-mirii-trimit-invitatii-digitale-aduna-confirmarile-isi-asaza-invitatii-mese-vazut-cat-complicat-23292792",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c0c683704a64",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/eveniment/comisia-europeana-aprobat-cererea-plata-romaniei-6-mld-euro-pnrr-deficitul-bugetar-ramane-astfel-control-toate-sansele-deficitul-bugetar-romaniei-scada-acest-an-6-pib-anul-viitor-mearga-5-pib-23292769",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Comisia Europeană a aprobat cererea de plată a României de 6 mld. euro din PNRR. Deficitul bugetar rămâne astfel sub control. Aşa că sunt toate şansele ca deficitul bugetar al României să scadă în acest an la sub 6% din PIB. Şi ca anul viitor să meargă la sub 5% din PIB",
+    "body_orig": "România a primit în medie, anual, 7 miliarde de la UE, de la integrarea ei în Uniune. În jur de 80 de miliarde de euro, în total. La data aderării, în 2007, bugetul României era de 16 mld. euro.",
+    "published": "2026-11-30T22:07:00",
+    "fetched": "2026-12-01T06:27:38.499653",
+    "title_uk": "Румунія отримала €6 млрд від ЄС для контролю дефіциту бюджету",
+    "summary_uk": "Європейська комісія схвалила платіж Румунії в €6 млрд в рамках PNRR. Це допоможе знизити дефіцит бюджету країни до менше 6% від ВВП у 2026 році та до менше 5% у 2027 році. З моменту вступу в ЄС Румунія отримала близько €80 млрд.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Румунія отримала €6 млрд від ЄС для контролю дефіциту бюджету",
+    "summary": "Європейська комісія схвалила платіж Румунії в €6 млрд в рамках PNRR. Це допоможе знизити дефіцит бюджету країни до менше 6% від ВВП у 2026 році та до менше 5% у 2027 році. З моменту вступу в ЄС Румунія отримала близько €80 млрд.",
+    "link": "https://www.zf.ro/eveniment/comisia-europeana-aprobat-cererea-plata-romaniei-6-mld-euro-pnrr-deficitul-bugetar-ramane-astfel-control-toate-sansele-deficitul-bugetar-romaniei-scada-acest-an-6-pib-anul-viitor-mearga-5-pib-23292769",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a2548dfcf071",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-28-de-ani/zf-28-ani-20-ani-ue-bogdan-neacsu-presedinte-executiv-cec-bank-romania-demonstrat-recupera-distante-importante-miza-urmatorilor-ani-e-construim-economie-produce-multa-valoare-imi-doresc-banca-23292840",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "ZF 28 de ani. 20 de ani de UE. Bogdan Neacşu, preşedinte executiv, CEC Bank: România a demonstrat că poate recupera distanţe importante. Miza următorilor ani e să construim o economie care produce mai multă valoare. Îmi doresc ca banca să contribuie la dezvoltarea unor companii româneşti mai puternice, capabile să concureze pe pieţe mai mari",
+    "body_orig": "CEC Bank, bancă românească cu capital integral de stat, este astăzi a treia cea mai mai mare instituţie de credit din România după active, are cea mai extinsă reţea teritorială din ţară, dar este şi unul dintre cei mai mari angajatori din banking.",
+    "published": "2026-11-30T22:07:00",
+    "fetched": "2026-12-01T06:27:38.499663",
+    "title_uk": "CEC Bank планує зміцнити ринок компаній у Румунії",
+    "summary_uk": "CEC Bank, третя за величиною банк у Румунії, прагне підтримати розвиток місцевих компаній. Банк має найбільшу мережу відділень у країні та є одним з найбільших роботодавців у банківському секторі. Керівництво акцентує на необхідності створення економіки, що генерує більше цінності.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "CEC Bank планує зміцнити ринок компаній у Румунії",
+    "summary": "CEC Bank, третя за величиною банк у Румунії, прагне підтримати розвиток місцевих компаній. Банк має найбільшу мережу відділень у країні та є одним з найбільших роботодавців у банківському секторі. Керівництво акцентує на необхідності створення економіки, що генерує більше цінності.",
+    "link": "https://www.zf.ro/zf-28-de-ani/zf-28-ani-20-ani-ue-bogdan-neacsu-presedinte-executiv-cec-bank-romania-demonstrat-recupera-distante-importante-miza-urmatorilor-ani-e-construim-economie-produce-multa-valoare-imi-doresc-banca-23292840",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "4011ea586fc7",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/tranzactii/toamna-tranzactiilor-in-sanatate-patru-businessuri-locale-si-au-schimbat-actionarii-medima-health-dorna-medical-spitalul-oftalmologic-dr-mrini-si-royal-hospital-23292897",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Toamna tranzacţiilor în sănătate: patru businessuri locale şi-au schimbat acţionarii - Medima Health, Dorna Medical, Spitalul oftalmologic Dr. Mrini şi Royal Hospital",
+    "body_orig": "Medima Health, Dorna Medical, Spitalul oftalmologic Dr. Mrini şi Royal Hospital sunt cei patru jucători care au trecut prin schimbare de acţionariat în noiembrie 2026, fiind una dintre cele mai intense perioade de achiziţii din ultimii ani.",
+    "published": "2026-11-30T22:07:00",
+    "fetched": "2026-12-01T06:27:38.499671",
+    "title_uk": "Чотири медичні компанії в Румунії змінили акціонерів",
+    "summary_uk": "Medima Health, Dorna Medical, Spitalul oftalmologic Dr. Mrini та Royal Hospital змінили акціонерів у листопаді 2026. Це одна з найактивніших періодів у сфері медичних придбань за останні роки. Конкретні суми угод не розкриваються.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Чотири медичні компанії в Румунії змінили акціонерів",
+    "summary": "Medima Health, Dorna Medical, Spitalul oftalmologic Dr. Mrini та Royal Hospital змінили акціонерів у листопаді 2026. Це одна з найактивніших періодів у сфері медичних придбань за останні роки. Конкретні суми угод не розкриваються.",
+    "link": "https://www.zf.ro/tranzactii/toamna-tranzactiilor-in-sanatate-patru-businessuri-locale-si-au-schimbat-actionarii-medima-health-dorna-medical-spitalul-oftalmologic-dr-mrini-si-royal-hospital-23292897",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "3f05fd509708",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/retail-agrobusiness/paradoxul-big-mac-romania-e-codasa-la-salarii-dar-lider-in-europa-centrala-si-de-est-la-puterea-de-cumparare-masurata-in-sendvisuri-23292905",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Paradoxul Big Mac: România e codaşă la salarii, dar lider în Europa Centrală şi de Est la puterea de cumpărare măsurată în sendvişuri",
+    "body_orig": "Un Big Mac, produsul fanion al lanţului de restaurante fast-food McDonald’s, costă 4 dolari în România, mai puţin decât în Ungaria, Cehia sau Polonia, diferenţele de preţ fiind de 25-35%, potrivit calculelor ZF făcute pe baza datelor The Economist, citate de Visual Capitalist.",
+    "published": "2026-11-30T22:07:00",
+    "fetched": "2026-12-01T06:27:38.499679",
+    "title_uk": "Румунія лідирує в ЄС за купівельною спроможністю у Big Mac",
+    "summary_uk": "Вартість Big Mac у Румунії становить $4, що менше, ніж в Угорщині, Чехії та Польщі. Різниця в ціні досягає 35%. Це свідчить про високий рівень купівельної спроможності румунів у порівнянні з сусідніми країнами.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Ця інформація може бути корисною для аналізу цінової політики та купівельної спроможності в регіоні, що може вплинути на стратегії ціноутворення."
+    },
+    "tags": [
+      "ціни-сировина",
+      "FMCG",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Румунія лідирує в ЄС за купівельною спроможністю у Big Mac",
+    "summary": "Вартість Big Mac у Румунії становить $4, що менше, ніж в Угорщині, Чехії та Польщі. Різниця в ціні досягає 35%. Це свідчить про високий рівень купівельної спроможності румунів у порівнянні з сусідніми країнами.",
+    "link": "https://www.zf.ro/companii/retail-agrobusiness/paradoxul-big-mac-romania-e-codasa-la-salarii-dar-lider-in-europa-centrala-si-de-est-la-puterea-de-cumparare-masurata-in-sendvisuri-23292905",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b15aefa1baa8",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/mostenirea-celui-mai-vechi-manager-din-industria-romaneasca-ioan-nani-se-retrage-de-la-antibiotice-iasi-cu-investitori-ca-fratii-pavaldedeman-dupa-aproape-30-de-ani_1000002.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Moștenirea celui mai vechi manager din industria românească. Ioan Nani se retrage de la Antibiotice Iași, cu investitori ca frații Pavăl(Dedeman), după aproape 30 de ani",
+    "body_orig": "Cel mai vechi manager din industria românească își încheie activitatea pe 4 decembrie. Ioan Nani, directorul Antibiotice Iași (simbol bursier ATB) se retrage după aproape 30 de ani la conducerea companiei. În mandatul său, singura fabrica de medicamente controlată de stat a ajuns de la statutul de combinat la cel de companie listată la Bursa de Valori București, lider inclusiv în afara țării pe unele segmente de produse.",
+    "published": "2026-11-30T20:15:53",
+    "fetched": "2026-12-01T06:27:42.164048",
+    "title_uk": "Іоан Нані йде з Antibiotice Iași після 30 років на посаді",
+    "summary_uk": "Іоан Нані, директор Antibiotice Iași, завершує свою діяльність 4 грудня. Під його керівництвом компанія стала лідером на ринку лікарських засобів та вийшла на біржу. Antibiotice Iași є єдиною державною фабрикою медикаментів в Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Іоан Нані йде з Antibiotice Iași після 30 років на посаді",
+    "summary": "Іоан Нані, директор Antibiotice Iași, завершує свою діяльність 4 грудня. Під його керівництвом компанія стала лідером на ринку лікарських засобів та вийшла на біржу. Antibiotice Iași є єдиною державною фабрикою медикаментів в Румунії.",
+    "link": "https://www.economica.net/mostenirea-celui-mai-vechi-manager-din-industria-romaneasca-ioan-nani-se-retrage-de-la-antibiotice-iasi-cu-investitori-ca-fratii-pavaldedeman-dupa-aproape-30-de-ani_1000002.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "bc6681c0b8a2",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/scumpirea-nu-se-mai-opreste-pretul-mediu-spot-al-energiei-electrice-a-crescut-si-in-noiembrie-in-romania-si-a-ajuns-la-aproape-1-400-de-lei-mwh-pretul-este-mai-mult-decat-dublu-fata-de-cel-din-vara_1000527.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Scumpirea nu se mai oprește. Prețul mediu spot al energiei electrice a crescut și în noiembrie în România și a ajuns la aproape 1.400 de lei/MWh. Prețul este mai mult decât dublu față de cel din vară",
+    "body_orig": "Prețul energiei din piața spot de la București a crescut și în noiembrie față de luna precedentă, cu peste 8%, în pofida reintrării în producție a celor două unități nucleare de la Cernavodă și a unui vânt destul de bun. Prețul tot crește din vară încoace și este mai mult decât dublu față de cel de acum patru luni.",
+    "published": "2026-11-30T20:15:34",
+    "fetched": "2026-12-01T06:27:42.164058",
+    "title_uk": "Ціни на електроенергію в Румунії знову зросли",
+    "summary_uk": "У листопаді середня ціна електроенергії на ринку Румунії зросла на понад 8% до майже 1.400 леїв за МВт·год. Це більше ніж удвічі вищий показник порівняно з літом. Підвищення відбулося незважаючи на відновлення роботи двох ядерних блоків та сприятливі погодні умови.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Ціни на електроенергію в Румунії знову зросли",
+    "summary": "У листопаді середня ціна електроенергії на ринку Румунії зросла на понад 8% до майже 1.400 леїв за МВт·год. Це більше ніж удвічі вищий показник порівняно з літом. Підвищення відбулося незважаючи на відновлення роботи двох ядерних блоків та сприятливі погодні умови.",
+    "link": "https://www.economica.net/scumpirea-nu-se-mai-opreste-pretul-mediu-spot-al-energiei-electrice-a-crescut-si-in-noiembrie-in-romania-si-a-ajuns-la-aproape-1-400-de-lei-mwh-pretul-este-mai-mult-decat-dublu-fata-de-cel-din-vara_1000527.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ca8c2858c41e",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/masina-de-facut-bani-a-afi-cati-bani-produce-cel-mai-mare-mall-din-bucuresti-din-chirii_1000520.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Mașina de făcut bani a AFI: Câți bani produce cel mai mare mall din București din chirii",
+    "body_orig": "Mallul AFI din Cotroceni a câștigat aproape 50 de milioane de euro în valoare, arată cele mai recente datele financiare ale dezvoltatorului. Mallul a generat anul acesta venituri mai mari din chirii față de 2025.",
+    "published": "2026-11-30T20:14:12",
+    "fetched": "2026-12-01T06:27:42.164072",
+    "title_uk": "Mall AFI в Бухаресті заробляє €50 млн на рік з оренди",
+    "summary_uk": "Молл AFI в Котроцені отримав прибуток близько €50 млн за останній рік. Це на більше, ніж у 2025 році. Дані свідчать про зростання доходів від оренди, що підтверджує стабільність торгової нерухомості в регіоні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Mall AFI в Бухаресті заробляє €50 млн на рік з оренди",
+    "summary": "Молл AFI в Котроцені отримав прибуток близько €50 млн за останній рік. Це на більше, ніж у 2025 році. Дані свідчать про зростання доходів від оренди, що підтверджує стабільність торгової нерухомості в регіоні.",
+    "link": "https://www.economica.net/masina-de-facut-bani-a-afi-cati-bani-produce-cel-mai-mare-mall-din-bucuresti-din-chirii_1000520.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "88d679173cad",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/ministrul-finantelor-nazare-anunt-de-la-lansarea-unei-noi-banci-cooperarea-cu-luxemburgul-poate-contribui-semnificativ-la-constructia-noului-model-de-crestere-economica_1000592.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Ministrul Finanțelor, Nazare, anunț de la lansarea unei noi bănci: Cooperarea cu Luxemburgul poate contribui semnificativ la construcția noului model de creştere economică",
+    "body_orig": "Alexandru Nazare, ministrul finanțelor, a arătat că România are de câștigat din colaborarea cu Luxemburg, mai ales în ceea ce privește dezvoltarea pieței de capital. Ministrul român a făcut declarația în contextul în care a mers în Luxemburg pentru a marca aderarea României, ca fondator, la noua Bancă pentru Apărare, Securitate și Reziliență",
+    "published": "2026-11-30T19:16:47",
+    "fetched": "2026-12-01T06:27:42.164080",
+    "title_uk": "Румунія співпрацюватиме з Люксембургом у розвитку ринку капіталу",
+    "summary_uk": "Міністр фінансів Румунії Олександру Назаре оголосив про співпрацю з Люксембургом для розвитку ринку капіталу. Це сталося під час його візиту до Люксембургу, де Румунія стала співзасновником нової Банки для Оборони, Безпеки та Стійкості. Співпраця має потенціал для суттєвого впливу на економічне зростання Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Румунія співпрацюватиме з Люксембургом у розвитку ринку капіталу",
+    "summary": "Міністр фінансів Румунії Олександру Назаре оголосив про співпрацю з Люксембургом для розвитку ринку капіталу. Це сталося під час його візиту до Люксембургу, де Румунія стала співзасновником нової Банки для Оборони, Безпеки та Стійкості. Співпраця має потенціал для суттєвого впливу на економічне зростання Румунії.",
+    "link": "https://www.economica.net/ministrul-finantelor-nazare-anunt-de-la-lansarea-unei-noi-banci-cooperarea-cu-luxemburgul-poate-contribui-semnificativ-la-constructia-noului-model-de-crestere-economica_1000592.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "9837314ed3a9",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/document-masuri-in-premiera-pentru-bursa-de-la-bucuresti-cum-vrea-asf-sa-creasca-piata-de-capital_1000579.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "DOCUMENT Măsuri în premieră pentru Bursa de la București. Cum vrea ASF să crească  piața de capital",
+    "body_orig": "Autoritatea de Supraveghere Financiară (ASF) lucrează la elaborarea unei noi strategii de dezvoltare a pieței de capital din România, pentru perioada 2027-2030, care va fi finalizată în primele luni ale anului viitor, arată Gabriel Avrămescu, prim-vicepreședinte al ASF.",
+    "published": "2026-11-30T18:21:22",
+    "fetched": "2026-12-01T06:27:42.164087",
+    "title_uk": "ASF розробляє нову стратегію для ринку капіталу Румунії до 2030",
+    "summary_uk": "Авторитет фінансового нагляду Румунії (ASF) працює над стратегією розвитку ринку капіталу на 2027-2030 роки. Завершення документа заплановане на перші місяці 2024 року. Це може вплинути на інвестиційний клімат в країні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "ASF розробляє нову стратегію для ринку капіталу Румунії до 2030",
+    "summary": "Авторитет фінансового нагляду Румунії (ASF) працює над стратегією розвитку ринку капіталу на 2027-2030 роки. Завершення документа заплановане на перші місяці 2024 року. Це може вплинути на інвестиційний клімат в країні.",
+    "link": "https://www.economica.net/document-masuri-in-premiera-pentru-bursa-de-la-bucuresti-cum-vrea-asf-sa-creasca-piata-de-capital_1000579.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "84763eb69563",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/12-persoane-arestate-de-diicot-pentru-contrabanda-cu-tigarete_1000576.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "12 persoane arestate de DIICOT pentru contrabandă cu ţigarete",
+    "body_orig": "Membrii unui grup infracţional specializat în contrabandă cu ţigarete au fost prinşi în flagrant, au fost reţinuţi şi apoi arestaţi preventiv, iar peste 9 milioane de ţigarete au fost indisponibilizate, informează, luni, Direcţia de Investigare a Infracţinilor de Criminalitate Organizată şi Terorism (DIICOT).",
+    "published": "2026-11-30T17:16:47",
+    "fetched": "2026-12-01T06:27:42.164094",
+    "title_uk": "У Румунії затримали 12 осіб за контрабанду сигарет",
+    "summary_uk": "Правоохоронці затримали 12 членів злочинного угруповання, яке спеціалізувалося на контрабанді сигарет. Під час операції було вилучено понад 9 мільйонів сигарет. Арешти відбулися в рамках розслідування, яке проводить DIICOT.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "митниця",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "У Румунії затримали 12 осіб за контрабанду сигарет",
+    "summary": "Правоохоронці затримали 12 членів злочинного угруповання, яке спеціалізувалося на контрабанді сигарет. Під час операції було вилучено понад 9 мільйонів сигарет. Арешти відбулися в рамках розслідування, яке проводить DIICOT.",
+    "link": "https://www.economica.net/12-persoane-arestate-de-diicot-pentru-contrabanda-cu-tigarete_1000576.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a7a2a092a7aa",
+    "source": "Sifted (FT-backed)",
+    "source_url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+    "market": "eu",
+    "source_lang": "en",
+    "niche": "tech",
+    "title_orig": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
+    "body_orig": "",
+    "published": "2026-12-01T05:01:46",
+    "fetched": "2026-12-01T06:27:18.739065",
+    "title_uk": "Reonic залучила €40 млн для розвитку зеленої енергетики з AI",
+    "summary_uk": "Компанія Reonic оголосила про успішне завершення раунду фінансування Series B, залучивши €40 млн. Кошти будуть спрямовані на розширення використання штучного інтелекту в зеленій енергетиці. Інвестори включають як приватні, так і інституційні фонди. Цей раунд фінансування підкреслює зростаючий інтерес до технологій, що сприяють сталому розвитку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи",
+      "зелена-енергетика"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Reonic залучила €40 млн для розвитку зеленої енергетики з AI",
+    "summary": "Компанія Reonic оголосила про успішне завершення раунду фінансування Series B, залучивши €40 млн. Кошти будуть спрямовані на розширення використання штучного інтелекту в зеленій енергетиці. Інвестори включають як приватні, так і інституційні фонди. Цей раунд фінансування підкреслює зростаючий інтерес до технологій, що сприяють сталому розвитку.",
+    "link": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "469521e7b24a",
+    "source": "Sifted (FT-backed)",
+    "source_url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+    "market": "eu",
+    "source_lang": "en",
+    "niche": "tech",
+    "title_orig": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
+    "body_orig": "",
+    "published": "2026-12-01T05:00:31",
+    "fetched": "2026-12-01T06:27:18.739079",
+    "title_uk": "Atomico, Plural та Thomas Wolf інвестують $40 млн у Sunrise Robotics",
+    "summary_uk": "Sunrise Robotics залучила $40 млн у раунді фінансування, який очолили Atomico, Plural та Thomas Wolf. Кошти підуть на розвиток технологій автоматизації для робототехніки. Це інвестиція в інноваційний сектор, що зростає в Європі.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Atomico, Plural та Thomas Wolf інвестують $40 млн у Sunrise Robotics",
+    "summary": "Sunrise Robotics залучила $40 млн у раунді фінансування, який очолили Atomico, Plural та Thomas Wolf. Кошти підуть на розвиток технологій автоматизації для робототехніки. Це інвестиція в інноваційний сектор, що зростає в Європі.",
+    "link": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "203f9cf5ab5b",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/pdv-dlya-fop-z-2028-roku-ta-podatki-na-kriptu-shho-vze-uxvalili-a-de-gotujetsya-syurpriz-9gw6g2",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "ПДВ для ФОП з 2028 року та податки на крипту: що вже ухвалили, а де готується сюрприз",
+    "body_orig": "Під кінець року українські підприємці отримали цілу низку податкових ініціатив — від обов’язкового ПДВ для спрощенців до нових правил оподаткування криптовалюти. Про те, які зміни вже вийшли на фінішну пряму, а які поки що залишаються лише проєктами та як саме вони вплинуть на маржинальність бізнесу, розповіли на YouTube-каналі «Позитивний бухгалтер».",
+    "published": "2026-12-01T06:00:00",
+    "fetched": "2026-12-01T06:27:29.720642",
+    "title_uk": "ПДВ для ФОП з 2028 року та нові податки на криптовалюту",
+    "summary_uk": "В Україні ухвалено ряд податкових ініціатив, включаючи обов’язковий ПДВ для ФОП з 2028 року та нові правила оподаткування криптовалюти. Ці зміни можуть суттєво вплинути на маржинальність бізнесу. Обговорення відбулося на YouTube-каналі «Позитивний бухгалтер».",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зміни в оподаткуванні можуть вплинути на формування цінової політики та маржинальність товарів, тому варто переглянути стратегії управління категоріями."
+    },
+    "tags": [
+      "регуляція",
+      "податки"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "ПДВ для ФОП з 2028 року та нові податки на криптовалюту",
+    "summary": "В Україні ухвалено ряд податкових ініціатив, включаючи обов’язковий ПДВ для ФОП з 2028 року та нові правила оподаткування криптовалюти. Ці зміни можуть суттєво вплинути на маржинальність бізнесу. Обговорення відбулося на YouTube-каналі «Позитивний бухгалтер».",
+    "link": "https://speka.ua/business/pdv-dlya-fop-z-2028-roku-ta-podatki-na-kriptu-shho-vze-uxvalili-a-de-gotujetsya-syurpriz-9gw6g2",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "0a1a9b2b382a",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/samsung-predstavit-svogo-persogo-lyudinopodibnogo-robota-na-ces-2027-shho-vin-umitime-938jqq",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Samsung представить свого першого людиноподібного робота на CES 2027: що він умітиме",
+    "body_orig": "Samsung готується показати свого першого гуманоїдного робота на виставці CES 2027, яка відбудеться в січні в Лас-Вегасі. Компанія робить ставку не на ефектні трюки, а на здатність робота виконувати складні завдання руками – зокрема, працювати з предметами на виробництві.",
+    "published": "2026-12-01T05:39:00",
+    "fetched": "2026-12-01T06:27:29.720652",
+    "title_uk": "Samsung представить гуманоїдного робота на CES 2027",
+    "summary_uk": "Samsung анонсувала показ свого першого гуманоїдного робота на CES 2027 у Лас-Вегасі. Робот зможе виконувати складні завдання руками, зокрема на виробництві. Це свідчить про новий підхід компанії до автоматизації процесів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Samsung представить гуманоїдного робота на CES 2027",
+    "summary": "Samsung анонсувала показ свого першого гуманоїдного робота на CES 2027 у Лас-Вегасі. Робот зможе виконувати складні завдання руками, зокрема на виробництві. Це свідчить про новий підхід компанії до автоматизації процесів.",
+    "link": "https://speka.ua/news/samsung-predstavit-svogo-persogo-lyudinopodibnogo-robota-na-ces-2027-shho-vin-umitime-938jqq",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "437195d73347",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/si-postaviv-pid-sumniv-bezpeku-novogo-standartu-sifruvannya-anthropic-vidkladaje-nastupnu-model-vz8lng",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "ШІ поставив під сумнів безпеку нового стандарту шифрування: Anthropic відкладає наступну модель",
+    "body_orig": "Компанія Anthropic, розробник чатбота Claude, виявила алгоритм, здатний зламати один із сучасних стандартів постквантового шифрування. Про це повідомляє The Guardian із посиланням на власні джерела. Відкриття може вплинути на безпеку хмарних сервісів, VPN і месенджерів, які використовують цей стандарт.",
+    "published": "2026-12-01T04:30:00",
+    "fetched": "2026-12-01T06:27:29.720669",
+    "title_uk": "Anthropic відкладає модель через загрозу шифрування",
+    "summary_uk": "Компанія Anthropic виявила алгоритм, що може зламати постквантове шифрування. Це відкриття загрожує безпеці хмарних сервісів, VPN і месенджерів. Anthropic вирішила відкласти випуск нової моделі чатбота Claude.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Anthropic відкладає модель через загрозу шифрування",
+    "summary": "Компанія Anthropic виявила алгоритм, що може зламати постквантове шифрування. Це відкриття загрожує безпеці хмарних сервісів, VPN і месенджерів. Anthropic вирішила відкласти випуск нової моделі чатбота Claude.",
+    "link": "https://speka.ua/news/si-postaviv-pid-sumniv-bezpeku-novogo-standartu-sifruvannya-anthropic-vidkladaje-nastupnu-model-vz8lng",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6bb5cd05657b",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "As Petsense shutters some stores, Pet Supplies Plus takes over",
+    "body_orig": "The retailer is converting nine former Petsense stores into its own brand and eyeing more opportunities as its rival closes 75 locations.",
+    "published": "2026-11-30T18:02:00",
+    "fetched": "2026-12-01T06:27:55.464463",
+    "title_uk": "Pet Supplies Plus відкриває нові магазини на місці закритих Petsense",
+    "summary_uk": "Pet Supplies Plus перетворює дев'ять колишніх магазинів Petsense на свої. Це відбувається на фоні закриття 75 магазинів Petsense. Компанія розглядає додаткові можливості для розширення.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Можливість для категорійних менеджерів врахувати нові конкурентні пропозиції від Pet Supplies Plus в сегменті товарів для домашніх тварин."
+    },
+    "tags": [
+      "ритейл",
+      "дистрибуція"
+    ],
+    "impact_score": 1,
+    "category": "deal",
+    "title": "Pet Supplies Plus відкриває нові магазини на місці закритих Petsense",
+    "summary": "Pet Supplies Plus перетворює дев'ять колишніх магазинів Petsense на свої. Це відбувається на фоні закриття 75 магазинів Petsense. Компанія розглядає додаткові можливості для розширення.",
+    "link": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "17dbe2502e43",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/bjs-wholesale-club-launches-sku-reset/875886/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "BJ’s launches first wave of SKU reset",
+    "body_orig": "The retailer is removing redundant stock while also reallocating space to &ldquo;create room for innovation,&rdquo; according to CEO Bob Eddy.&nbsp;",
+    "published": "2026-11-30T17:18:00",
+    "fetched": "2026-12-01T06:27:55.464477",
+    "title_uk": "BJ’s запускає першу хвилю оновлення асортименту",
+    "summary_uk": "Роздрібна мережа BJ’s почала видаляти зайві товари з асортименту. Генеральний директор Боб Едді зазначив, що це дозволить звільнити місце для новинок. Про конкретні цифри не повідомляється.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Оновлення асортименту може вплинути на конкурентоспроможність BJ’s. Слідкуйте за новими продуктами, які можуть з'явитися на полицях."
+    },
+    "tags": [
+      "ритейл",
+      "категорійний-менеджмент"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "BJ’s запускає першу хвилю оновлення асортименту",
+    "summary": "Роздрібна мережа BJ’s почала видаляти зайві товари з асортименту. Генеральний директор Боб Едді зазначив, що це дозволить звільнити місце для новинок. Про конкретні цифри не повідомляється.",
+    "link": "https://www.retaildive.com/news/bjs-wholesale-club-launches-sku-reset/875886/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a52db82e57b5",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "As shoppers cut spending, they’re holding onto beauty",
+    "body_orig": "More than a third of respondents said beauty was one of their top three categories to protect as spending power diminishes, according to Kearney.",
+    "published": "2026-11-30T16:29:00",
+    "fetched": "2026-12-01T06:27:55.464494",
+    "title_uk": "Споживачі зберігають витрати на косметику під час економії",
+    "summary_uk": "Більше третини опитаних вважають косметику однією з трьох пріоритетних категорій для захисту. Це показує дослідження Kearney на фоні зменшення купівельної спроможності. Споживачі готові скорочувати витрати в інших сферах, але не на продуктах краси.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зверніть увагу на категорію косметики — споживачі готові витрачати на неї навіть під час економії. Це може вплинути на стратегії закупівель та промо-акції."
+    },
+    "tags": [
+      "ритейл",
+      "FMCG"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Споживачі зберігають витрати на косметику під час економії",
+    "summary": "Більше третини опитаних вважають косметику однією з трьох пріоритетних категорій для захисту. Це показує дослідження Kearney на фоні зменшення купівельної спроможності. Споживачі готові скорочувати витрати в інших сферах, але не на продуктах краси.",
+    "link": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
