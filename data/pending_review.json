@@ -567987,5 +567987,329 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "810e1e3fa3bb",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gielda/amerykanie-zarzucaja-kazachskiemu-miliarderowi-gigantyczne-oszustwo-jego-firma-dziala-tez-w-polsce-7358359881832832a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Amerykanie zarzucają kazachskiemu miliarderowi gigantyczne oszustwo. Jego firma działa też w Polsce",
+    "body_orig": "Amerykański nadzór finansowy pozwał Timura Turłowa i jego Freedom Holding. Według regulatora grupa ukrywała zobowiązania wobec klientów, których wartość sięgnęła blisko 4 mld dolarów. W pozwie pojawia się marka Freedom24, znana także polskim inwestorom. Spółka odpiera zarzuty.",
+    "published": "2026-12-05T14:00:46",
+    "fetched": "2026-12-05T22:36:16.370934",
+    "title_uk": "Американський регулятор звинуватив казахського мільярдера в шахрайстві",
+    "summary_uk": "Американський фінансовий нагляд подав позов проти Тимура Турлова та його компанії Freedom Holding. Регулятор стверджує, що група приховала зобов'язання перед клієнтами на суму близько $4 млрд. У позові згадується також бренд Freedom24, відомий польським інвесторам. Компанія заперечує всі звинувачення.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Польські дистриб'ютори, які працюють з Freedom24, повинні бути обережними, оскільки це може вплинути на довіру інвесторів та клієнтів до бренду.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "інвестиції"
+    ],
+    "impact_score": 1,
+    "category": "warning",
+    "title": "Американський регулятор звинуватив казахського мільярдера в шахрайстві",
+    "summary": "Американський фінансовий нагляд подав позов проти Тимура Турлова та його компанії Freedom Holding. Регулятор стверджує, що група приховала зобов'язання перед клієнтами на суму близько $4 млрд. У позові згадується також бренд Freedom24, відомий польським інвесторам. Компанія заперечує всі звинувачення.",
+    "link": "https://www.money.pl/gielda/amerykanie-zarzucaja-kazachskiemu-miliarderowi-gigantyczne-oszustwo-jego-firma-dziala-tez-w-polsce-7358359881832832a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "96a282c1b2f4",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turkiye-arap-devletleri-arasindaki-ekonomik-isbirligi-konusuldu/4149204",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "2. Palandöken Ekonomi Forumu'nda Türkiye-Arap devletleri arasındaki ekonomik işbirliği konuşuldu",
+    "body_orig": "Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu kapsamında, Türkiye ile Arap Devletleri Ligi üyesi ülkeler arasındaki ekonomik ilişkilerin yatırım, finans, enerji, tarım, teknoloji ve lojistik alanlarında geliştirilmesi ele alındı.",
+    "published": "2026-12-05T20:43:29",
+    "fetched": "2026-12-05T22:36:37.423747",
+    "title_uk": "Обговорено економічну співпрацю Туреччини та арабських держав",
+    "summary_uk": "На 2-му Palandöken Ekonomi Forum у Ерзурумі обговорювали розвиток економічних зв'язків між Туреччиною та країнами Ліги арабських держав. Основні сфери співпраці: інвестиції, фінанси, енергетика, сільське господарство, технології та логістика.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це можливість для турецьких виробників знайти нові ринки в арабських країнах. Рекомендується дослідити інвестиційні можливості в зазначених сферах.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "логістика",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Обговорено економічну співпрацю Туреччини та арабських держав",
+    "summary": "На 2-му Palandöken Ekonomi Forum у Ерзурумі обговорювали розвиток економічних зв'язків між Туреччиною та країнами Ліги арабських держав. Основні сфери співпраці: інвестиції, фінанси, енергетика, сільське господарство, технології та логістика.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turkiye-arap-devletleri-arasindaki-ekonomik-isbirligi-konusuldu/4149204",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c8498e77b0d7",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/tudor-ungurean-ceo-ul-grupului-iulius-viitorul-oraselor-din-romania-va-depinde-tot-mai-mult-de-capacitatea-de-a-transforma-zonele-subutilizate-in-locuri-care-genereaza-valoare-economica-23293455",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Tudor Ungurean, CEO-ul grupului Iulius: „Viitorul oraşelor din România va depinde tot mai mult de capacitatea de a transforma zonele subutilizate în locuri care generează valoare economică”",
+    "body_orig": "Readucerea la viaţă a zonelor mai puţin exploatate este strategia pe care mizează grupul imobiliar Iulius, creat de omul de afaceri Iulian Dascălu. Acesta este şi modelul pe baza căruia s-a dezvoltat portofoliul de real estate al Iulius până acum.",
+    "published": "2026-12-05T19:31:00",
+    "fetched": "2026-12-05T22:36:39.544103",
+    "title_uk": "Iulius планує перетворення підutilізованих зон у Румунії",
+    "summary_uk": "Група Iulius, заснована Іуліаном Дascăлу, зосереджується на відновленні маловикористовуваних територій для створення економічної цінності. Це стратегія, що визначає їхній розвиток у сфері нерухомості.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Iulius планує перетворення підutilізованих зон у Румунії",
+    "summary": "Група Iulius, заснована Іуліаном Дascăлу, зосереджується на відновленні маловикористовуваних територій для створення економічної цінності. Це стратегія, що визначає їхній розвиток у сфері нерухомості.",
+    "link": "https://www.zf.ro/companii/tudor-ungurean-ceo-ul-grupului-iulius-viitorul-oraselor-din-romania-va-depinde-tot-mai-mult-de-capacitatea-de-a-transforma-zonele-subutilizate-in-locuri-care-genereaza-valoare-economica-23293455",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b1dcb5ecde6b",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/banci-si-asigurari/de-la-falimente-si-pierderi-de-miliarde-la-profituri-si-triplare-a-subscrierilor-cum-si-a-schimbat-fata-piata-asigurarilor-in-ultimul-deceniu-23293456",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "De la falimente şi pierderi de miliarde la profituri şi triplare a subscrierilor. Cum şi-a schimbat faţa piaţa asigurărilor în ultimul deceniu",
+    "body_orig": "Piaţa asigurărilor din România a trecut printr-o transformare importantă în ultimul deceniu, volumul pri­melor brute subscrise a crescut de la 7,8 mld. lei în anul 2015 la 25,8 mld. lei în anul 2025, în timp ce industria a ieşit din perioada pierderilor şi a ajuns la profituri nete de peste un miliard de lei pe an.",
+    "published": "2026-12-05T18:41:00",
+    "fetched": "2026-12-05T22:36:39.544114",
+    "title_uk": "Ринок страхування Румунії: зростання до €5.2 млрд за 10 років",
+    "summary_uk": "За останнє десятиліття обсяг страхових премій у Румунії зріс з €1.6 млрд у 2015 до €5.2 млрд у 2025. Індустрія вийшла з періоду збитків, досягнувши чистого прибутку понад €0.2 млрд на рік. Цей розвиток свідчить про стабілізацію та зростання ринку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ринок"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Ринок страхування Румунії: зростання до €5.2 млрд за 10 років",
+    "summary": "За останнє десятиліття обсяг страхових премій у Румунії зріс з €1.6 млрд у 2015 до €5.2 млрд у 2025. Індустрія вийшла з періоду збитків, досягнувши чистого прибутку понад €0.2 млрд на рік. Цей розвиток свідчить про стабілізацію та зростання ринку.",
+    "link": "https://www.zf.ro/banci-si-asigurari/de-la-falimente-si-pierderi-de-miliarde-la-profituri-si-triplare-a-subscrierilor-cum-si-a-schimbat-fata-piata-asigurarilor-in-ultimul-deceniu-23293456",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d754f5baa15f",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/retail-agrobusiness/reportaj-fabrica-masini-spalat-grupului-beko-dambovita-750-angajati-lucreaza-cot-cot-peste-200-roboti-produce-electrocasnice-ajung-50-tari-lume-pana-acum-grupul-turc-investit-174-mil-euro-fabrica-23294196",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Reportaj. În fabrica de maşini de spălat a grupului Beko din Dâmboviţa, 750 de angajaţi lucrează cot la cot cu peste 200 de roboţi pentru a produce electrocasnice care ajung în 50 de ţări din lume. Până acum, grupul turc a investit 174 mil. euro în fabrica de la Ulmi, Dâmboviţa, din care circa 140 mil. euro iniţial",
+    "body_orig": "De comuna Ulmi din judeţul Dâmboviţa, aflată la apro­ximativ 100 de kilometri de Bucureşti, nu a auzit multă lume. La prima vedere, loca­litatea cu o popu­laţie de puţin peste 5.000 de oameni nu are prea multe de oferit. Şi totuşi, a reuşit să atragă atenţia grupului turc Beko, unul dintre cei mai mari producători de electrocasnice din lume, care are în portofoliu mărci precum Arctic, Beko, Whirlpool, Indesit şi Hotpoint.",
+    "published": "2026-12-05T17:06:00",
+    "fetched": "2026-12-05T22:36:39.544146",
+    "title_uk": "Beko інвестує €174 млн у виробництво побутової техніки в Румунії",
+    "summary_uk": "Група Beko відкрила фабрику в Ульмі, Румунія, де працюють 750 співробітників і 200 роботів. Інвестиції в завод склали €174 млн, з яких €140 млн — початкові витрати. Продукція експортується в 50 країн світу.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Це можливість для турецьких виробників розширити присутність на ринку Європи, враховуючи зростаючий попит на побутову техніку.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво",
+      "експорт"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Beko інвестує €174 млн у виробництво побутової техніки в Румунії",
+    "summary": "Група Beko відкрила фабрику в Ульмі, Румунія, де працюють 750 співробітників і 200 роботів. Інвестиції в завод склали €174 млн, з яких €140 млн — початкові витрати. Продукція експортується в 50 країн світу.",
+    "link": "https://www.zf.ro/companii/retail-agrobusiness/reportaj-fabrica-masini-spalat-grupului-beko-dambovita-750-angajati-lucreaza-cot-cot-peste-200-roboti-produce-electrocasnice-ajung-50-tari-lume-pana-acum-grupul-turc-investit-174-mil-euro-fabrica-23294196",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c70e48b4cc05",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/apartamente-imobiliare-preturi_1002029.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Paradoxul pieței imobiliare la final de 2026: Proprietarii țin cu dinții de preț, dar așteaptă și trei luni să vândă un apartament. Ce se întâmplă în marile orașe",
+    "body_orig": "Proprietarii și dezvoltatorii din două mari orașe găsesc mai greu cumpărători toamna asta decât anul trecut. Cu toate acestea, prețurile din aceste orașe au crescut în ultimul an.",
+    "published": "2026-12-05T20:00:19",
+    "fetched": "2026-12-05T22:36:41.786288",
+    "title_uk": "Ціни на нерухомість зростають, але продажі сповільнюються",
+    "summary_uk": "У Румунії власники та забудовники стикаються з труднощами у продажу квартир. Незважаючи на те, що ціни зросли за рік, покупців стало менше. У великих містах продажі затягуються до трьох місяців.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ціни-сировина",
+      "інвестиції",
+      "ринок"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Ціни на нерухомість зростають, але продажі сповільнюються",
+    "summary": "У Румунії власники та забудовники стикаються з труднощами у продажу квартир. Незважаючи на те, що ціни зросли за рік, покупців стало менше. У великих містах продажі затягуються до трьох місяців.",
+    "link": "https://www.economica.net/apartamente-imobiliare-preturi_1002029.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "4af18c0acf3a",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/au-reinceput-promotiile-la-carburanti-in-benzinarii-ce-gasiti-acum-la-rompetrol-lukoil-si-omv_1002174.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Au reînceput promoțiile la carburanți în benzinării. Ce găsiți acum la Rompetrol, Lukoil și OMV",
+    "body_orig": "Prețurile carburanților au rămas nemișcate de aproape două săptămâni în benzinării, după seria de ieftiniri care pare că acum s-a oprit. Dar, dacă prețurile nu mai scad, au început să apară promoțiile.",
+    "published": "2026-12-05T17:37:53",
+    "fetched": "2026-12-05T22:36:41.786298",
+    "title_uk": "Промоції на паливо відновились у Румунії",
+    "summary_uk": "Ціни на паливо в румунських заправках залишаються стабільними протягом двох тижнів. Після зупинки зниження цін, мережі Rompetrol, Lukoil та OMV запровадили нові акції. Це може вплинути на споживчий попит у найближчі тижні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Акції на паливо можуть вплинути на витрати логістики для ритейлерів. Розгляньте можливість коригування цін на доставку."
+    },
+    "tags": [
+      "цінова-стратегія",
+      "промо-акції",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Промоції на паливо відновились у Румунії",
+    "summary": "Ціни на паливо в румунських заправках залишаються стабільними протягом двох тижнів. Після зупинки зниження цін, мережі Rompetrol, Lukoil та OMV запровадили нові акції. Це може вплинути на споживчий попит у найближчі тижні.",
+    "link": "https://www.economica.net/au-reinceput-promotiile-la-carburanti-in-benzinarii-ce-gasiti-acum-la-rompetrol-lukoil-si-omv_1002174.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "5d67370a38f1",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/04/u-litvi-vidkrili-texnokampus-na-misci-tekstilnoyi-fabriki-iogo-planuiut-zrobiti-naibilsim-u-jevropi/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "У Литві відкрили технокампус на місці текстильної фабрики: його планують зробити найбільшим у Європі",
+    "body_orig": "Наразі в проєкт інвестували близько $64 млн із запланованих $135 млн. За повідомленням Tech Zity, фінансування для завершення будівництва вже забезпечене.",
+    "published": "2026-12-05T14:15:00",
+    "fetched": "2026-12-05T22:36:19.506365",
+    "title_uk": "У Литві відкрили технокампус на місці текстильної фабрики",
+    "summary_uk": "У Литві розпочали будівництво технокампусу на місці колишньої текстильної фабрики. Інвестиції в проєкт становлять близько $64 млн із запланованих $135 млн. Фінансування для завершення будівництва вже забезпечене.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "У Литві відкрили технокампус на місці текстильної фабрики",
+    "summary": "У Литві розпочали будівництво технокампусу на місці колишньої текстильної фабрики. Інвестиції в проєкт становлять близько $64 млн із запланованих $135 млн. Фінансування для завершення будівництва вже забезпечене.",
+    "link": "https://ain.ua/2026/12/04/u-litvi-vidkrili-texnokampus-na-misci-tekstilnoyi-fabriki-iogo-planuiut-zrobiti-naibilsim-u-jevropi/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
