@@ -568311,5 +568311,841 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "3d98ff9d57e5",
+    "source": "Politico Europe",
+    "source_url": "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "market": "eu",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Mercedes rules out closing German factories after deal with unions",
+    "body_orig": "Under the deal, the company will invest €7 billion in German factories, while workers will accept to work longer hours without additional pay.",
+    "published": "2026-12-06T10:40:04",
+    "fetched": "2026-12-06T13:46:46.230695",
+    "title_uk": "Mercedes інвестує €7 млрд у німецькі заводи, працівники працюватимуть більше",
+    "summary_uk": "Mercedes оголосила про інвестиції €7 млрд у свої заводи в Німеччині. Угода передбачає, що працівники погоджуються на подовження робочих годин без додаткової оплати. Це рішення має на меті забезпечити стабільність виробництва в країні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Mercedes інвестує €7 млрд у німецькі заводи, працівники працюватимуть більше",
+    "summary": "Mercedes оголосила про інвестиції €7 млрд у свої заводи в Німеччині. Угода передбачає, що працівники погоджуються на подовження робочих годин без додаткової оплати. Це рішення має на меті забезпечити стабільність виробництва в країні.",
+    "link": "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "17d479dfe6ea",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/wiadomosci/a4-miedzy-krakowem-a-katowicami-bez-oplat-gddkia-przejmuje-autostrade/l8nth16",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "To już ostatnie dni. Zbliża się koniec ostatniej płatnej autostrady w Polsce",
+    "body_orig": "16 marca 2027 r. zniesiona zostanie opłata za przejazd autostradą A4 między Krakowem a Katowicami. Jest to efekt przejęcia koncesji przez GDDKiA od spółki Stalexport Autostrada Małopolska. Ciężarówki będą rozliczane w systemie e-TOLL, natomiast kierowcy aut i motocykli przejadą całą A4 bez opłat.",
+    "published": "2026-12-06T13:29:25",
+    "fetched": "2026-12-06T13:46:49.438874",
+    "title_uk": "У Польщі скасують плату за проїзд на автостраді A4",
+    "summary_uk": "З 16 березня 2027 року скасовується плата за проїзд автострадою A4 між Краковом і Катовицями. Це стало можливим завдяки передачі концесії від компанії Stalexport Autostrada Małopolska до GDDKiA. Вантажівки будуть розраховуватися через систему e-TOLL, а легкові автомобілі та мотоцикли зможуть проїжджати безкоштовно.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Скасування плати може зменшити витрати на логістику для дистриб'юторів, які працюють у регіоні. Рекомендується переглянути маршрути доставки.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "регуляція"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "У Польщі скасують плату за проїзд на автостраді A4",
+    "summary": "З 16 березня 2027 року скасовується плата за проїзд автострадою A4 між Краковом і Катовицями. Це стало можливим завдяки передачі концесії від компанії Stalexport Autostrada Małopolska до GDDKiA. Вантажівки будуть розраховуватися через систему e-TOLL, а легкові автомобілі та мотоцикли зможуть проїжджати безкоштовно.",
+    "link": "https://businessinsider.com.pl/wiadomosci/a4-miedzy-krakowem-a-katowicami-bez-oplat-gddkia-przejmuje-autostrade/l8nth16",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d72e51b8439a",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/nieruchomosci/kupilismy-dom-wakacyjny-w-japonii-oto-piec-wskazowek-jak-uniknac-naszych-bledow/sfelqg4",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Kupili dom wakacyjny w Japonii za równowartość 120 tys. zł. Teraz pomagają innym zrobić to samo",
+    "body_orig": "Dom wakacyjny w Japonii za mniej niż 30 tys. dol., czyli ok. 120 tys. zł? Okazuje się do możliwe. Dwaj przyjaciele, po tym, jak sami przeszli przez skomplikowany proces zakupu, założyli firmę pomagającą cudzoziemcom kupować nieruchomości w Japonii.",
+    "published": "2026-12-06T13:02:59",
+    "fetched": "2026-12-06T13:46:49.438887",
+    "title_uk": "Друзі купили будинок у Японії та допомагають іншим",
+    "summary_uk": "Два друга придбали будинок у Японії за €30 тис. і заснували компанію для допомоги іноземцям у купівлі нерухомості. Вони пройшли через складний процес і тепер діляться досвідом. Це відкриває нові можливості для іноземних інвесторів на японському ринку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Друзі купили будинок у Японії та допомагають іншим",
+    "summary": "Два друга придбали будинок у Японії за €30 тис. і заснували компанію для допомоги іноземцям у купівлі нерухомості. Вони пройшли через складний процес і тепер діляться досвідом. Це відкриває нові можливості для іноземних інвесторів на японському ринку.",
+    "link": "https://businessinsider.com.pl/nieruchomosci/kupilismy-dom-wakacyjny-w-japonii-oto-piec-wskazowek-jak-uniknac-naszych-bledow/sfelqg4",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b6b0dee6be6a",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/gielda/kurs-bitcoina-probuje-odbijac-po-tym-jak-w-miesiac-stracil-polowe-wartosci/1pmn2pn",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Bitcoin próbuje odbić po rekordowych spadkach. Rynek boi się o szyfrowanie",
+    "body_orig": "Po gwałtownej przecenie, która w kilkanaście sesji zredukowała wycenę o połowę, kurs bitcoina w niedzielę lekko odbija. Nadal jednak znajduje się na najniższych poziomach od prawie trzech lat.",
+    "published": "2026-12-06T10:57:31",
+    "fetched": "2026-12-06T13:46:49.438913",
+    "title_uk": "Курс біткоїна відновлюється після рекордних падінь",
+    "summary_uk": "Після різкого падіння, яке знизило вартість біткоїна на 50% за кілька сесій, у неділю курс трохи відновився. Проте він залишається на найнижчих рівнях за майже три роки. Інвестори стурбовані станом ринку криптовалют.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "валюта"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Курс біткоїна відновлюється після рекордних падінь",
+    "summary": "Після різкого падіння, яке знизило вартість біткоїна на 50% за кілька сесій, у неділю курс трохи відновився. Проте він залишається на найнижчих рівнях за майже три роки. Інвестори стурбовані станом ринку криптовалют.",
+    "link": "https://businessinsider.com.pl/gielda/kurs-bitcoina-probuje-odbijac-po-tym-jak-w-miesiac-stracil-polowe-wartosci/1pmn2pn",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6ec3a81a561d",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/praca/polacy-coraz-mniej-zadowoleni-z-pracy-wyniki-badania-zaskakuja/59kl40l",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Rekordowo niski poziom szczęścia Polaków w pracy. Czerwona kartka dla pracodawców",
+    "body_orig": "Zadowolenie Polaków z życia zawodowego spadło do najniższego poziomu w historii pomiarów — wynika z 10. edycji badania \"Szczęście w pracy Polaków\", przeprowadzonego przez Jobhouse i No Fluff Jobs.",
+    "published": "2026-12-06T09:37:29",
+    "fetched": "2026-12-06T13:46:49.438924",
+    "title_uk": "Польща фіксує рекордно низький рівень задоволення працівників",
+    "summary_uk": "Задоволення поляків від роботи досягло найнижчого рівня в історії. За даними 10-го дослідження 'Щастя на роботі поляків', проведеного Jobhouse і No Fluff Jobs, рівень задоволення знизився. Це може свідчити про проблеми в управлінні персоналом.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Низький рівень задоволення працівників може призвести до збільшення плинності кадрів. Дистриб'ютори повинні переглянути свої стратегії мотивації персоналу.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "мотивація-ТП",
+      "робота-з-байєрами"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Польща фіксує рекордно низький рівень задоволення працівників",
+    "summary": "Задоволення поляків від роботи досягло найнижчого рівня в історії. За даними 10-го дослідження 'Щастя на роботі поляків', проведеного Jobhouse і No Fluff Jobs, рівень задоволення знизився. Це може свідчити про проблеми в управлінні персоналом.",
+    "link": "https://businessinsider.com.pl/praca/polacy-coraz-mniej-zadowoleni-z-pracy-wyniki-badania-zaskakuja/59kl40l",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "762fed78f635",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gospodarka/te-drzewa-juz-zamieraja-wielki-problem-w-polskich-lasach-7356583415933024a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "\"Te drzewa już zamierają\". Wielki problem w polskich lasach",
+    "body_orig": "- Te drzewa już zamierają. To nie jest czas na odkładanie decyzji o 10–15 lat – mówi na temat wycinki w Lasach Państwowych prof. Jarosław Socha z Uniwersytetu Rolniczego w Krakowie. Naukowiec w rozmowie z money.pl podkreśla, że już teraz możemy pozyskać więcej drewna, co będzie z korzyścią dla gospodarki – szczególnie dla branży drzewno-meblarskiej. I jednocześnie nie ucierpi na tym środowisko.",
+    "published": "2026-12-06T12:57:46",
+    "fetched": "2026-12-06T13:46:52.069606",
+    "title_uk": "Проблеми з лісами Польщі можуть вплинути на деревообробну галузь",
+    "summary_uk": "Професор Ярослав Соха закликає до термінової вирубки дерев у польських лісах. Він зазначає, що це дозволить отримати більше деревини, що позитивно вплине на економіку, зокрема на деревообробну та меблеву галузі. Вирубка не зашкодить навколишньому середовищу.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Збільшення доступної деревини може знизити ціни на сировину для дистриб'юторів меблів та будівельних матеріалів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зверніть увагу на можливе зниження цін на деревину, що може вплинути на вартість товарів у категорії меблів."
+    },
+    "tags": [
+      "виробництво",
+      "ціни-сировина"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Проблеми з лісами Польщі можуть вплинути на деревообробну галузь",
+    "summary": "Професор Ярослав Соха закликає до термінової вирубки дерев у польських лісах. Він зазначає, що це дозволить отримати більше деревини, що позитивно вплине на економіку, зокрема на деревообробну та меблеву галузі. Вирубка не зашкодить навколишньому середовищу.",
+    "link": "https://www.money.pl/gospodarka/te-drzewa-juz-zamieraja-wielki-problem-w-polskich-lasach-7356583415933024a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "5c4f527e9d1a",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/finanse/sklepy-otwarte-w-niedziele-na-tym-nie-koniec-zmian-w-grudniu-7358596252989824a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Sklepy otwarte w niedzielę. Na tym nie koniec zmian w grudniu",
+    "body_orig": "Po ponad trzech miesiącach przerwy wracają niedziele handlowe. Już 6 grudnia, w mikołajki, będzie można zrobić zakupy w supermarketach i galeriach handlowych. To pierwsza z trzech niedziel handlowych przed Bożym Narodzeniem. Warto jednak pamiętać o zmianach dotyczących Wigilii.",
+    "published": "2026-12-06T04:59:07",
+    "fetched": "2026-12-06T13:46:52.069627",
+    "title_uk": "Польща відновлює торгові неділі з 6 грудня",
+    "summary_uk": "Після тримісячної перерви в Польщі відновлюються торгові неділі. Першою з трьох неділь перед Різдвом стане 6 грудня, коли супермаркети та торгові центри знову відкриють свої двері для покупців. Зміни також стосуються Вечора Святого Вечора.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Відновлення торгових неділь може збільшити обсяги продажів у грудні. Розгляньте можливість підвищення запасів товарів на цей період.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зміни можуть вплинути на плани промоцій та запаси товарів у грудні. Рекомендується переглянути стратегії для категорій, які користуються попитом у святковий період."
+    },
+    "tags": [
+      "ритейл",
+      "дистрибуція",
+      "промо-акції"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Польща відновлює торгові неділі з 6 грудня",
+    "summary": "Після тримісячної перерви в Польщі відновлюються торгові неділі. Першою з трьох неділь перед Різдвом стане 6 грудня, коли супермаркети та торгові центри знову відкриють свої двері для покупців. Зміни також стосуються Вечора Святого Вечора.",
+    "link": "https://www.money.pl/finanse/sklepy-otwarte-w-niedziele-na-tym-nie-koniec-zmian-w-grudniu-7358596252989824a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "145fde2fb0fb",
+    "source": "Економічна Правда",
+    "source_url": "https://epravda.com.ua/biznes/sud-virishiv-styagnuti-z-rosiji-275-mln-grn-na-korist-preobrazhenske-828395/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "general",
+    "title_orig": "Агрофірма із Запорізької області відсудила у РФ 275 мільйонів за втрату активів у Криму",
+    "body_orig": "Господарський суд Запорізької області вирішив стягнути з Російської Федерації на користь ТОВ \"Преображенське\" 275,25 млн грн збитків через втрату майна в окупованому Криму. В компенсації втраченої вигоди відмовлено.",
+    "published": "2026-12-06T12:00:00",
+    "fetched": "2026-12-06T13:46:54.895975",
+    "title_uk": "Агрофірма з Запоріжжя виграла суд у РФ на 275 млн грн",
+    "summary_uk": "Господарський суд Запорізької області ухвалив рішення на користь ТОВ 'Преображенське', стягнувши з Російської Федерації 275 млн грн за втрату активів у Криму. Компенсацію за втрату вигоди суд відмовився стягувати. Це рішення може вплинути на інші українські компанії, які зазнали втрат в окупованих територіях.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Агрофірма з Запоріжжя виграла суд у РФ на 275 млн грн",
+    "summary": "Господарський суд Запорізької області ухвалив рішення на користь ТОВ 'Преображенське', стягнувши з Російської Федерації 275 млн грн за втрату активів у Криму. Компенсацію за втрату вигоди суд відмовився стягувати. Це рішення може вплинути на інші українські компанії, які зазнали втрат в окупованих територіях.",
+    "link": "https://epravda.com.ua/biznes/sud-virishiv-styagnuti-z-rosiji-275-mln-grn-na-korist-preobrazhenske-828395/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "3c790a06a6c0",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/greece-starts-seismic-surveys-into-gas-project-230228",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Greece starts seismic surveys into gas project",
+    "body_orig": "Greece’s energy minister on Dec. 5 said Athens has begun seismic research in the Ionian Sea in a long-awaited gas exploration project it is promoting to position itself as a regional energy player.",
+    "published": "2026-12-06T13:00:46",
+    "fetched": "2026-12-06T13:47:18.988040",
+    "title_uk": "Греція розпочала сейсмічні дослідження для газового проекту",
+    "summary_uk": "Міністр енергетики Греції оголосив про старт сейсмічних досліджень у Іонічному морі. Це частина довгоочікуваного проекту з газової розвідки, метою якого є зміцнення позицій Греції як регіонального енергетичного гравця. Проект може вплинути на енергетичну безпеку регіону.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Цей проект може відкрити нові можливості для турецьких виробників газу, якщо вони планують співпрацю з Грецією в енергетичному секторі.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Греція розпочала сейсмічні дослідження для газового проекту",
+    "summary": "Міністр енергетики Греції оголосив про старт сейсмічних досліджень у Іонічному морі. Це частина довгоочікуваного проекту з газової розвідки, метою якого є зміцнення позицій Греції як регіонального енергетичного гравця. Проект може вплинути на енергетичну безпеку регіону.",
+    "link": "https://www.hurriyetdailynews.com/greece-starts-seismic-surveys-into-gas-project-230228",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "9c361a569ba5",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/turkiye-aims-to-expand-highway-network-230206",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Türkiye aims to expand highway network",
+    "body_orig": "Türkiye plans to expand its highway network to 4,297 kilometers by 2028 as part of a broader push to link more cities with high-standard roads, Transport and Infrastructure Minister Abdulkadir Uraloğlu has said.",
+    "published": "2026-12-06T11:19:50",
+    "fetched": "2026-12-06T13:47:18.988053",
+    "title_uk": "Туреччина планує розширити мережу автомобільних шляхів до 2028 року",
+    "summary_uk": "Туреччина має намір розширити свою мережу автомобільних шляхів до 4,3 тис. км до 2028 року. Міністр транспорту та інфраструктури Абдулкадир Уралоґлу повідомив про плани з'єднати більше міст високоякісними дорогами. Це частина більш широкої ініціативи з покращення транспортної інфраструктури.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Туреччина планує розширити мережу автомобільних шляхів до 2028 року",
+    "summary": "Туреччина має намір розширити свою мережу автомобільних шляхів до 4,3 тис. км до 2028 року. Міністр транспорту та інфраструктури Абдулкадир Уралоґлу повідомив про плани з'єднати більше міст високоякісними дорогами. Це частина більш широкої ініціативи з покращення транспортної інфраструктури.",
+    "link": "https://www.hurriyetdailynews.com/turkiye-aims-to-expand-highway-network-230206",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "107665944d63",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/turkiye-climbs-up-in-most-visited-countries-list-230205",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Türkiye climbs up in most visited countries list",
+    "body_orig": "Türkiye climbed into the ranks of the world’s top tourist destinations over the past quarter-century, reaching fourth place globally in 2025 with 62 million international visitors, according to tourism data.",
+    "published": "2026-12-06T11:18:47",
+    "fetched": "2026-12-06T13:47:18.988059",
+    "title_uk": "Туреччина піднялася в рейтингу найбільш відвідуваних країн",
+    "summary_uk": "Туреччина досягла четвертого місця серед світових туристичних напрямків з 62 млн міжнародних відвідувачів у 2025 році. Це сталося за останні 25 років, коли країна значно покращила свої позиції в туристичній індустрії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зростання туристичного потоку може відкрити нові можливості для турецьких виробників, які шукають ринки в Україні, Польщі та Румунії. Рекомендується адаптувати продукцію під потреби туристів.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "туризм"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Туреччина піднялася в рейтингу найбільш відвідуваних країн",
+    "summary": "Туреччина досягла четвертого місця серед світових туристичних напрямків з 62 млн міжнародних відвідувачів у 2025 році. Це сталося за останні 25 років, коли країна значно покращила свої позиції в туристичній індустрії.",
+    "link": "https://www.hurriyetdailynews.com/turkiye-climbs-up-in-most-visited-countries-list-230205",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "066c614240c0",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/govt-to-offer-over-30-bln-in-incentives-for-chip-battery-and-ai-investments-230204",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Gov’t to offer over $30 bln in incentives for chip, battery and AI investments",
+    "body_orig": "Türkiye plans to provide more than $30 billion in investment incentives by 2030 for high-tech industries, including semiconductors, batteries, artificial intelligence and industrial robotics, Industry and Technology Minister Mehmet Fatih Kacır has stated.",
+    "published": "2026-12-06T11:17:30",
+    "fetched": "2026-12-06T13:47:18.988067",
+    "title_uk": "Туреччина інвестує понад $30 млрд у високі технології до 2030",
+    "summary_uk": "Уряд Туреччини планує надати більше $30 млрд інвестиційних стимулів до 2030 року для високотехнологічних галузей, зокрема для виробництва мікросхем, акумуляторів, штучного інтелекту та промислової робототехніки. Міністр промисловості та технологій Мехмет Фатіх Качир оголосив про цю ініціативу. Це має на меті зміцнити позиції країни на світовому ринку технологій.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Це можливість для турецьких виробників залучити інвестиції у високі технології, що може підвищити конкурентоспроможність на міжнародних ринках.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Туреччина інвестує понад $30 млрд у високі технології до 2030",
+    "summary": "Уряд Туреччини планує надати більше $30 млрд інвестиційних стимулів до 2030 року для високотехнологічних галузей, зокрема для виробництва мікросхем, акумуляторів, штучного інтелекту та промислової робототехніки. Міністр промисловості та технологій Мехмет Фатіх Качир оголосив про цю ініціативу. Це має на меті зміцнити позиції країни на світовому ринку технологій.",
+    "link": "https://www.hurriyetdailynews.com/govt-to-offer-over-30-bln-in-incentives-for-chip-battery-and-ai-investments-230204",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fc4d423c6eda",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/mercedes-unions-strike-cost-cutting-deal-230200",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Mercedes, unions strike cost-cutting deal",
+    "body_orig": "Struggling German carmaker Mercedes-Benz and unions said they struck a deal Dec. 5 that will avert factory closures in exchange for staff working longer hours without extra pay.",
+    "published": "2026-12-06T10:13:53",
+    "fetched": "2026-12-06T13:47:18.988078",
+    "title_uk": "Mercedes-Benz та профспілки домовились про скорочення витрат",
+    "summary_uk": "Mercedes-Benz уклала угоду з профспілками, щоб уникнути закриття заводів. Працівники працюватимуть більше годин без додаткової оплати. Угода була досягнута 5 грудня 2026 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Ця угода може вплинути на конкурентоспроможність Mercedes-Benz в Туреччині. Виробники, які планують співпрацю з німецьким автопромом, повинні враховувати можливі зміни в умовах роботи.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "deal",
+    "title": "Mercedes-Benz та профспілки домовились про скорочення витрат",
+    "summary": "Mercedes-Benz уклала угоду з профспілками, щоб уникнути закриття заводів. Працівники працюватимуть більше годин без додаткової оплати. Угода була досягнута 5 грудня 2026 року.",
+    "link": "https://www.hurriyetdailynews.com/mercedes-unions-strike-cost-cutting-deal-230200",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "795971353bbd",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/fed-expected-to-raise-rates-as-inflation-bites-230199",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Fed expected to raise rates as inflation bites",
+    "body_orig": "U.S. Federal Reserve policymakers are set to meet this week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October.",
+    "published": "2026-12-06T10:07:52",
+    "fetched": "2026-12-06T13:47:18.988083",
+    "title_uk": "Федрезерв США планує підвищити ставки через інфляцію",
+    "summary_uk": "Федеральна резервна система США планує підвищити процентні ставки на засіданні цього тижня. Інфляція в США досягла трирічного максимуму в жовтні. Ринки очікують, що це рішення допоможе стримати зростання цін.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "валюта",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Федрезерв США планує підвищити ставки через інфляцію",
+    "summary": "Федеральна резервна система США планує підвищити процентні ставки на засіданні цього тижня. Інфляція в США досягла трирічного максимуму в жовтні. Ринки очікують, що це рішення допоможе стримати зростання цін.",
+    "link": "https://www.hurriyetdailynews.com/fed-expected-to-raise-rates-as-inflation-bites-230199",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ec27aaf0259e",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
+    "body_orig": "Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, \"Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık.\" dedi.",
+    "published": "2026-12-06T12:23:20",
+    "fetched": "2026-12-06T13:47:22.455869",
+    "title_uk": "Азійський банк надав Туреччині фінансування на $3.1 млрд",
+    "summary_uk": "Азійський банк розвитку повідомив про фінансування Туреччини на суму $3.1 млрд, яке охоплює як державний, так і приватний сектори. Директор банку в Туреччині Кеідзу Міцухасі підтвердив цю інформацію. Фінансування спрямоване на розвиток інфраструктури та економіки країни.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Фінансування може створити нові можливості для турецьких виробників, які шукають ринки в Україні, Польщі чи Румунії, оскільки покращення інфраструктури може сприяти експорту.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Азійський банк надав Туреччині фінансування на $3.1 млрд",
+    "summary": "Азійський банк розвитку повідомив про фінансування Туреччини на суму $3.1 млрд, яке охоплює як державний, так і приватний сектори. Директор банку в Туреччині Кеідзу Міцухасі підтвердив цю інформацію. Фінансування спрямоване на розвиток інфраструктури та економіки країни.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "4a0c3f642939",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı",
+    "body_orig": "Türkiye otomotiv endüstrisi, geçen ay 3 milyar 420 milyon dolarlık ihracata imza attı.",
+    "published": "2026-12-06T12:20:36",
+    "fetched": "2026-12-06T13:47:22.455875",
+    "title_uk": "Експорт автомобільної промисловості Туреччини перевищив $3.4 млрд",
+    "summary_uk": "Турецька автомобільна промисловість у листопаді 2026 року досягла експорту на рівні $3.42 млрд. Це свідчить про стабільний попит на турецькі автомобілі на міжнародних ринках. Основними експортерами залишаються великі виробники, які активно розширюють свої ринки.",
+    "what_it_means": {
+      "ua_importer": "Для українських імпортерів, які працюють з автомобільною продукцією з Туреччини, це сигнал про стабільність постачань та можливість укладення нових контрактів.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Турецьким виробникам варто розглянути можливості для розширення експорту в Україну, враховуючи зростаючий попит.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "експорт",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Експорт автомобільної промисловості Туреччини перевищив $3.4 млрд",
+    "summary": "Турецька автомобільна промисловість у листопаді 2026 року досягла експорту на рівні $3.42 млрд. Це свідчить про стабільний попит на турецькі автомобілі на міжнародних ринках. Основними експортерами залишаються великі виробники, які активно розширюють свої ринки.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ea6ed5464a88",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/bursa-de-la-bucuresti-a-castigat-peste-8-miliarde-de-lei-la-capitalizare-in-aceasta-saptamana_1002288.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Bursa de la Bucureşti a câştigat peste 8 miliarde de lei la capitalizare în această săptămână",
+    "body_orig": "Bursa de Valori Bucureşti (BVB) a câştigat, în această săptămână, 8,21 miliarde de lei la capitalizare (+1,20%), în timp ce valoarea tranzacţiilor cu acţiuni a scăzut cu 14,90 milioane de lei (-6,30%), potrivit datelor publicate de BVB şi consultate de AGERPRES.",
+    "published": "2026-12-06T13:16:05",
+    "fetched": "2026-12-06T13:47:27.123357",
+    "title_uk": "Бухарестська біржа зросла на 8.2 млрд леїв за тиждень",
+    "summary_uk": "Біржа цінних паперів у Бухаресті додала 8,2 млрд леїв до капіталізації (+1%). Водночас обсяг угод з акціями зменшився на 15 млн леїв (-6%). Ці дані надані біржею та агентством AGERPRES.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ринок"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Бухарестська біржа зросла на 8.2 млрд леїв за тиждень",
+    "summary": "Біржа цінних паперів у Бухаресті додала 8,2 млрд леїв до капіталізації (+1%). Водночас обсяг угод з акціями зменшився на 15 млн леїв (-6%). Ці дані надані біржею та агентством AGERPRES.",
+    "link": "https://www.economica.net/bursa-de-la-bucuresti-a-castigat-peste-8-miliarde-de-lei-la-capitalizare-in-aceasta-saptamana_1002288.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d89e67376a76",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/costurile-de-achizitie-a-gazelor-urmau-sa-scada-cu-pana-la-45-pentru-noncasnici-raport-ministru-demisionar_1002266.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Costurile de achiziţie a gazelor urmau sa scadă cu până la 45% pentru noncasnici – raport ministru demisionar",
+    "body_orig": "Ministerul Energiei a elaborat proiecte de ordonanţă de urgenţă pentru reducerea costurilor de achiziţie a gazelor naturale cu până la 45% pentru consumatorii noncasnici şi cu până la 10% pentru consumatorii casnici, potrivit raportului de activitate al lui Dumitru Chisăliţă, aferent perioadei 21 octombrie - 5 decembrie 2026.",
+    "published": "2026-12-06T11:40:26",
+    "fetched": "2026-12-06T13:47:27.123389",
+    "title_uk": "Зниження цін на газ для споживачів у Румунії",
+    "summary_uk": "Міністерство енергетики Румунії підготувало проекти для зниження цін на газ. Для недомогосподарств ціни можуть знизитися до 45%, а для домогосподарств — до 10%. Зміни стосуються періоду з 21 жовтня по 5 грудня 2026 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "Зниження цін на газ для споживачів у Румунії",
+    "summary": "Міністерство енергетики Румунії підготувало проекти для зниження цін на газ. Для недомогосподарств ціни можуть знизитися до 45%, а для домогосподарств — до 10%. Зміни стосуються періоду з 21 жовтня по 5 грудня 2026 року.",
+    "link": "https://www.economica.net/costurile-de-achizitie-a-gazelor-urmau-sa-scada-cu-pana-la-45-pentru-noncasnici-raport-ministru-demisionar_1002266.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "bdbbd5c4165f",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/mindship-stav-peremozcem-loreal-startup-hub-30-si-zastosunok-dopomagaje-keruvati-stresom-9w78w4",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Mindship став переможцем L’Oréal Startup Hub 3.0: ШІ-застосунок допомагає керувати стресом",
+    "body_orig": "Український\nстартап Mindship став переможцем третього сезону L’Oréal Startup Hub 3.0. Команда розробляє застосунок на\nоснові штучного інтелекту, який аналізує дихання через мікрофон смартфона та\nпідбирає персоналізовані практики для зниження стресу й відновлення\nконцентрації. Фінал програми відбувся днями в інноваційному парку\nUNIT.City у межах InnoWave Day.",
+    "published": "2026-12-06T13:46:00",
+    "fetched": "2026-12-06T13:47:15.492607",
+    "title_uk": "Mindship став переможцем L’Oréal Startup Hub 3.0",
+    "summary_uk": "Український стартап Mindship виграв третій сезон L’Oréal Startup Hub 3.0. Команда розробляє ШІ-застосунок, який аналізує дихання через мікрофон смартфона та пропонує практики для зниження стресу. Фінал програми відбувся в інноваційному парку UNIT.City.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Mindship став переможцем L’Oréal Startup Hub 3.0",
+    "summary": "Український стартап Mindship виграв третій сезон L’Oréal Startup Hub 3.0. Команда розробляє ШІ-застосунок, який аналізує дихання через мікрофон смартфона та пропонує практики для зниження стресу. Фінал програми відбувся в інноваційному парку UNIT.City.",
+    "link": "https://speka.ua/news/mindship-stav-peremozcem-loreal-startup-hub-30-si-zastosunok-dopomagaje-keruvati-stresom-9w78w4",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8667036b083f",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/warbirds-pokazala-reaktivnu-zozulya-jet-udarnii-dron-dlya-cilei-na-vidstani-do-500-km-plq310",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Warbirds показала реактивну Zozulya Jet: ударний дрон для цілей на відстані до 500 км",
+    "body_orig": "Українська компанія Warbirds представила Zozulya Jet — реактивну модифікацію свого ударного дрона Zozulya. Це безпілотник літакового типу для ураження об'єктів в оперативній глибині противника, повідомляє Defender Media.",
+    "published": "2026-12-06T13:00:00",
+    "fetched": "2026-12-06T13:47:15.492626",
+    "title_uk": "Warbirds представила ударний дрон Zozulya Jet для цілей до 500 км",
+    "summary_uk": "Українська компанія Warbirds анонсувала нову модель ударного дрона Zozulya Jet. Цей реактивний безпілотник призначений для ураження об'єктів на відстані до 500 км. Виробник акцентує на можливостях дрона в оперативній глибині противника.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Warbirds представила ударний дрон Zozulya Jet для цілей до 500 км",
+    "summary": "Українська компанія Warbirds анонсувала нову модель ударного дрона Zozulya Jet. Цей реактивний безпілотник призначений для ураження об'єктів на відстані до 500 км. Виробник акцентує на можливостях дрона в оперативній глибині противника.",
+    "link": "https://speka.ua/news/warbirds-pokazala-reaktivnu-zozulya-jet-udarnii-dron-dlya-cilei-na-vidstani-do-500-km-plq310",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d397dc78b70f",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/openai-ta-anthropic-perejdut-na-postkvantove-shifruvannya-do-seredini-2027-roku-dlya-chogo-9x1o0w",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "OpenAI та Anthropic перейдуть на постквантове шифрування до середини 2027 року: для чого",
+    "body_orig": "OpenAI та Anthropic прискорять перехід власних систем на постквантову криптографію і завершать його у першій половині 2027 року. Причина – слабкі місця в частині шифрування, яким захищений інтернет: їх знайшли дослідники обох компаній під час тестування ще не випущених моделей. Про це йдеться в спільній заяві компаній.",
+    "published": "2026-12-06T11:00:00",
+    "fetched": "2026-12-06T13:47:15.492642",
+    "title_uk": "OpenAI та Anthropic впровадять постквантове шифрування до 2027",
+    "summary_uk": "OpenAI та Anthropic планують завершити перехід на постквантову криптографію до середини 2027 року. Це рішення викликане виявленням вразливостей у існуючих системах шифрування під час тестування нових моделей. Спільна заява компаній підкреслює важливість захисту даних у майбутньому.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "OpenAI та Anthropic впровадять постквантове шифрування до 2027",
+    "summary": "OpenAI та Anthropic планують завершити перехід на постквантову криптографію до середини 2027 року. Це рішення викликане виявленням вразливостей у існуючих системах шифрування під час тестування нових моделей. Спільна заява компаній підкреслює важливість захисту даних у майбутньому.",
+    "link": "https://speka.ua/news/openai-ta-anthropic-perejdut-na-postkvantove-shifruvannya-do-seredini-2027-roku-dlya-chogo-9x1o0w",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
