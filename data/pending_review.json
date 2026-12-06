@@ -569147,5 +569147,602 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "8bc99f6693dd",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/prawo/podatki/nowe-podatki-dla-fundacji-rodzinnych-od-2027-roku-doradca-radzi-co-zrobic-przed/5zm7fpn",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Co zrobić w fundacji rodzinnej przed końcem 2026 r.? Ekspert wskazuje kilka obszarów",
+    "body_orig": "Zmiany w opodatkowaniu fundacji rodzinnych wejdą w życie 1 stycznia 2027 r. Najwięcej emocji wzbudza podwyższenie podatku od wypłat dla beneficjentów, ale nowelizacja przewiduje też zmiany dotyczące m.in. pożyczek, ukrytych zysków i inwestycji zagranicznych. Co w tych obszarach warto zrobić przed końcem 2026 r.? Wskazuje Anna Turska-Tomczykowska, doradca podatkowy, partner zarządzająca kancelarią Tomczykowski Tomczykowska.",
+    "published": "2026-12-06T14:13:23",
+    "fetched": "2026-12-06T22:38:41.752499",
+    "title_uk": "Зміни в оподаткуванні сімейних фондів з 2027 року",
+    "summary_uk": "З 1 січня 2027 року в Польщі підвищується податок на виплати для бенефіціарів сімейних фондів. Також запроваджуються нові правила щодо позик, прихованих прибутків та іноземних інвестицій. Експерт радить вжити заходів до кінця 2026 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори, які працюють з сімейними фондами, повинні врахувати нові податкові зобов'язання при плануванні фінансів на 2027 рік.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "податки"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Зміни в оподаткуванні сімейних фондів з 2027 року",
+    "summary": "З 1 січня 2027 року в Польщі підвищується податок на виплати для бенефіціарів сімейних фондів. Також запроваджуються нові правила щодо позик, прихованих прибутків та іноземних інвестицій. Експерт радить вжити заходів до кінця 2026 року.",
+    "link": "https://businessinsider.com.pl/prawo/podatki/nowe-podatki-dla-fundacji-rodzinnych-od-2027-roku-doradca-radzi-co-zrobic-przed/5zm7fpn",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fd6a89ea3fea",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gielda/historyczny-moment-na-amerykanskiej-gieldzie-tak-teraz-bedzie-wygladal-handel-7358744047532480a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Historyczny moment na giełdzie w USA. Tak będą teraz handlować",
+    "body_orig": "Amerykańskie giełdy Nasdaq i NYSE Arca uruchamiają sesje nocne, wydłużając dostęp do rynku akcji do 23 godzin na dobę przez pięć dni w tygodniu. To największa zmiana w funkcjonowaniu giełd od lat, będąca odpowiedzią na rosnące oczekiwania inwestorów z całego świata i presję ze strony rynku kryptowalut.",
+    "published": "2026-12-06T15:11:55",
+    "fetched": "2026-12-06T22:38:44.375164",
+    "title_uk": "Американські біржі запускають нічні сесії торгів",
+    "summary_uk": "Nasdaq та NYSE Arca запроваджують нічні сесії, що дозволяє торгувати акціями 23 години на добу протягом п'яти днів на тиждень. Це найбільша зміна в історії бірж, що відповідає зростаючим вимогам інвесторів та тиску з боку ринку криптовалют.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Американські біржі запускають нічні сесії торгів",
+    "summary": "Nasdaq та NYSE Arca запроваджують нічні сесії, що дозволяє торгувати акціями 23 години на добу протягом п'яти днів на тиждень. Це найбільша зміна в історії бірж, що відповідає зростаючим вимогам інвесторів та тиску з боку ринку криптовалют.",
+    "link": "https://www.money.pl/gielda/historyczny-moment-na-amerykanskiej-gieldzie-tak-teraz-bedzie-wygladal-handel-7358744047532480a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6828a5496f9e",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/burse-fonduri-mutuale/efectele-razboiului-ucraina-bursa-actiunile-tts-au-atins-maximul-ultimului-an-au-plus-110-fata-minimul-anul-trecut-cat-timp-odesa-inchisa-compania-castiga-cerealele-ucrainene-marfa-ucraineana-23296653",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Efectele războiului din Ucraina pe Bursă. Acţiunile TTS au atins maximul ultimului an şi au plus 110% faţă de minimul de anul trecut. Cât timp Odesa este închisă, compania câştigă din cerealele ucrainene. Când marfa ucraineană dispare, rămân minereul şi îngrăşămintele pe care le transportă de ani",
+    "body_orig": "Transport Trade Services (TTS), grup integrat de logistică pe Dunăre şi în portul Constanţa, are un model de afaceri care funcţionează atât pe timp de război, cu cerealele ucrainene care nu pot pleca prin Odesa, cât şi pe timp de pace, cu minereul şi îngrăşămintele transportate de ani.",
+    "published": "2026-12-06T22:08:00",
+    "fetched": "2026-12-06T22:39:00.164277",
+    "title_uk": "Акції TTS зросли на 110% завдяки українським зернам",
+    "summary_uk": "Transport Trade Services (TTS) зафіксували максимальний рівень акцій за рік, зростаючи на 110% від мінімуму минулого року. Компанія виграє від перевезення українських зерен, оскільки Одеський порт закритий. У мирний час TTS займається транспортуванням мінералів та добрив.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Акції TTS зросли на 110% завдяки українським зернам",
+    "summary": "Transport Trade Services (TTS) зафіксували максимальний рівень акцій за рік, зростаючи на 110% від мінімуму минулого року. Компанія виграє від перевезення українських зерен, оскільки Одеський порт закритий. У мирний час TTS займається транспортуванням мінералів та добрив.",
+    "link": "https://www.zf.ro/burse-fonduri-mutuale/efectele-razboiului-ucraina-bursa-actiunile-tts-au-atins-maximul-ultimului-an-au-plus-110-fata-minimul-anul-trecut-cat-timp-odesa-inchisa-compania-castiga-cerealele-ucrainene-marfa-ucraineana-23296653",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b90d3b58bde6",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/cec-bank-pentru-afaceri-romanesti/cec-bank-afaceri-romanesti-mugur-podaru-cec-bank-2030-cei-acum-liceu-vor-campul-muncii-vor-avea-nevoie-locuinte-aceea-adusi-banca-afla-studii-23295633",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "CEC Bank pentru afaceri româneşti. Mugur Podaru, CEC Bank: În 2030, cei care acum sunt la liceu vor fi în câmpul muncii şi vor avea nevoie de locuinţe. De aceea, ei trebuie aduşi în bancă încă de când se află la studii",
+    "body_orig": "Generaţia care intră pe piaţa muncii până în 2030 va fi şi cea care va cumpără locu­inţe, iar relaţia cu banca se construieşte de acum, a spus Mugur Podaru, director operaţiuni la distanţă în cadrul CEC Bank, la ultima ediţie din 2026 a emisiunii CEC Bank pentru afaceri româneşti.",
+    "published": "2026-12-06T22:07:00",
+    "fetched": "2026-12-06T22:39:00.164293",
+    "title_uk": "CEC Bank акцентує на молоді як майбутніх клієнтах",
+    "summary_uk": "Mugur Podaru, директор CEC Bank, зазначив, що молодь, яка закінчує навчання до 2030 року, стане основними покупцями житла. Банк планує залучати цю аудиторію ще під час навчання, щоб сформувати довгострокові відносини. Це стратегічний крок для забезпечення майбутнього клієнтського потоку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "CEC Bank акцентує на молоді як майбутніх клієнтах",
+    "summary": "Mugur Podaru, директор CEC Bank, зазначив, що молодь, яка закінчує навчання до 2030 року, стане основними покупцями житла. Банк планує залучати цю аудиторію ще під час навчання, щоб сформувати довгострокові відносини. Це стратегічний крок для забезпечення майбутнього клієнтського потоку.",
+    "link": "https://www.zf.ro/cec-bank-pentru-afaceri-romanesti/cec-bank-afaceri-romanesti-mugur-podaru-cec-bank-2030-cei-acum-liceu-vor-campul-muncii-vor-avea-nevoie-locuinte-aceea-adusi-banca-afla-studii-23295633",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d05e9427272a",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/avem-fabrica-ambalaje-vrem-ne-extindem-piata-ungaria-singura-rafinarie-aur-investitii-romania-vrem-intram-piata-ungaria-avem-restaurantele-spartan-interesati-piata-ungaria-avem-brandul-nissa-ne-23296093",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Noi avem o fabrică de ambalaje şi vrem să ne extindem pe piaţa din Ungaria ♦ Suntem singura rafinărie de aur pentru investiţii din România şi vrem să intrăm pe piaţa din Ungaria ♦ Avem restaurantele Spartan şi suntem interesaţi de piaţa din Ungaria ♦ Avem brandul Nissa şi ne dorim foarte mult să ajungem în garderoba a cât mai multor femei din Ungaria",
+    "body_orig": "",
+    "published": "2026-12-06T22:07:00",
+    "fetched": "2026-12-06T22:39:00.164316",
+    "title_uk": "Румунська компанія розширює бізнес в Угорщині",
+    "summary_uk": "Румунська компанія планує розширити свою діяльність в Угорщині, зокрема в сегментах упаковки, ювелірних інвестицій, ресторанного бізнесу та моди. Вона є єдиною ювелірною фабрикою в Румунії, що спеціалізується на інвестиціях в золото. Компанія також володіє брендом Nissa, який прагне потрапити в гардероби угорських жінок.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Румунська компанія розширює бізнес в Угорщині",
+    "summary": "Румунська компанія планує розширити свою діяльність в Угорщині, зокрема в сегментах упаковки, ювелірних інвестицій, ресторанного бізнесу та моди. Вона є єдиною ювелірною фабрикою в Румунії, що спеціалізується на інвестиціях в золото. Компанія також володіє брендом Nissa, який прагне потрапити в гардероби угорських жінок.",
+    "link": "https://www.zf.ro/companii/avem-fabrica-ambalaje-vrem-ne-extindem-piata-ungaria-singura-rafinarie-aur-investitii-romania-vrem-intram-piata-ungaria-avem-restaurantele-spartan-interesati-piata-ungaria-avem-brandul-nissa-ne-23296093",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ba261f4d753d",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/energie/romania-termina-2026-en-fanfare-ca-instalari-in-energie-dar-paradoxal-greul-abia-acum-incepe-peste-4-000-mw-noi-de-putere-s-au-conectat-la-retea-iar-preturile-sunt-la-cer-ce-nu-merge-23296134",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "România termină 2026 en fanfare ca instalări în energie, dar, paradoxal, greul abia acum începe. Peste 4.000 MW noi de putere s-au conectat la reţea, iar preţurile sunt la cer. Ce nu merge?",
+    "body_orig": "La o primă vedere, evo­luţia sistemului ener­getic de anul acesta este îmbucurătoare, în sfâr­şit megawaţi de pe hâr­tie se văd în proiecte conectate la sistemul naţional. Datele centrali­zate de ZF, bazate pe statisticilor Transe­lectrica, arată că din ianuarie şi până pe 1 decembrie 2026 s-au montat 490 MW noi în eolian şi 1.729 MW în solar. Cu ce s-a închis în termo, România sărbătorea 1 de­cembrie cu un parc de generare cu o putere de 21.076 MW, un salt net de 1.898 MW.",
+    "published": "2026-12-06T22:07:00",
+    "fetched": "2026-12-06T22:39:00.164326",
+    "title_uk": "Румунія підключила 4.000 МВт нової енергії до мережі",
+    "summary_uk": "Румунія підключила до національної мережі 4.000 МВт нової енергії, зокрема 490 МВт вітрової та 1.730 МВт сонячної. Загальна потужність генерації досягла 21.076 МВт, що на 1.900 МВт більше, ніж минулого року. Однак, ринок стикається з високими цінами на електроенергію.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Румунія підключила 4.000 МВт нової енергії до мережі",
+    "summary": "Румунія підключила до національної мережі 4.000 МВт нової енергії, зокрема 490 МВт вітрової та 1.730 МВт сонячної. Загальна потужність генерації досягла 21.076 МВт, що на 1.900 МВт більше, ніж минулого року. Однак, ринок стикається з високими цінами на електроенергію.",
+    "link": "https://www.zf.ro/companii/energie/romania-termina-2026-en-fanfare-ca-instalari-in-energie-dar-paradoxal-greul-abia-acum-incepe-peste-4-000-mw-noi-de-putere-s-au-conectat-la-retea-iar-preturile-sunt-la-cer-ce-nu-merge-23296134",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2eb93a3cdf7e",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/bucurestiul-a-autorizat-in-noua-luni-blocuri-cu-pana-la-11-000-de-apartamente-in-valoare-de-2-4-mld-euro-sectorul-2-are-jumatate-din-acestea-23296633",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Bucureştiul a autorizat în nouă luni blocuri cu până la 11.000 de apartamente, în valoare de 2,4 mld. euro. Sectorul 2 are jumătate din acestea",
+    "body_orig": "Primăriile celor şase sectoare ale Capitalei au emis în primele nouă luni din 2026 un număr de 133 de autorizaţii de construire pentru blocuri noi, arată o analiză ZF a listelor publicate de fiecare primărie. Proiectele însumează între 8.000 şi 11.000 de apartamente, cu o valoare de piaţă de până la 2,4 miliarde de euro, potrivit calculelor ZF.",
+    "published": "2026-12-06T22:07:00",
+    "fetched": "2026-12-06T22:39:00.164347",
+    "title_uk": "Бухарест видав дозволи на будівництво 11 тис. квартир на €2.4 млрд",
+    "summary_uk": "У Бухаресті видано 133 дозволи на будівництво нових житлових комплексів. Проекти передбачають від 8 до 11 тисяч квартир загальною вартістю до €2.4 млрд. Половина з цих проектів розташована в секторі 2 столиці.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Бухарест видав дозволи на будівництво 11 тис. квартир на €2.4 млрд",
+    "summary": "У Бухаресті видано 133 дозволи на будівництво нових житлових комплексів. Проекти передбачають від 8 до 11 тисяч квартир загальною вартістю до €2.4 млрд. Половина з цих проектів розташована в секторі 2 столиці.",
+    "link": "https://www.zf.ro/companii/bucurestiul-a-autorizat-in-noua-luni-blocuri-cu-pana-la-11-000-de-apartamente-in-valoare-de-2-4-mld-euro-sectorul-2-are-jumatate-din-acestea-23296633",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "69cf21bb68b5",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/profesii/costul-fortei-de-munca-a-crescut-cu-4-6-in-t3-din-2026-fata-de-aceeasi-perioada-din-2025-cea-mai-mica-crestere-din-ultimul-deceniu-23296637",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Costul forţei de muncă a crescut cu 4,6% în T3 din 2026 faţă de aceeaşi perioadă din 2025, cea mai mică creştere din ultimul deceniu",
+    "body_orig": "Costul cu forţa de muncă suportat de angajatori continuă să crească, însă ritmul de majorare s-a temperat semnificativ. În trimestrul al treilea din 2026, costul orar al forţei de muncă a fost cu 4,63% mai mare decât în aceeaşi perioadă din 2025, aceasta fiind cea mai mică creştere anuală din ultimul deceniu, potrivit datelor de la Institutul Naţional de Statistică (INS).",
+    "published": "2026-12-06T22:07:00",
+    "fetched": "2026-12-06T22:39:00.164358",
+    "title_uk": "Вартість робочої сили в Румунії зросла на 4,6% у третьому кварталі 2026",
+    "summary_uk": "У третьому кварталі 2026 року вартість робочої сили в Румунії зросла на 4,6% в порівнянні з аналогічним періодом 2025 року. Це найнижчий ріст за останнє десятиліття, згідно з даними Національного інституту статистики. Зростання витрат на робочу силу свідчить про уповільнення темпів зростання на ринку праці.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "робота-з-байєрами"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Вартість робочої сили в Румунії зросла на 4,6% у третьому кварталі 2026",
+    "summary": "У третьому кварталі 2026 року вартість робочої сили в Румунії зросла на 4,6% в порівнянні з аналогічним періодом 2025 року. Це найнижчий ріст за останнє десятиліття, згідно з даними Національного інституту статистики. Зростання витрат на робочу силу свідчить про уповільнення темпів зростання на ринку праці.",
+    "link": "https://www.zf.ro/profesii/costul-fortei-de-munca-a-crescut-cu-4-6-in-t3-din-2026-fata-de-aceeasi-perioada-din-2025-cea-mai-mica-crestere-din-ultimul-deceniu-23296637",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "db72b6f032ed",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/preturi-foarte-mari-si-luni-la-energie-electrica-in-romania-si-in-europa-suntem-din-nou-printre-pietele-cele-mai-scumpe-de-pe-continent_1002369.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Prețuri foarte mari și luni la energie electrică în România și în Europa. Suntem din nou printre piețele cele mai scumpe de pe continent",
+    "body_orig": "Săptămâna începe cu prețuri foarte mari la energie electrică pe piețele spot din Europa, pe fondul temperaturilor mai scăzute decât de obicei, al prețurilor mari ale gazelor și a resursei regenerabile mai slabe. România este printre țările cu cele mai mari prețuri.",
+    "published": "2026-12-06T21:17:08",
+    "fetched": "2026-12-06T22:39:03.262610",
+    "title_uk": "Високі ціни на електроенергію в Румунії та Європі",
+    "summary_uk": "Ціни на електроенергію на спотових ринках Європи знову зросли через низькі температури та високі ціни на газ. Румунія входить до країн з найвищими цінами на електрику. Причини включають зниження виробництва від відновлювальних джерел.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Високі ціни на електроенергію в Румунії та Європі",
+    "summary": "Ціни на електроенергію на спотових ринках Європи знову зросли через низькі температури та високі ціни на газ. Румунія входить до країн з найвищими цінами на електрику. Причини включають зниження виробництва від відновлювальних джерел.",
+    "link": "https://www.economica.net/preturi-foarte-mari-si-luni-la-energie-electrica-in-romania-si-in-europa-suntem-din-nou-printre-pietele-cele-mai-scumpe-de-pe-continent_1002369.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "77d5ea4bff0f",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/romanii-care-au-lansat-aplicatia-care-iti-face-foaia-de-parcurs-in-functie-de-bonurile-de-combustibil-cresc-substantial-drumio-se-apropie-de-2000-de-clienti_998419.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Românii care au lansat aplicația care îți face foaia de parcurs în funcție de bonurile de combustibil cresc substanțial. Drumio se apropie de 2000 de clienți",
+    "body_orig": "Drumio, prima aplicație care generează cu ajutorul AI foile de parcurs direct de pe telefon, pe baza bonurilor de combustibil scanate, a ajuns la 15 noiembrie 2026 la peste 8.200 de conturi înregistrate, iar aproximativ 1.900 de companii fuseseră introduse în platformă. Aplicația destinată antreprenorilor cu o singură mașină și varianta Drumio Flet, care permite administrarea centralizată a flotelor auto, a fost lansată anul acesta, cu 200.000 de euro și are planuri mari de dezvoltare în 2027.",
+    "published": "2026-12-06T20:03:23",
+    "fetched": "2026-12-06T22:39:03.262629",
+    "title_uk": "Drumio досягає 8200 користувачів та планує розвиток",
+    "summary_uk": "Drumio, перша AI-додаток для генерації листів про поїздки, досягла 8200 зареєстрованих облікових записів. Станом на 15 листопада 2026 року близько 1900 компаній використовують платформу. Додаток, запущений цього року з інвестиціями €200 тис., має амбітні плани на 2027.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Drumio досягає 8200 користувачів та планує розвиток",
+    "summary": "Drumio, перша AI-додаток для генерації листів про поїздки, досягла 8200 зареєстрованих облікових записів. Станом на 15 листопада 2026 року близько 1900 компаній використовують платформу. Додаток, запущений цього року з інвестиціями €200 тис., має амбітні плани на 2027.",
+    "link": "https://www.economica.net/romanii-care-au-lansat-aplicatia-care-iti-face-foaia-de-parcurs-in-functie-de-bonurile-de-combustibil-cresc-substantial-drumio-se-apropie-de-2000-de-clienti_998419.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "cac77e2149b1",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/piata-smartphone-urilor-din-europa-la-cel-mai-scazut-nivel-din-ultimii-13-ani-telefoanele-ieftine-aproape-au-disparut-iar-segmentul-premium-devine-cel-mai-mare-din-piata_1001779.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Piața smartphone-urilor din Europa, la cel mai scăzut nivel din ultimii 13 ani. Telefoanele ieftine aproape au dispărut, iar segmentul premium devine cel mai mare din piață",
+    "body_orig": "Piața europeană de smartphone-uri a înregistrat o scădere de 18% în trimestrul al treilea din 2026, față de aceeași perioadă a anului trecut, și a ajuns la cel mai redus volum trimestrial de livrări din ultimii peste 13 ani. Criza memoriilor, care a dus la creșterea costurilor de producție și implicit a prețurilor telefoanelor, afectează în special segmentul dispozitivelor ieftine, unde livrările au scăzut cu până la 41%. În același timp, Samsung și Apple au ajuns să controleze împreună două treimi din piața europeană, potrivit datelor Counterpoint Research.",
+    "published": "2026-12-06T20:02:46",
+    "fetched": "2026-12-06T22:39:03.262642",
+    "title_uk": "Ринок смартфонів Європи на найнижчому рівні за 13 років",
+    "summary_uk": "У третьому кварталі 2026 року ринок смартфонів у Європі знизився на 18% порівняно з минулим роком. Це найнижчий обсяг поставок за останні 13 років. Найбільше постраждали дешеві моделі, поставки яких зменшилися на 41%. Samsung і Apple контролюють дві третини ринку.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зниження поставок дешевих смартфонів може вплинути на асортимент у ритейлі. Розгляньте можливість акценту на преміум-сегменті."
+    },
+    "tags": [
+      "ритейл",
+      "ціни-сировина"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Ринок смартфонів Європи на найнижчому рівні за 13 років",
+    "summary": "У третьому кварталі 2026 року ринок смартфонів у Європі знизився на 18% порівняно з минулим роком. Це найнижчий обсяг поставок за останні 13 років. Найбільше постраждали дешеві моделі, поставки яких зменшилися на 41%. Samsung і Apple контролюють дві третини ринку.",
+    "link": "https://www.economica.net/piata-smartphone-urilor-din-europa-la-cel-mai-scazut-nivel-din-ultimii-13-ani-telefoanele-ieftine-aproape-au-disparut-iar-segmentul-premium-devine-cel-mai-mare-din-piata_1001779.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "42a49457970e",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/whatsapp-anunta-o-schimbare-majora-pentru-utilizatorii-care-calatoresc-in-strainatate_1001816.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "WhatsApp anunță o schimbare majoră pentru utilizatorii care călătoresc în străinătate",
+    "body_orig": "WhatsApp își extinde serviciile dincolo de cele de mesagerie și anunță introducerea unei funcționalități care le va permite utilizatorilor să cumpere și să instaleze cartele eSIM pentru acces la internet mobil în timpul călătoriilor internaționale, fără să părăsească aplicația. Pentru lansarea noului serviciu, compania a încheiat parteneriate cu mai mulți operatori de telecomunicații și furnizori de eSIM.",
+    "published": "2026-12-06T20:02:22",
+    "fetched": "2026-12-06T22:39:03.262652",
+    "title_uk": "WhatsApp запускає продаж eSIM для мандрівників",
+    "summary_uk": "WhatsApp розширює свої послуги, дозволяючи користувачам купувати eSIM для доступу до мобільного інтернету під час подорожей. Новий сервіс реалізується через партнерства з кількома операторами зв'язку. Це дозволить користувачам залишатися на зв'язку без необхідності виходити з додатку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "технології"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "WhatsApp запускає продаж eSIM для мандрівників",
+    "summary": "WhatsApp розширює свої послуги, дозволяючи користувачам купувати eSIM для доступу до мобільного інтернету під час подорожей. Новий сервіс реалізується через партнерства з кількома операторами зв'язку. Це дозволить користувачам залишатися на зв'язку без необхідності виходити з додатку.",
+    "link": "https://www.economica.net/whatsapp-anunta-o-schimbare-majora-pentru-utilizatorii-care-calatoresc-in-strainatate_1001816.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a76b8a4810e2",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/pret-minim-porc_1001730.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Preț minim garantat la carnea de porc. Unii crescători solicită parlamentarilor să intervină în piață pentru a nu mai vinde în pierdere",
+    "body_orig": "Unii crescători de porci solicită deputaților stabilirea unui preț minim garantat al cărnii de porc. Ei spun că 2026 a fost singurul an în care au vândut aproape în întregime în pierdere.",
+    "published": "2026-12-06T19:51:39",
+    "fetched": "2026-12-06T22:39:03.262662",
+    "title_uk": "Виробники свинини в Румунії просять про мінімальну ціну",
+    "summary_uk": "Виробники свинини в Румунії звернулися до депутатів з проханням встановити мінімальну ціну на м'ясо. Вони зазначають, що 2026 рік став єдиним, коли вони майже повністю продавали продукцію зі збитками. Це питання може вплинути на ринок свинини в країні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Можливе підвищення цін на свинину в Румунії може вплинути на імпортні ціни в Україні. Рекомендується переглянути стратегії закупівель."
+    },
+    "tags": [
+      "регуляція",
+      "ціни-сировина",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Виробники свинини в Румунії просять про мінімальну ціну",
+    "summary": "Виробники свинини в Румунії звернулися до депутатів з проханням встановити мінімальну ціну на м'ясо. Вони зазначають, що 2026 рік став єдиним, коли вони майже повністю продавали продукцію зі збитками. Це питання може вплинути на ринок свинини в країні.",
+    "link": "https://www.economica.net/pret-minim-porc_1001730.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2589e869ed51",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/04/blizko-60-zakupivel-dlia-vidbudovi-energetiki-vidbulisia-bez-tenderiv/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Близько 60% закупівель для відбудови енергетики відбулися без тендерів — дослідження",
+    "body_orig": "Водночас аудитори виявили проблеми з будівництвом захисних споруд для енергооб'єктів. Із передбачених на ці роботи 35,9 млрд грн використали лише 18,7 млрд грн",
+    "published": "2026-12-06T15:12:08",
+    "fetched": "2026-12-06T22:38:48.501433",
+    "title_uk": "60% закупівель для відбудови енергетики без тендерів",
+    "summary_uk": "Дослідження показало, що близько 60% закупівель для відновлення енергетики в Україні відбулися без тендерів. Аудитори виявили проблеми з будівництвом захисних споруд, з 35.9 млрд грн на ці роботи використали лише 18.7 млрд грн.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "60% закупівель для відбудови енергетики без тендерів",
+    "summary": "Дослідження показало, що близько 60% закупівель для відновлення енергетики в Україні відбулися без тендерів. Аудитори виявили проблеми з будівництвом захисних споруд, з 35.9 млрд грн на ці роботи використали лише 18.7 млрд грн.",
+    "link": "https://ain.ua/2026/12/04/blizko-60-zakupivel-dlia-vidbudovi-energetiki-vidbulisia-bez-tenderiv/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e350eef3c636",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/ci-vimikati-reklamu-na-svyata-1-sicnya-v-mene-bulo-bagato-zayavok-i-maize-zodnoyi-pokupki-vz82ew",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Чи вимикати рекламу на свята: 1 січня в мене було багато заявок і майже жодної покупки",
+    "body_orig": "Щогрудня власники бізнесу запитують себе про одне й те саме: вимикати рекламу в Google на новорічні свята чи лишити? Моя відповідь коротка. Не вимикайте за звичкою і не подвоюйте бюджет за звичкою. Відкрийте звіт за минуле 1 січня і подивіться, скільки людей того дня вам заплатили. Саме заплатили. Заявки тут мало що показують.",
+    "published": "2026-12-06T22:10:00",
+    "fetched": "2026-12-06T22:38:50.353077",
+    "title_uk": "Не вимикайте рекламу на свята: аналіз 1 січня",
+    "summary_uk": "Власники бізнесу обговорюють, чи вимикати рекламу в Google під час новорічних свят. Автор радить не вимикати рекламу за звичкою і звертати увагу на реальні покупки, а не лише на заявки. Аналіз 1 січня показав, що кількість заявок не завжди корелює з продажами.",
+    "what_it_means": {
+      "ua_importer": "Необхідно аналізувати ефективність реклами під час свят, щоб оптимізувати витрати. Зосередьтеся на реальних продажах.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Аналізуйте дані про продажі під час свят, щоб коригувати рекламні стратегії на майбутнє."
+    },
+    "tags": [
+      "трейд-маркетинг",
+      "KPI-команди",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Не вимикайте рекламу на свята: аналіз 1 січня",
+    "summary": "Власники бізнесу обговорюють, чи вимикати рекламу в Google під час новорічних свят. Автор радить не вимикати рекламу за звичкою і звертати увагу на реальні покупки, а не лише на заявки. Аналіз 1 січня показав, що кількість заявок не завжди корелює з продажами.",
+    "link": "https://speka.ua/business/ci-vimikati-reklamu-na-svyata-1-sicnya-v-mene-bulo-bagato-zayavok-i-maize-zodnoyi-pokupki-vz82ew",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
