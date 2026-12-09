@@ -576520,5 +576520,2038 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "21304f7aa689",
+    "source": "Politico Europe",
+    "source_url": "https://www.politico.eu/article/eu-floats-funding-ukraine-from-e395b-crisis-fund/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "market": "eu",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "EU floats funding Ukraine from €395B crisis fund",
+    "body_orig": "European governments are discussing a new workaround to lock in financial support to Kyiv from 2028 to 2034.",
+    "published": "2026-12-08T18:07:17",
+    "fetched": "2026-12-09T01:40:31.220168",
+    "title_uk": "ЄС обговорює фінансування України з фонду €395 млрд",
+    "summary_uk": "Європейські уряди розглядають новий механізм фінансової підтримки України з 2028 по 2034 рік. Обговорення стосується використання кризового фонду обсягом €395 млрд. Це може забезпечити стабільність фінансування для Києва у довгостроковій перспективі.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "ЄС обговорює фінансування України з фонду €395 млрд",
+    "summary": "Європейські уряди розглядають новий механізм фінансової підтримки України з 2028 по 2034 рік. Обговорення стосується використання кризового фонду обсягом €395 млрд. Це може забезпечити стабільність фінансування для Києва у довгостроковій перспективі.",
+    "link": "https://www.politico.eu/article/eu-floats-funding-ukraine-from-e395b-crisis-fund/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "42839c92b9e4",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/biznes/jak-wykorzystac-dane-z-erp-w-bi-przewaga-dzieki-analizie-biznesowej/gbh8jzk",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Synergia ERP i BI. Jak przekuć dane w konkretne decyzje biznesowe?",
+    "body_orig": "Firma korzysta z systemu ERP i gromadzi dane o sprzedaży, kosztach, produkcji czy zapasach. Mimo to odpowiedź na proste pytanie biznesowe potrafi zająć kilka dni. Informacje trzeba pobrać z różnych modułów, zestawić w Excelu i wyjaśnić rozbieżności między raportami działów. Problemem nie jest brak danych, lecz trudność w uzyskaniu z nich jednej, wiarygodnej odpowiedzi, jak również czas potrzebny na jej otrzymanie.",
+    "published": "2026-12-08T23:00:00",
+    "fetched": "2026-12-09T01:40:32.927225",
+    "title_uk": "Системи ERP та BI: як дані впливають на бізнес-рішення",
+    "summary_uk": "Компанії, що використовують ERP-системи, стикаються з труднощами в отриманні швидких та точних відповідей на бізнес-запитання. Збір даних з різних модулів займає багато часу, а розбіжності між звітами ускладнюють аналіз. Це свідчить про потребу в інтеграції даних для покращення прийняття рішень.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Необхідно розглянути можливість інтеграції даних для покращення швидкості аналізу та прийняття рішень.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Впровадження інтегрованих систем може суттєво зменшити час на аналіз даних та підвищити ефективність прийняття рішень у категорійному менеджменті."
+    },
+    "tags": [
+      "виробництво",
+      "дистрибуція",
+      "категорійний-менеджмент"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Системи ERP та BI: як дані впливають на бізнес-рішення",
+    "summary": "Компанії, що використовують ERP-системи, стикаються з труднощами в отриманні швидких та точних відповідей на бізнес-запитання. Збір даних з різних модулів займає багато часу, а розбіжності між звітами ускладнюють аналіз. Це свідчить про потребу в інтеграції даних для покращення прийняття рішень.",
+    "link": "https://businessinsider.com.pl/biznes/jak-wykorzystac-dane-z-erp-w-bi-przewaga-dzieki-analizie-biznesowej/gbh8jzk",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "cf063addbdae",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/nieruchomosci/rynek-wtorny-mieszkan-zwalnia-pod-koniec-roku-ceny-wciaz-rosna/nkhjlsr",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Eksperci przewidują spowolnienie do wiosny. Końcówka roku sprzyja negocjacjom",
+    "body_orig": "W listopadzie mieszkań na rynku wtórnym szukało o blisko 40 proc. mniej osób niż we wrześniu. Mimo słabnącego popytu w dziewięciu z 12 analizowanych miast ceny ofertowe wzrosły w ciągu miesiąca. Jak wskazuje Grupa Morizon-Gratka, końcówka roku może jednak sprzyjać negocjacjom cenowym.",
+    "published": "2026-12-08T19:00:04",
+    "fetched": "2026-12-09T01:40:32.927251",
+    "title_uk": "Зниження попиту на житло в Польщі та можливість переговорів",
+    "summary_uk": "У листопаді попит на вторинному ринку житла в Польщі знизився на 40% у порівнянні з вереснем. Незважаючи на це, в дев'яти з дванадцяти міст ціни на житло зросли. Експерти вважають, що кінець року може бути сприятливим для цінових переговорів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори можуть скористатися зниженням попиту для переговорів з постачальниками про знижки на товари, що користуються попитом.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зниження попиту може вплинути на стратегії закупівлі та ціноутворення. Рекомендується переглянути плани на Q1 2027, щоб адаптуватися до змін на ринку."
+    },
+    "tags": [
+      "ціни-сировина",
+      "переговори-з-мережами",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Зниження попиту на житло в Польщі та можливість переговорів",
+    "summary": "У листопаді попит на вторинному ринку житла в Польщі знизився на 40% у порівнянні з вереснем. Незважаючи на це, в дев'яти з дванадцяти міст ціни на житло зросли. Експерти вважають, що кінець року може бути сприятливим для цінових переговорів.",
+    "link": "https://businessinsider.com.pl/nieruchomosci/rynek-wtorny-mieszkan-zwalnia-pod-koniec-roku-ceny-wciaz-rosna/nkhjlsr",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8c201a5a0ff6",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/technologie/ai-zmieni-swiat-jaki-znamy-sam-altman-o-gospodarce-i-firmach-przyszlosci/95ct2wt",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Sam Altman o gospodarce przyszłości. Zapowiada rewolucję w firmach",
+    "body_orig": "Sam Altman twierdzi, że startupy z \"trzema założycielami i flotą agentów AI\" dają przedsmak przyszłej gospodarki. Szef OpenAI twierdzi też, że algorytmy obniżą ceny towarów i usług.",
+    "published": "2026-12-08T18:37:23",
+    "fetched": "2026-12-09T01:40:32.927256",
+    "title_uk": "Сем Алтман прогнозує революцію в економіці з AI-стартапами",
+    "summary_uk": "Сем Алтман вважає, що стартапи з трьома засновниками та агентами AI є прикладом майбутньої економіки. Він стверджує, що алгоритми знизять ціни на товари та послуги. Це може змінити ринок і підвищити конкуренцію.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Сем Алтман прогнозує революцію в економіці з AI-стартапами",
+    "summary": "Сем Алтман вважає, що стартапи з трьома засновниками та агентами AI є прикладом майбутньої економіки. Він стверджує, що алгоритми знизять ціни на товари та послуги. Це може змінити ринок і підвищити конкуренцію.",
+    "link": "https://businessinsider.com.pl/technologie/ai-zmieni-swiat-jaki-znamy-sam-altman-o-gospodarce-i-firmach-przyszlosci/95ct2wt",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fa2dba26b8f9",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/gospodarka/ceny-gazu-senat-zdecydowal/05bcvbg",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Ceny gazu w 2027 r. Senat zdecydował",
+    "body_orig": "Senat we wtorek nie zaproponował poprawek do ustawy, która zamraża ceny gazu ziemnego dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych.",
+    "published": "2026-12-08T16:42:32",
+    "fetched": "2026-12-09T01:40:32.927273",
+    "title_uk": "Польща заморожує ціни на газ для домогосподарств до 2027 року",
+    "summary_uk": "Сенат Польщі ухвалив закон, що заморожує ціни на газ для захищених споживачів на рівні 197,29 зл/МВт·год до 2027 року. Це стосується 7,5 млн домогосподарств. Ціни залишаться незмінними, як і в 2026 році.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Це рішення може зменшити витрати на енергію для домогосподарств, що позитивно позначиться на споживчому попиті. Розгляньте можливість адаптації асортименту під нові потреби споживачів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "Польща заморожує ціни на газ для домогосподарств до 2027 року",
+    "summary": "Сенат Польщі ухвалив закон, що заморожує ціни на газ для захищених споживачів на рівні 197,29 зл/МВт·год до 2027 року. Це стосується 7,5 млн домогосподарств. Ціни залишаться незмінними, як і в 2026 році.",
+    "link": "https://businessinsider.com.pl/gospodarka/ceny-gazu-senat-zdecydowal/05bcvbg",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "cac3e14a8ee7",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/polska-przez-lata-ograniczala-szara-strefe-na-rynku-tytoniowym-trend-sie-odwrocil",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Polska przez lata ograniczała szarą strefę na rynku tytoniowym. Trend się odwrócił",
+    "body_orig": "Wartość papierosów przechwyconych na granicy polsko-białoruskiej wzrosła w I kwartale 2026 roku aż o 251 proc. rok do roku – wynika z danych Centrum Europejskiego Uniwersytetu Warszawskiego. Zaobserwowano też, że w Polsce ponownie rośnie udział nielegalnych wyrobów tytoniowych w rynku. Eksperci ostrzegają, że przemyt papierosów ma konsekwencje wykraczające poza straty budżetowe. Ich zdaniem proceder służy również finansowaniu reżimu Alaksandra Łukaszenki i destabilizacji wschodniej flanki NATO.\n2 grudnia Prokuratura Okręgowa w Łomży poinformowała o śledztwie w sprawie przemytu z Białorusi 30,5 tys. paczek papierosów. Z tej partii aż 28,5 tys. paczek pochodziło z objętej sankcjami fabryki w Grodnie. Prokuratura przedstawiła dwóm podejrzanym zarzuty m.in. na podstawie ustawy o przeciwdziałaniu wspieraniu agresji na Ukrainę oraz ochronie bezpieczeństwa narodowego.\nPrzemyt jako narzędzie wojny hybrydowej\nZdaniem ekspertów nielegalnego handlu wyrobami tytoniowymi na wschodniej granicy nie można rozpatrywać wyłącznie w kategoriach przestępczości gospodarczej. Przemyt może być jednym z narzędzi wojny hybrydowej, w której do osłabiania innych państw wykorzystuje się różne środki, m.in. presję gospodarczą, dezinformację i działania destabilizacyjne.\n– Dziś nikt nie ma absolutnie żadnych wątpliwości co do tego, że wszelkie działania, jakie mają miejsce na granicy Polski z Białorusią czy z obwodem królewieckim, są koordynowane przez służby rosyjskie i białoruskie. To element dobrze skoordynowanej wojny hybrydowej, która ma na celu nie tylko finansowanie rosyjskiego i białoruskiego agresora, ale także wprowadzanie chaosu i destabilizacji po naszej stronie wschodniej flanki NATO – mówi Szymon Stachowiak, doradca prezydenta RP Karola Nawrockiego.\nSzczególnym problemem dla służb jest przemyt drogą powietrzną. Według danych Straży Granicznej od początku 2026 roku do 30 listopada funkcjonariusze Podlaskiego Oddziału SG ujawnili papierosy przemycone z Białorusi za pomocą balonów meteorologicznych o łącznej szacunkowej wartości ponad 9,7 mln zł.\nZ podobnym problemem zmaga się Litwa, gdzie pojawienie się balonów nadlatujących z Białorusi wielokrotnie wymuszało wstrzymanie ruchu lotniczego. W grudniu 2025 roku Parlament Europejski uznał działania hybrydowe Białorusi wobec Litwy za część szerszej strategii Rosji, której celem jest osłabienie UE i NATO. W tym samym miesiącu Rada UE rozszerzyła zakres sankcji wobec Białorusi o działania hybrydowe wymierzone w państwa członkowskie.\nWedług prof. Daniela Boćkowskiego z Wydziału Stosunków Międzynarodowych Uniwersytetu w Białymstoku incydenty związane z przemytem pozwalają testować skuteczność procedur bezpieczeństwa NATO i Unii Europejskiej. Jednocześnie, jak wskazuje ekspert, nielegalny handel pozwala finansować cały proceder.\nSzara strefa w Polsce znów rośnie\nPo latach ograniczania nielegalnego obrotu papierosami w Polsce trend się odwrócił. Jak wynika z danych Instytutu Almares, w I kwartale 2026 roku udział nielegalnych",
+    "published": "2026-12-08T22:37:57",
+    "fetched": "2026-12-09T01:40:33.812409",
+    "title_uk": "В Польщі знову зростає тіньовий ринок тютюну",
+    "summary_uk": "У I кварталі 2026 року обсяги контрабанди сигарет на польсько-білоруському кордоні зросли на 251% порівняно з минулим роком. В Україні знову зростає частка нелегальних тютюнових виробів. Експерти вважають, що контрабанда може фінансувати агресію Білорусі та Росії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зростання контрабанди може вплинути на легальний ринок, зокрема на ціни та попит на легальні сигарети.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зверніть увагу на зростання нелегальних товарів у категорії тютюну. Можливо, варто переглянути стратегії просування та цінову політику."
+    },
+    "tags": [
+      "митниця",
+      "регуляція",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "В Польщі знову зростає тіньовий ринок тютюну",
+    "summary": "У I кварталі 2026 року обсяги контрабанди сигарет на польсько-білоруському кордоні зросли на 251% порівняно з минулим роком. В Україні знову зростає частка нелегальних тютюнових виробів. Експерти вважають, що контрабанда може фінансувати агресію Білорусі та Росії.",
+    "link": "https://300gospodarka.pl/news/polska-przez-lata-ograniczala-szara-strefe-na-rynku-tytoniowym-trend-sie-odwrocil",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2a6a6e127da4",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/banki-centralne-kontra-wall-street-kto-bedzie-dyktowal-ceny-zlota-w-2027-roku",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Banki centralne kontra Wall Street. Kto będzie dyktował ceny złota w 2027 roku?",
+    "body_orig": "Banki centralne kupiły w III kwartale 2026 r. netto 321 ton złota, o 42 proc. więcej niż rok wcześniej – wynika z danych Światowej Rady Złota (World Gold Council). Od początku stycznia do końca września ich zakupy netto sięgnęły 675 ton. Tymczasem globalny popyt na złoto w postaci sztabek i monet inwestycyjnych spadł w III kwartale o 19 proc. rok do roku, do 268 ton.\nZmiana struktury popytu jest coraz bardziej widoczna. Banki centralne kupują złoto z myślą o bezpieczeństwie rezerw i dywersyfikacji. Fundusze oraz inwestorzy finansowi częściej reagują na bieżące warunki rynkowe.\n– Widać tu wyraźnie, jak odmienne cele mają poszczególni gracze na rynku złota. Bank centralny nie działa jak fundusz inwestycyjny, nastawiony na maksymalizację stopy zwrotu. Tu liczy się długoterminowa dywersyfikacja i bezpieczeństwo rezerw, dlatego kilkumiesięczna korekta cen nie zmienia obranego kierunku – mówi Paweł Mazurek, prezes zarządu Mennicy Mazovia.\nBanki centralne wykorzystują przeceny złota\nOd początku 2022 r. do końca września 2026 r. banki centralne kupowały netto średnio blisko 84 tony złota miesięcznie. Znaczenie ma przy tym moment zakupów, bo gdy ceny spadają, część inwestorów wycofuje kapitał z rynku. Dla banków centralnych przecena może być jednak okazją do powiększenia rezerw po niższej cenie. Tak było w II i III kwartale 2026 r., gdy zakupy rosły przy niższych średnich notowaniach niż na początku roku.\nNie oznacza to, że popyt banków jest w stanie zatrzymać każdą przecenę. Ostatnia korekta sprowadziła cenę złota poniżej 4000 dolarów za uncję, po tym jak na początku 2026 r. notowania przekraczały 5000 dolarów.\n– Fakt, że ceny złota spadają pomimo wysokiej aktywności zakupowej banków centralnych, nie oznacza, że ich popyt nie ma stabilizującego wpływu na rynek. Niewykluczone, że bez zakupów tych instytucji skala ostatnich przecen byłaby większa. Nie należy jednak przeceniać ich możliwości – przy silnym odpływie kapitału inwestycyjnego nawet znaczące zakupy banków centralnych mogą nie wystarczyć do odwrócenia trendu spadkowego – wyjaśnia Mazurek.\nRosnące zakupy banków centralnych zbiegają się z większą niepewnością dotyczącą światowej gospodarki.\nRaport OECD „Economic Outlook” wymienia wśród głównych zagrożeń sytuację na rynkach energii, napięcia handlowe i pogorszenie warunków finansowych. Międzynarodowy Fundusz Walutowy zwraca uwagę również na problemy związane z finansami publicznymi, kosztami obsługi długu i cenami surowców.\nW takim otoczeniu złoto ma dla banków centralnych jedną istotną cechę: nie jest zobowiązaniem innej instytucji.\n– Fizyczne złoto, w odróżnieniu od obligacji, nie jest czyimś zobowiązaniem, co pomaga ograniczać ekspozycję na kondycję poszczególnych walut i instytucji w momentach kryzysów finansowych, napięć geopolitycznych czy sankcji – mówi prezes Mennicy Mazovia.\nNBP w III kwartale ustąpił tylko Chinom\nWśród największych kupujących znajduje się Narodowy Bank Polski. W III kwartale 2026 r. polskie rezerwy zwiększyły się o około 40",
+    "published": "2026-12-08T21:20:30",
+    "fetched": "2026-12-09T01:40:33.812436",
+    "title_uk": "Центральні банки активно купують золото, попит на інвестиційні монети знижується",
+    "summary_uk": "У III кварталі 2026 року центральні банки купили 321 тонну золота, що на 42% більше, ніж роком раніше. Загалом з початку року їхні закупівлі склали 675 тонн. Водночас глобальний попит на золото у вигляді інвестиційних монет знизився на 19% до 268 тонн.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Центральні банки активно купують золото, попит на інвестиційні монети знижується",
+    "summary": "У III кварталі 2026 року центральні банки купили 321 тонну золота, що на 42% більше, ніж роком раніше. Загалом з початку року їхні закупівлі склали 675 тонн. Водночас глобальний попит на золото у вигляді інвестиційних монет знизився на 19% до 268 тонн.",
+    "link": "https://300gospodarka.pl/news/banki-centralne-kontra-wall-street-kto-bedzie-dyktowal-ceny-zlota-w-2027-roku",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "7aca9581a00e",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/rekrutacje-hamuja-ale-nie-w-finansach-tam-popyt-na-pracownikow-jest-najwyzszy",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Rekrutacje hamują, ale nie w finansach. Tam popyt na pracowników jest najwyższy",
+    "body_orig": "Firmy nadal chcą zatrudniać, ale robią to coraz ostrożniej. Prognoza netto zatrudnienia na początek 2027 roku spadła do +14 proc., a ponad połowa pracodawców nie planuje żadnych zmian w zespołach. Są jednak branże, w których popyt na nowych pracowników jest wyraźnie wyższy niż w reszcie rynku.\n51 proc. pracodawców nie planuje żadnych zmian kadrowych w I kwartale 2027 roku. 31 proc. firm chce zwiększyć liczbę pracowników, zaś 17 proc. liczy się z koniecznością redukcji zatrudnienia. Z raportu Barometr ManpowerGroup Perspektywy Zatrudnienia wynika też, że co setny pracodawca jeszcze nie podjął takich decyzji na najbliższe miesiące. Największy popyt na pracowników zapowiadają firmy w finansach, turystyce i logistyce.\nRynek pracy wchodzi w etap stabilizacji\nWedług raportu Barometr ManpowerGroup Perspektyw Zatrudnienia prognoza netto zatrudnienia, odzwierciedlająca nastroje rekrutacyjne pracodawców w Polsce to +14 proc. Wynik ten jest niższy o 4 pkt proc. w ujęciu kwartalnym. Względem zeszłorocznego badania również odnotował spadek o 8 pkt proc.\n– Przed nami pierwszy kwartał 2027 roku. Jak co roku jego początek przynosi nową energię, ale także skłania do uważnej obserwacji trendów, które będą kształtować rynek pracy w nadchodzących miesiącach. Nastroje polskich pracodawców nieco wyhamowały. Możemy mówić o swego rodzaju stabilizacji rynku pracy – mówi dyrektor generalny ManpowerGroup w Polsce Tomasz Walenczak.\nDodaje, że nieznacznie wyższy odsetek firm prognozujących cięcia etatów wskazuje na to, że po okresie intensywnych rekrutacji i rozbudowy zespołów wiele organizacji weszło w etap stabilizacji. Teraz uważnie obserwują sytuację w swoich branżach oraz całej gospodarce.\n– Niestety, konsekwencją tego bywa konieczność ograniczenia liczby etatów. Jest to również efekt sezonowych zmian zapotrzebowania na pracowników. Nie można także pomijać wpływu automatyzacji i sztucznej inteligencji. Coraz więcej prostych, powtarzalnych zadań może być dziś realizowanych przy wsparciu nowych technologii, co przekłada się na spadek zapotrzebowania na część stanowisk. Cieszy nadal wysoki odsetek firm planujących powiększanie zespołów. To znak, że polskie organizacje nadal rozwijają się i nieustannie chcą sięgać po więcej, realizować ambitne cele biznesowe, wspierając się o nowe osoby, poszukując nowych kompetencji i świeżego spojrzenia na rynek – tłumaczy dyrektor generalny.\nNajwięcej rekrutacji w finansach, turystyce i logistyce\nNajwiększe zainteresowanie powiększaniem zespołów w I kw. 2027 roku zadeklarowały organizacje z branży finansów &amp; ubezpieczeń (+39 proc.), a także hotelarstwa, gastronomii i turystyki (+27 proc.). Nieco mniejsze, ale nadal wysokie zapotrzebowanie na nowe talenty zauważalne będzie również w handlu i logistyce (+20 proc.) oraz produkcji przemysłowej (+17 proc.). O planach rekrutacyjnych na podobnym poziomie mówią także pracodawcy z branży budownictwa &amp; nieruchomości (+9 proc.), informacji i komunikacji (+9 proc.), jak również sektora publi",
+    "published": "2026-12-08T19:54:51",
+    "fetched": "2026-12-09T01:40:33.812456",
+    "title_uk": "Польські компанії обережно планують нові набори працівників",
+    "summary_uk": "Прогноз чистого найму в Польщі на початок 2027 року знизився до +14%. 51% роботодавців не планують змін у командах, 31% хоче збільшити кількість працівників, а 17% розглядають скорочення. Найбільший попит на нових працівників спостерігається у фінансовій сфері, туризмі та логістиці.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Польські дистриб'ютори можуть очікувати стабільність у попиті на працівників, що може вплинути на обсяги закупівель у секторах з високим попитом.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зміни в ринку праці можуть вплинути на доступність кадрів у секторах, де спостерігається зростання попиту, що варто враховувати при плануванні закупівель."
+    },
+    "tags": [
+      "робота-з-байєрами",
+      "логістика",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Польські компанії обережно планують нові набори працівників",
+    "summary": "Прогноз чистого найму в Польщі на початок 2027 року знизився до +14%. 51% роботодавців не планують змін у командах, 31% хоче збільшити кількість працівників, а 17% розглядають скорочення. Найбільший попит на нових працівників спостерігається у фінансовій сфері, туризмі та логістиці.",
+    "link": "https://300gospodarka.pl/news/rekrutacje-hamuja-ale-nie-w-finansach-tam-popyt-na-pracownikow-jest-najwyzszy",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "43c63defbf75",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/black-friday-stracil-korone-na-allegro-polacy-polowali-na-promocje-w-cyber-monday",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Black Friday stracił koronę na Allegro. Polacy polowali na promocje w Cyber Monday",
+    "body_orig": "Black Friday stracił pozycję lidera listopadowych wyprzedaży na Allegro. W 2026 roku największą sprzedaż platforma odnotowała podczas Cyber Monday, który przypadł na 30 listopada. Na zakupowych listach Polaków znalazły się zarówno smartfony z najwyższej półki cenowej i konsole do gier, jak i zapasy chemii gospodarczej. Na zakup niektórych produktów konsumenci mieli mniej niż pół minuty.\nTegoroczna akcja Black Weeks na Allegro trwała od 2 do 30 listopada. Jak wynika z danych opublikowanych przez platformę 8 grudnia, konsumenci wykorzystywali listopadowe obniżki cen do realizacji wcześniej zaplanowanych wydatków, zakupu świątecznych prezentów oraz uzupełniania domowych zapasów przed zimą. Allegro nie ujawniło jednak wartości sprzedaży ani tego, o ile tegoroczny Cyber Monday wyprzedził Black Friday.\nCyber Monday zdetronizował Black Friday\nW tym roku to ostatni poniedziałek listopada, a nie tradycyjny piątek wyprzedaży, przyciągnął największą aktywność zakupową na Allegro. Co więcej, sprzedaż podczas tegorocznego Cyber Monday była wyraźnie wyższa niż w Black Friday 28 listopada 2025 r., kiedy platforma odnotowała najlepszy wynik ubiegłorocznej edycji Black Weeks.\nNajgorętsza godzina całej tegorocznej akcji przypadła między 11:00 a 12:00 w Cyber Monday. To właśnie wtedy użytkownicy Allegro najintensywniej robili zakupy.\nW przypadku niektórych promocji o powodzeniu zakupu decydowały sekundy. Oferty dziesięciu najszybciej sprzedających się produktów wyczerpały się w czasie krótszym niż 30 sekund od ich uruchomienia.\nWśród nich dominowała elektronika, zwłaszcza sprzęt dla graczy. Błyskawicznie znikały m.in. karty graficzne Radeon RX 9070 XT marek Sapphire i Gigabyte oraz konsole PlayStation 5. Równie szybko kupujący wyczerpali promocyjne pule laptopów MacBook Neo, słuchawek AirPods Pro 3, smartfonów z serii iPhone 17 czy 55-calowych telewizorów Samsung Neo QLED. Platforma nie podała, ile sztuk poszczególnych produktów udostępniono w ramach tych promocji.\nPolacy nie żałowali pieniędzy na elektronikę...\nWśród najpopularniejszych produktów z wyższej półki cenowej królowały smartfony. Szczególnym zainteresowaniem cieszyły się iPhone 18 Pro w kolorze burgundowym, iPhone 17 Pro w wersjach srebrnej i pomarańczowej oraz POCO F9 Ultra Black.\nListopadowe wyprzedaże były też okazją do zakupu droższego wyposażenia domu. W czołówce znalazły się m.in. dwukomorowa frytkownica beztłuszczowa Ninja MAX Dual Zone, automatyczny ekspres ciśnieniowy De’Longhi oraz składana bieżnia elektryczna marki Zipro.\nNie zabrakło również znacznie bardziej nietypowych zakupów. Wśród najdroższych pojedynczych zamówień podczas tegorocznych Black Weeks Allegro wymienia karty graficzne RTX 5090, profesjonalną spawarkę laserową z komputerowo sterowaną wycinarką, a nawet traktorki ogrodowe.\n...ale kupili też zapasy na zimę\nJednak gdy za kryterium popularności przyjmiemy liczbę sprzedanych sztuk, a nie zainteresowanie droższymi produktami, wyłania się zupełnie inny obraz listopadowych zakupów. P",
+    "published": "2026-12-08T18:29:18",
+    "fetched": "2026-12-09T01:40:33.812471",
+    "title_uk": "Cyber Monday обійшов Black Friday на Allegro",
+    "summary_uk": "Cyber Monday став найуспішнішим днем листопадових розпродажів на Allegro, обійшовши Black Friday. Найбільша активність покупців спостерігалася між 11:00 та 12:00. Продукти, такі як ігрові консолі та смартфони, розпродавалися за лічені секунди. Allegro не розкриває точні цифри продажів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори, які працюють з електронікою, можуть очікувати зростання попиту на продукцію в період розпродажів. Рекомендується планувати запаси з урахуванням високої активності покупців.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Розпродажі показують, що електроніка та побутова техніка користуються високим попитом. Рекомендується переглянути асортимент і підготувати акції на ці категорії в наступні періоди."
+    },
+    "tags": [
+      "ритейл",
+      "дистрибуція",
+      "промо-акції"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Cyber Monday обійшов Black Friday на Allegro",
+    "summary": "Cyber Monday став найуспішнішим днем листопадових розпродажів на Allegro, обійшовши Black Friday. Найбільша активність покупців спостерігалася між 11:00 та 12:00. Продукти, такі як ігрові консолі та смартфони, розпродавалися за лічені секунди. Allegro не розкриває точні цифри продажів.",
+    "link": "https://300gospodarka.pl/news/black-friday-stracil-korone-na-allegro-polacy-polowali-na-promocje-w-cyber-monday",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "24a9cb1028ac",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gielda/ze-pak-blisko-wycofania-z-gieldy-rodzina-solorzow-kupila-14-47-mln-akcji-7359469544425856a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "ZE PAK blisko wycofania z giełdy. Rodzina Solorzów kupiła 14,47 mln akcji",
+    "body_orig": "W wezwaniu na akcje ZE PAK zawarto transakcje obejmujące 14,47 mln walorów. Po ich rozliczeniu udział podmiotu kontrolowanego przez dzieci Zygmunta Solorza wzrośnie do 94,43 proc., czyli niemal do poziomu umożliwiającego przymusowy wykup pozostałych akcji.",
+    "published": "2026-12-08T16:24:44",
+    "fetched": "2026-12-09T01:40:34.636887",
+    "title_uk": "Сім'я Солорзів купила 14,5 млн акцій ZE PAK",
+    "summary_uk": "Сім'я Солорзів завершила угоду з викупу 14,5 млн акцій ZE PAK. Після цього їхня частка в компанії зросте до 94%. Це наближає компанію до можливого примусового викупу решти акцій.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Сім'я Солорзів купила 14,5 млн акцій ZE PAK",
+    "summary": "Сім'я Солорзів завершила угоду з викупу 14,5 млн акцій ZE PAK. Після цього їхня частка в компанії зросте до 94%. Це наближає компанію до можливого примусового викупу решти акцій.",
+    "link": "https://www.money.pl/gielda/ze-pak-blisko-wycofania-z-gieldy-rodzina-solorzow-kupila-14-47-mln-akcji-7359469544425856a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c027fbe02733",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/firma/etat-czy-ryczalt-ekspert-o-podatkach-i-ryzyku-w-biznesie-7359469030078848a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Etat czy ryczałt? Ekspert o podatkach i ryzyku w biznesie",
+    "body_orig": "Kamil Sobolewski analizuje obciążenia podatkowe w Polsce. Porównuje umowę o pracę z ryczałtem. Wskazuje na ryzyka działalności gospodarczej. Zwraca uwagę na wysokie koszty pracy i pułapki systemu podatkowego. Przedsiębiorcy ponoszą koszty nawet przy braku dochodów.",
+    "published": "2026-12-08T16:00:25",
+    "fetched": "2026-12-09T01:40:34.636893",
+    "title_uk": "Експерт аналізує податкові ризики для бізнесу в Польщі",
+    "summary_uk": "Каміль Соболевський порівняв умови праці за трудовим договором і на основі річного податку в Польщі. Він зазначає високі витрати на працю та ризики, пов'язані з податковою системою. Підприємці стикаються з витратами навіть без доходів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Високі податкові навантаження можуть вплинути на ціноутворення та маржу. Розгляньте оптимізацію витрат.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "податки",
+      "регуляція"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Експерт аналізує податкові ризики для бізнесу в Польщі",
+    "summary": "Каміль Соболевський порівняв умови праці за трудовим договором і на основі річного податку в Польщі. Він зазначає високі витрати на працю та ризики, пов'язані з податковою системою. Підприємці стикаються з витратами навіть без доходів.",
+    "link": "https://www.money.pl/firma/etat-czy-ryczalt-ekspert-o-podatkach-i-ryzyku-w-biznesie-7359469030078848a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8d0f73f088cb",
+    "source": "Liga.Бізнес",
+    "source_url": "https://biz.liga.net/transport/news/ukrzaliznitsya-poluchila-bolee-1-1-mln-relsovyh-skreplenii-dlya-remonta-300-km-putei",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "general",
+    "title_orig": "Укрзалізниця получила более 1,1 млн рельсовых скреплений для ремонта 300 км путей",
+    "body_orig": "Закупленные на средства ЕБРР скрепления использовали для ремонта на маршрутах Киев – Львов – Ужгород и Киев – Одесса",
+    "published": "2026-12-08T18:09:36",
+    "fetched": "2026-12-09T01:40:39.150578",
+    "title_uk": "Укрзалізниця отримала 1,1 млн рельсових скреплень для ремонту",
+    "summary_uk": "Укрзалізниця закупила понад 1,1 млн рельсових скреплень на €1.25 млн від ЄБРР. Вони будуть використані для ремонту 300 км шляхів на маршрутах Київ – Львів – Ужгород та Київ – Одеса. Це покращить інфраструктуру залізничного сполучення.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Укрзалізниця отримала 1,1 млн рельсових скреплень для ремонту",
+    "summary": "Укрзалізниця закупила понад 1,1 млн рельсових скреплень на €1.25 млн від ЄБРР. Вони будуть використані для ремонту 300 км шляхів на маршрутах Київ – Львів – Ужгород та Київ – Одеса. Це покращить інфраструктуру залізничного сполучення.",
+    "link": "https://biz.liga.net/transport/news/ukrzaliznitsya-poluchila-bolee-1-1-mln-relsovyh-skreplenii-dlya-remonta-300-km-putei",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6e7ab599ba55",
+    "source": "Liga.Бізнес",
+    "source_url": "https://biz.liga.net/other-industries/news/auktsiony-na-promyshlennyi-lov-ryby-prinesli-v-byudzhet-44-2-mln-grn-skolko-ushlo-na-zarybivanie",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "general",
+    "title_orig": "Аукционы на вылов рыбы принесли бюджету 44,2 млн грн – на 15% меньше, чем в прошлом году",
+    "body_orig": "За право промысла на отдельных водоемах соревновались до восьми участников",
+    "published": "2026-12-08T15:48:49",
+    "fetched": "2026-12-09T01:40:39.150621",
+    "title_uk": "Аукціони на вилов риби принесли 44 млн грн бюджету",
+    "summary_uk": "Аукціони на право вилову риби принесли бюджету 44 млн грн, що на 15% менше, ніж минулого року. У змаганнях брали участь до восьми учасників. Це свідчить про зменшення інтересу до риболовлі в Україні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Аукціони на вилов риби принесли 44 млн грн бюджету",
+    "summary": "Аукціони на право вилову риби принесли бюджету 44 млн грн, що на 15% менше, ніж минулого року. У змаганнях брали участь до восьми учасників. Це свідчить про зменшення інтересу до риболовлі в Україні.",
+    "link": "https://biz.liga.net/other-industries/news/auktsiony-na-promyshlennyi-lov-ryby-prinesli-v-byudzhet-44-2-mln-grn-skolko-ushlo-na-zarybivanie",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "158b684a0b20",
+    "source": "Anadolu Agency EN",
+    "source_url": "https://www.aa.com.tr/en/americas/us-stocks-rebound-ahead-of-federal-reserve-rate-decision/4152524",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "US stocks rebound ahead of Federal Reserve rate decision",
+    "body_orig": "Software and cybersecurity shares lead Wall Street recovery after 2-day slide as investors await Wednesday's Fed policy announcement",
+    "published": "2026-12-08T22:14:56",
+    "fetched": "2026-12-09T01:40:41.903228",
+    "title_uk": "Фондові індекси США відновлюються перед рішенням ФРС",
+    "summary_uk": "Акції програмного забезпечення та кібербезпеки сприяли відновленню Wall Street після двох днів падіння. Інвестори очікують на оголошення політики ФРС у середу. Це може вплинути на ринкові настрої та інвестиційні рішення.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Фондові індекси США відновлюються перед рішенням ФРС",
+    "summary": "Акції програмного забезпечення та кібербезпеки сприяли відновленню Wall Street після двох днів падіння. Інвестори очікують на оголошення політики ФРС у середу. Це може вплинути на ринкові настрої та інвестиційні рішення.",
+    "link": "https://www.aa.com.tr/en/americas/us-stocks-rebound-ahead-of-federal-reserve-rate-decision/4152524",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d79b7c267cca",
+    "source": "Anadolu Agency EN",
+    "source_url": "https://www.aa.com.tr/en/economy/most-german-firms-expect-no-economic-recovery-in-2027-survey/4152477",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Most German firms expect no economic recovery in 2027: Survey",
+    "body_orig": "Over half of German companies foresee no changes in economic conditions next year while only 16.2% anticipate improvement, while auto, chemicals, services, retail, construction sectors remain dominated by pessimism, IFOInstitute reports",
+    "published": "2026-12-08T21:09:32",
+    "fetched": "2026-12-09T01:40:41.903240",
+    "title_uk": "Більшість німецьких компаній не очікують економічного відновлення до 2027",
+    "summary_uk": "Більше половини німецьких компаній не прогнозують змін в економічних умовах наступного року. Лише 16% очікують покращення. Найбільший песимізм спостерігається в автомобільній, хімічній, сервісній, роздрібній та будівельній галузях, згідно з даними IFO Institute.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "економіка",
+      "ринок"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Більшість німецьких компаній не очікують економічного відновлення до 2027",
+    "summary": "Більше половини німецьких компаній не прогнозують змін в економічних умовах наступного року. Лише 16% очікують покращення. Найбільший песимізм спостерігається в автомобільній, хімічній, сервісній, роздрібній та будівельній галузях, згідно з даними IFO Institute.",
+    "link": "https://www.aa.com.tr/en/economy/most-german-firms-expect-no-economic-recovery-in-2027-survey/4152477",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "aa9a4b8f222d",
+    "source": "Anadolu Agency EN",
+    "source_url": "https://www.aa.com.tr/en/economy/us-trade-deficit-jumps-15-to-1203b-in-oct-as-tech-imports-surge/4152256",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "US trade deficit jumps 15% to $120.3B in Oct as tech imports surge",
+    "body_orig": "Imports rise 5.8% as shipments of computer accessories, semiconductors increase; exports gain 2.8%",
+    "published": "2026-12-08T17:20:09",
+    "fetched": "2026-12-09T01:40:41.903258",
+    "title_uk": "Торговий дефіцит США зріс на 15% до $120.3 млрд у жовтні",
+    "summary_uk": "У жовтні імпорт США зріс на 6% через збільшення постачань комп'ютерних аксесуарів та напівпровідників. Експорт зріс на 3%. Загальний дефіцит досяг $120.3 млрд.",
+    "what_it_means": {
+      "ua_importer": "Зростання імпорту США може вплинути на українських імпортерів, які працюють з американськими постачальниками, оскільки це може призвести до підвищення цін на техніку та компоненти.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "імпорт",
+      "експорт",
+      "логістика"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Торговий дефіцит США зріс на 15% до $120.3 млрд у жовтні",
+    "summary": "У жовтні імпорт США зріс на 6% через збільшення постачань комп'ютерних аксесуарів та напівпровідників. Експорт зріс на 3%. Загальний дефіцит досяг $120.3 млрд.",
+    "link": "https://www.aa.com.tr/en/economy/us-trade-deficit-jumps-15-to-1203b-in-oct-as-tech-imports-surge/4152256",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "5016559e973a",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/volkswagenden-7-bin-500-pozisyonu-azaltma-ve-gelir-tahmini-revizyonu/4152423",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Volkswagen'den 7 bin 500 pozisyonu azaltma ve gelir tahmini revizyonu",
+    "body_orig": "Volkswagen Group, çoğu Almanya'daki dolaylı birimlerde olmak üzere, yaklaşık 7 bin 500 pozisyonu azaltmayı planladığını ve 2026 yılı satış geliri beklentisini yaklaşık 315 milyar avrodan 310 milyar avro seviyesine indirdiğini duyurdu.",
+    "published": "2026-12-08T20:25:28",
+    "fetched": "2026-12-09T01:40:42.656022",
+    "title_uk": "Volkswagen скоротить 7500 робочих місць і знизить прогноз доходів",
+    "summary_uk": "Volkswagen Group оголосив про плани скоротити близько 7500 робочих місць, переважно в Німеччині. Компанія також знизила прогноз доходів на 2026 рік з €315 млрд до €310 млрд. Це рішення пов'язане з оптимізацією витрат та адаптацією до змін на ринку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Volkswagen скоротить 7500 робочих місць і знизить прогноз доходів",
+    "summary": "Volkswagen Group оголосив про плани скоротити близько 7500 робочих місць, переважно в Німеччині. Компанія також знизила прогноз доходів на 2026 рік з €315 млрд до €310 млрд. Це рішення пов'язане з оптимізацією витрат та адаптацією до змін на ринку.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/volkswagenden-7-bin-500-pozisyonu-azaltma-ve-gelir-tahmini-revizyonu/4152423",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "f480b690e789",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/spkden-borclanma-araci-ve-kira-sertifikasi-ihraclarina-onay/4152372",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "SPK'den borçlanma aracı ve kira sertifikası ihraçlarına onay",
+    "body_orig": "Sermaye Piyasası Kurulu (SPK), çeşitli şirketlerin borçlanma aracı ihracı ile kira sertifikası ve varlığa dayalı menkul kıymet (VDMK) ihracı başvurularını onayladı.",
+    "published": "2026-12-08T19:26:38",
+    "fetched": "2026-12-09T01:40:42.656034",
+    "title_uk": "Турецький регулятор схвалив випуск боргових інструментів",
+    "summary_uk": "Служба капітальних ринків Туреччини (SPK) затвердила заявки на випуск боргових інструментів, орендних сертифікатів та цінних паперів, забезпечених активами. Це дозволить компаніям залучити додаткові фінансові ресурси. Конкретні суми та учасники не вказані.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це відкриває можливості для турецьких виробників залучати фінансування через нові інструменти. Виробники можуть розглянути можливість використання боргових інструментів для розширення бізнесу.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "інвестиції"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Турецький регулятор схвалив випуск боргових інструментів",
+    "summary": "Служба капітальних ринків Туреччини (SPK) затвердила заявки на випуск боргових інструментів, орендних сертифікатів та цінних паперів, забезпечених активами. Це дозволить компаніям залучити додаткові фінансові ресурси. Конкретні суми та учасники не вказані.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/spkden-borclanma-araci-ve-kira-sertifikasi-ihraclarina-onay/4152372",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "32a29de603e2",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-7-milyona-ulasti/4152267",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "THY'nin taşıdığı yolcu sayısı 11 ayda 88,7 milyona ulaştı",
+    "body_orig": "Türk Hava Yolları (THY), bu yılın ocak-kasım döneminde yüzde 85,2 dolulukla 88 milyon 700 bin yolcu taşıdı.",
+    "published": "2026-12-08T17:33:04",
+    "fetched": "2026-12-09T01:40:42.656046",
+    "title_uk": "Turkish Airlines перевезла 89 млн пасажирів за 11 місяців",
+    "summary_uk": "Turkish Airlines (THY) за період січень-листопад перевезла 89 млн пасажирів з рівнем заповнюваності 85%. Це свідчить про відновлення попиту на авіаперевезення після пандемії. Компанія продовжує нарощувати обсяги перевезень.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зростання пасажиропотоку може свідчити про підвищення попиту на товари в Україні та Польщі, що може бути корисним для турецьких виробників, які планують експансію.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Turkish Airlines перевезла 89 млн пасажирів за 11 місяців",
+    "summary": "Turkish Airlines (THY) за період січень-листопад перевезла 89 млн пасажирів з рівнем заповнюваності 85%. Це свідчить про відновлення попиту на авіаперевезення після пандемії. Компанія продовжує нарощувати обсяги перевезень.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-7-milyona-ulasti/4152267",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e184c55a487e",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/iskur-11-ayda-1-4-milyona-yakin-ise-yerlestirmeye-aracilik-etti/4152243",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "İŞKUR, 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık etti",
+    "body_orig": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumu (İŞKUR) aracılığıyla 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık ettiklerini bildirdi.",
+    "published": "2026-12-08T16:58:04",
+    "fetched": "2026-12-09T01:40:42.656057",
+    "title_uk": "Туреччина допомогла працевлаштувати 1.4 млн осіб за 11 місяців",
+    "summary_uk": "Міністр праці та соціального забезпечення Туреччини повідомив, що за 11 місяців 2026 року через Туреччину İş Kur було працевлаштовано близько 1.4 млн осіб. Це свідчить про активну діяльність державної служби зайнятості в країні. Ініціативи спрямовані на зменшення безробіття та підтримку економіки.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це позитивний сигнал для турецьких виробників, які шукають нові ринки. Зростання зайнятості може підвищити купівельну спроможність населення.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "робота-з-байєрами"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Туреччина допомогла працевлаштувати 1.4 млн осіб за 11 місяців",
+    "summary": "Міністр праці та соціального забезпечення Туреччини повідомив, що за 11 місяців 2026 року через Туреччину İş Kur було працевлаштовано близько 1.4 млн осіб. Це свідчить про активну діяльність державної служби зайнятості в країні. Ініціативи спрямовані на зменшення безробіття та підтримку економіки.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/iskur-11-ayda-1-4-milyona-yakin-ise-yerlestirmeye-aracilik-etti/4152243",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "531416a3db0a",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/te-inspira/harghita-despre-antreprenoriat-traditii-si-turism/un-antreprenor-care-a-studiat-in-cluj-s-a-intors-acasa-in-harghita-pentru-a-lansa-un-atelier-de-prelucrare-a-lemnului-acum-produce-ladite-pentru-fermieri-din-romania-austria-si-franta-23298356",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Un antreprenor care a studiat în Cluj s-a întors acasă, în Harghita, pentru a lansa un atelier de prelucrare a lemnului. Acum, produce lădiţe pentru fermieri din România, Austria şi Franţa",
+    "body_orig": "",
+    "published": "2026-12-08T22:07:00",
+    "fetched": "2026-12-09T01:40:43.980740",
+    "title_uk": "Підприємець з Румунії запустив виробництво дерев'яних ящиків",
+    "summary_uk": "Підприємець, який навчався в Клужі, повернувся до Харагіти для відкриття майстерні з обробки дерева. Він виробляє ящики для фермерів з Румунії, Австрії та Франції. Це створює нові можливості для місцевих постачальників та фермерів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Підприємець з Румунії запустив виробництво дерев'яних ящиків",
+    "summary": "Підприємець, який навчався в Клужі, повернувся до Харагіти для відкриття майстерні з обробки дерева. Він виробляє ящики для фермерів з Румунії, Австрії та Франції. Це створює нові можливості для місцевих постачальників та фермерів.",
+    "link": "https://www.zf.ro/te-inspira/harghita-despre-antreprenoriat-traditii-si-turism/un-antreprenor-care-a-studiat-in-cluj-s-a-intors-acasa-in-harghita-pentru-a-lansa-un-atelier-de-prelucrare-a-lemnului-acum-produce-ladite-pentru-fermieri-din-romania-austria-si-franta-23298356",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "0045183a148e",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/economia-verde/pagina-verde-tendinte-nimic-nu-se-pierde-totul-se-repara-ce-arata-evolutia-firmelor-care-repara-incaltaminte-ceasuri-sau-bijuterii-23298497",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Pagina verde. Tendinţe. Nimic nu se pierde, totul se repară. Ce arată evoluţia firmelor care repară încălţăminte, ceasuri sau bijuterii?",
+    "body_orig": "Profitul companiilor care se ocupă cu repararea încălţămintei a crescut de la 100.000 de lei în 2024 la 1,4 mil. lei în 2025, iar profitul firmelor care repară ceasuri şi bijuterii a crescut cu 37% în aceeaşi perioadă, arată datele centralizate de platforma Bridge-to-Information.",
+    "published": "2026-12-08T22:07:00",
+    "fetched": "2026-12-09T01:40:43.980753",
+    "title_uk": "Прибуток компаній з ремонту взуття та годинників зріс",
+    "summary_uk": "Прибуток фірм, що займаються ремонтом взуття, зріс з 100 тис. до 1.4 млн. леїв у 2025 році. Компанії, що ремонтують годинники та ювелірні вироби, показали зростання на 37% за той же період. Дані надані платформою Bridge-to-Information.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зростання прибутків у сегменті ремонту може свідчити про підвищений попит на послуги, що варто врахувати при плануванні асортименту в ритейлі."
+    },
+    "tags": [
+      "виробництво",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Прибуток компаній з ремонту взуття та годинників зріс",
+    "summary": "Прибуток фірм, що займаються ремонтом взуття, зріс з 100 тис. до 1.4 млн. леїв у 2025 році. Компанії, що ремонтують годинники та ювелірні вироби, показали зростання на 37% за той же період. Дані надані платформою Bridge-to-Information.",
+    "link": "https://www.zf.ro/economia-verde/pagina-verde-tendinte-nimic-nu-se-pierde-totul-se-repara-ce-arata-evolutia-firmelor-care-repara-incaltaminte-ceasuri-sau-bijuterii-23298497",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "989371b51866",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/concordia-hub-nord-vest-forum-dezvoltare-vorbit-numele-dumneavoastra-statul-elaborat-decizie-afecteaza-businessul-n-vorbit-nimeni-decizia-buna-e-noroc-rea-acela-costul-23298553",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "CONCORDIA HUB NORD-VEST - Forum pentru dezvoltare: „Cine a vorbit în numele dumneavoastră atunci când statul a elaborat o decizie care vă afectează businessul? Dacă n-a vorbit nimeni şi decizia este bună, e noroc. Dacă este rea, acela este costul“",
+    "body_orig": "O lege prost gândită, o taxă intro­dusă peste noapte sau o reglementare elaborată fără consultarea celor care tre­buie să o aplice pot genera costuri pe care companiile nu le-au prevăzut în planurile de business, dar care pot decide supravieţuirea lor. Pentru ca interesele lor să fie luate în considerare, companiile nu se mai pot limita la a reacţiona atunci când autori­tăţile anunţă modificări legislative sau fiscale. Dialogul cu statul trebuie să fie per­manent şi să înceapă înainte ca textele de lege să fie scrise.",
+    "published": "2026-12-08T22:07:00",
+    "fetched": "2026-12-09T01:40:43.980767",
+    "title_uk": "Компанії повинні активніше взаємодіяти з державою щодо регуляцій",
+    "summary_uk": "На форумі Concordia Hub Nord-Vest обговорили важливість діалогу між бізнесом та державою. Непродумані закони та регуляції можуть призвести до непередбачуваних витрат для компаній. Учасники закликали до постійного діалогу до написання законопроєктів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Компанії повинні активніше взаємодіяти з державою щодо регуляцій",
+    "summary": "На форумі Concordia Hub Nord-Vest обговорили важливість діалогу між бізнесом та державою. Непродумані закони та регуляції можуть призвести до непередбачуваних витрат для компаній. Учасники закликали до постійного діалогу до написання законопроєктів.",
+    "link": "https://www.zf.ro/companii/concordia-hub-nord-vest-forum-dezvoltare-vorbit-numele-dumneavoastra-statul-elaborat-decizie-afecteaza-businessul-n-vorbit-nimeni-decizia-buna-e-noroc-rea-acela-costul-23298553",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "0daedf99ad59",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-deschiderea-de-astazi/zf-deschiderea-astazi-bursa-radu-dascalescu-tradeville-rezultatele-luni-companiilor-bvb-mare-parte-incluse-preturi-sectorul-energetic-neptun-deep-catalizator-crestere-bursa-anul-viitor-23298354",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "ZF Deschiderea de astăzi la Bursă. Radu Dăscălescu, Tradeville: Rezultatele la nouă luni ale companiilor de la BVB erau în mare parte incluse în preţuri. Sectorul energetic, cu Neptun Deep, poate fi un catalizator de creştere pentru bursă anul viitor",
+    "body_orig": "Rezultatele la nouă luni ale companiilor de la BVB erau în mare parte aşteptate de investi­tori, de aceea indicele BET nu a avut o direcţie clară după rapor­tări, a spus Radu Dăscălescu, director general adjunct finanţe corporative la Tradeville, la ZF Deschiderea de Astăzi.",
+    "published": "2026-12-08T22:06:00",
+    "fetched": "2026-12-09T01:40:43.980773",
+    "title_uk": "Результати компаній на BVB не вплинули на індекс BET",
+    "summary_uk": "Індекс BET не показав чіткої динаміки після звітів компаній за дев'ять місяців. Раду Даскалеску з Tradeville зазначив, що результати були очікуваними для інвесторів. Він також вказав на потенціал сектору енергетики, зокрема проекту Neptun Deep, як можливий каталізатор зростання для біржі в наступному році.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ринок"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Результати компаній на BVB не вплинули на індекс BET",
+    "summary": "Індекс BET не показав чіткої динаміки після звітів компаній за дев'ять місяців. Раду Даскалеску з Tradeville зазначив, що результати були очікуваними для інвесторів. Він також вказав на потенціал сектору енергетики, зокрема проекту Neptun Deep, як можливий каталізатор зростання для біржі в наступному році.",
+    "link": "https://www.zf.ro/zf-deschiderea-de-astazi/zf-deschiderea-astazi-bursa-radu-dascalescu-tradeville-rezultatele-luni-companiilor-bvb-mare-parte-incluse-preturi-sectorul-energetic-neptun-deep-catalizator-crestere-bursa-anul-viitor-23298354",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "01c86fe3b564",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-generatia-pilon-ii/emisiunea-zf-generatia-pilon-ii-radu-hanga-presedintele-bvb-lumea-devine-fragmentata-iar-investitiile-vor-deveni-locale-fondurile-pensii-pilon-ii-aleg-ramana-investite-bucuresti-fac-parte-aceasta-23298500",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Emisiunea ZF Generaţia Pilon II. Radu Hanga, preşedintele BVB: Lumea devine mai fragmentată, iar investiţiile vor deveni mai locale. Fondurile de pensii Pilon II care aleg să rămână investite doar la Bucureşti fac parte din această tendinţă",
+    "body_orig": "Fondurile de pensii Pilon II care aleg să rămână investite doar la Bucureşti urmează o tendinţă globală, în care fiecare investitor caută să fie mai aproape de piaţa lui, a spus Radu Hanga, preşedintele BVB, la emisiunea ZF Generaţia Pilon II, susţinută de Banca Transilvania.",
+    "published": "2026-12-08T22:06:00",
+    "fetched": "2026-12-09T01:40:43.980780",
+    "title_uk": "Інвестиції стають більш локальними, заявив президент BVB",
+    "summary_uk": "Раду Ханга, президент BVB, зазначив, що інвестори все частіше обирають локальні ринки. Це стосується і фондів пенсійного забезпечення Pilon II, які залишаються інвестованими лише в Бухаресті. Така тенденція відображає глобальний рух до більш локальних інвестицій.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Інвестиції стають більш локальними, заявив президент BVB",
+    "summary": "Раду Ханга, президент BVB, зазначив, що інвестори все частіше обирають локальні ринки. Це стосується і фондів пенсійного забезпечення Pilon II, які залишаються інвестованими лише в Бухаресті. Така тенденція відображає глобальний рух до більш локальних інвестицій.",
+    "link": "https://www.zf.ro/zf-generatia-pilon-ii/emisiunea-zf-generatia-pilon-ii-radu-hanga-presedintele-bvb-lumea-devine-fragmentata-iar-investitiile-vor-deveni-locale-fondurile-pensii-pilon-ii-aleg-ramana-investite-bucuresti-fac-parte-aceasta-23298500",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "4b9da4b0fa49",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/plastic-realitati-si-prejudecati/pagina-verde-plastic-realitati-prejudecati-arata-harta-colectarii-plasticului-returnarea-pet-urilor-sigla-sgr-crescut-cel-mult-judetele-sud-timp-bucurestiul-pierdut-teren-23298502",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Pagina verde. Plastic – realităţi şi prejudecăţi. Cum arată harta colectării plasticului. Returnarea PET-urilor cu sigla SGR a crescut cel mai mult în judeţele din sud, în timp ce Bucureştiul a pierdut teren",
+    "body_orig": "Bucureşti, Ilfov şi Timiş conduc topul judeţelor cu cele mai multe ambalaje PET returnate prin Sistemul de Garanţie-Returnare (SGR), arată datele din rapoartele RetuRO, administratorul SGR, pentru luna octombrie.",
+    "published": "2026-12-08T22:06:00",
+    "fetched": "2026-12-09T01:40:43.980787",
+    "title_uk": "Зростання повернення PET-упаковки в Румунії",
+    "summary_uk": "Бухарест, Ільфов та Тіміш лідирують за кількістю повернених PET-упаковок через систему SGR. За даними RetuRO, у жовтні 2026 року ці регіони показали найвищі результати. Водночас, Бухарест втрачає позиції в цьому сегменті.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зростання повернення PET-упаковки може підвищити попит на екологічні продукти. Рекомендується переглянути асортимент та акцентувати увагу на стійких рішеннях."
+    },
+    "tags": [
+      "екологія",
+      "FMCG",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Зростання повернення PET-упаковки в Румунії",
+    "summary": "Бухарест, Ільфов та Тіміш лідирують за кількістю повернених PET-упаковок через систему SGR. За даними RetuRO, у жовтні 2026 року ці регіони показали найвищі результати. Водночас, Бухарест втрачає позиції в цьому сегменті.",
+    "link": "https://www.zf.ro/plastic-realitati-si-prejudecati/pagina-verde-plastic-realitati-prejudecati-arata-harta-colectarii-plasticului-returnarea-pet-urilor-sigla-sgr-crescut-cel-mult-judetele-sud-timp-bucurestiul-pierdut-teren-23298502",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "1f61244130fd",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/afaceri-de-la-zero/afaceri-zero-transformat-antreprenor-recolta-15-tone-mere-intr-proiect-turistic-doua-case-traditionale-vaideeni-judetul-valcea-dragos-popescu-vrea-creeze-retea-case-vechi-23298557",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Afaceri de la zero. Cum a transformat un antreprenor o recoltă de 15 tone de mere într-un proiect turistic cu două case tradiţionale în Vaideeni, judeţul Vâlcea? Dragoş Popescu vrea să creeze o reţea de case vechi",
+    "body_orig": "Dragoş Popescu, antreprenor originar din comuna Vai­de­eni, judeţul Vâlcea, a trans­format o livadă de meri moştenită de la b­unicul său în Cer­dacul din Livadă, un proiect de turism lent construit în jurul arhitecturii tradiţionale olteneşti.",
+    "published": "2026-12-08T22:06:00",
+    "fetched": "2026-12-09T01:40:43.980794",
+    "title_uk": "Антрепренер перетворив урожай яблук на туристичний проект у Румунії",
+    "summary_uk": "Драгош Попеску з Вâлчеа створив проект 'Цердак у Ливаді', перетворивши 15 тонн яблук на туристичну атракцію з традиційними будинками. Проект акцентує на ольтенській архітектурі та сталому туризмі.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "туризм"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Антрепренер перетворив урожай яблук на туристичний проект у Румунії",
+    "summary": "Драгош Попеску з Вâлчеа створив проект 'Цердак у Ливаді', перетворивши 15 тонн яблук на туристичну атракцію з традиційними будинками. Проект акцентує на ольтенській архітектурі та сталому туризмі.",
+    "link": "https://www.zf.ro/afaceri-de-la-zero/afaceri-zero-transformat-antreprenor-recolta-15-tone-mere-intr-proiect-turistic-doua-case-traditionale-vaideeni-judetul-valcea-dragos-popescu-vrea-creeze-retea-case-vechi-23298557",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fe20c9d5c269",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/tgi-fridays-in-romania_1003126.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Val de branduri americane pe piața restaurantelor: Celebrul lanț TGI Fridays este adus în România de Pax Hospitality din Grecia",
+    "body_orig": "Celebrul lanț american de restaurante TGI Fridays se pregătește să intre în premieră pe piața din România, fiind adus de grupul elen Pax Hospitality, unul dintre cei mai mari operatori de restaurante din Grecia, care a semnat deja un precontract pentru deschiderea unei unități pe piața locală, notează publicația grecească The Power Game.",
+    "published": "2026-12-08T23:17:41",
+    "fetched": "2026-12-09T01:40:45.948317",
+    "title_uk": "TGI Fridays виходить на ринок Румунії з Pax Hospitality",
+    "summary_uk": "Американський ресторанний ланцюг TGI Fridays планує відкриття в Румунії. Оператором виступить Pax Hospitality з Греції, який вже підписав попередній контракт на відкриття закладу. Це перший вихід TGI Fridays на ринок Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "HoReCa",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "TGI Fridays виходить на ринок Румунії з Pax Hospitality",
+    "summary": "Американський ресторанний ланцюг TGI Fridays планує відкриття в Румунії. Оператором виступить Pax Hospitality з Греції, який вже підписав попередній контракт на відкриття закладу. Це перший вихід TGI Fridays на ринок Румунії.",
+    "link": "https://www.economica.net/tgi-fridays-in-romania_1003126.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "67b515b740c4",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/paval-dedeman-hotel-elvetia_1002877.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "FOTO Frații Pavăl, proprietarii Dedeman, bat palma cu gigantul Hilton pentru hotelul de 5 stele din Elveția: Cum va arăta resortul din Alpi și când se redeschide",
+    "body_orig": "Frații Pavăl, proprietarii Dedeman, au cumpărat în septembrie 2024 unul dintre cele mai mari hoteluri din Elveția. Închis pentru renovare, hotelul este programată să se redeschisă anul viitor sub o nouă afiliere.",
+    "published": "2026-12-08T20:32:19",
+    "fetched": "2026-12-09T01:40:45.948329",
+    "title_uk": "Павали купили готель Hilton у Швейцарії для реновації",
+    "summary_uk": "Брати Павали, власники Dedeman, придбали один з найбільших готелів у Швейцарії, який закритий на реновацію. Готель планують відкрити під новою маркою Hilton у 2025 році. Це розширить їхній бізнес у сегменті HoReCa.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "HoReCa"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Павали купили готель Hilton у Швейцарії для реновації",
+    "summary": "Брати Павали, власники Dedeman, придбали один з найбільших готелів у Швейцарії, який закритий на реновацію. Готель планують відкрити під новою маркою Hilton у 2025 році. Це розширить їхній бізнес у сегменті HoReCa.",
+    "link": "https://www.economica.net/paval-dedeman-hotel-elvetia_1002877.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2fb8ac3f833b",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/renault-a-livrat-94-de-autoutilitare-master-catre-freshful_1002996.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Renault a livrat 94 de autoutilitare Master către Freshful",
+    "body_orig": "Retailerul online Freshful, parte a grupului eMAG, a preluat în decembrie 2026 o flotă de 94 de autoutilitare Renault Master, într-o tranzacție care marchează primul parteneriat comercial direct de acest tip între cele două companii.",
+    "published": "2026-12-08T20:32:02",
+    "fetched": "2026-12-09T01:40:45.948336",
+    "title_uk": "Freshful отримав 94 автомобілі Renault Master",
+    "summary_uk": "Онлайн-ритейлер Freshful, що належить групі eMAG, отримав 94 автомобілі Renault Master у грудні 2026. Це перший прямий комерційний партнерство між Freshful та Renault. Транзакція підкреслює зростання логістичних можливостей Freshful.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Freshful отримав 94 автомобілі Renault Master",
+    "summary": "Онлайн-ритейлер Freshful, що належить групі eMAG, отримав 94 автомобілі Renault Master у грудні 2026. Це перший прямий комерційний партнерство між Freshful та Renault. Транзакція підкреслює зростання логістичних можливостей Freshful.",
+    "link": "https://www.economica.net/renault-a-livrat-94-de-autoutilitare-master-catre-freshful_1002996.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "78eb43e33d14",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/statul-a-platit-deja-miliarde-pentru-creditele-restante-date-firmelor-prin-imm-invest-neperformanta-a-crescut-de-5-ori-in-3-ani-la-imprumuturile-cu-garantii-date-mai-els-in-pandemie_1002635.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Statul a plătit deja miliarde pentru creditele restante date firmelor prin IMM Invest. Neperformanța a crescut de 5 ori în 3 ani la împrumuturile cu garanții date mai els în pandemie",
+    "body_orig": "Fondul Național de Garantare a IMM-urilor (FNGCIMM) raportează o creștere a creditelor neperformante, atât numeric cât și valoric. Numeric de la 0,75% în 2023 la 4,14% la 30 septembrie 2026, iar valoric de la 0,5% la 2,55% în aceeași perioadă de timp. Sumele plătite deja de stat în numele garanțiilor acordate se apropie de 1,5 miliarde de euro, conform calculelor Economica.",
+    "published": "2026-12-08T20:31:42",
+    "fetched": "2026-12-09T01:40:45.948343",
+    "title_uk": "Зростання неperformанси кредитів для малих підприємств в Румунії",
+    "summary_uk": "Фонд Національного Гарантування МСП Румунії повідомив про збільшення неperformанси кредитів з 0,75% до 4,14% за три роки. Вартісна частка зросла з 0,5% до 2,55%. Держава вже витратила близько €1,5 млрд на покриття гарантій за кредитами, виданими під час пандемії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зростання неperformанси може вплинути на умови кредитування для постачальників у Румунії. Рекомендується переглянути фінансові показники партнерів у цій країні."
+    },
+    "tags": [
+      "інвестиції",
+      "регуляція"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Зростання неperformанси кредитів для малих підприємств в Румунії",
+    "summary": "Фонд Національного Гарантування МСП Румунії повідомив про збільшення неperformанси кредитів з 0,75% до 4,14% за три роки. Вартісна частка зросла з 0,5% до 2,55%. Держава вже витратила близько €1,5 млрд на покриття гарантій за кредитами, виданими під час пандемії.",
+    "link": "https://www.economica.net/statul-a-platit-deja-miliarde-pentru-creditele-restante-date-firmelor-prin-imm-invest-neperformanta-a-crescut-de-5-ori-in-3-ani-la-imprumuturile-cu-garantii-date-mai-els-in-pandemie_1002635.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "217a0615cf3b",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/industria-telecom-are-deja-un-calendar-pentru-lansarea-6g-ce-va-insemna-noua-tehnologie-pentru-utilizatori-si-cat-de-pregatita-este-romania_1002545.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Industria telecom are deja un calendar pentru lansarea 6G. Ce va însemna noua tehnologie pentru utilizatori și cât de pregătită este România",
+    "body_orig": "Deși implementarea rețelelor 5G este departe de a fi finalizată, operatorii de telecomunicații se pregătesc deja pentru lansarea tehnologiei 6G, așteptată în jurul anului 2030, potrivit celui mai recent raport al companiei Ericsson. Europa riscă însă să înregistreze un decalaj și mai mare față de piețele care vor adopta primele noua tehnologie, din cauza întârzierilor în dezvoltarea rețelelor 5G Standalone.",
+    "published": "2026-12-08T20:31:23",
+    "fetched": "2026-12-09T01:40:45.948349",
+    "title_uk": "Європа готується до запуску 6G, але відстає в 5G",
+    "summary_uk": "Оператори зв'язку вже планують запуск 6G, очікуваний близько 2030 року, хоча впровадження 5G ще не завершено. Згідно з звітом Ericsson, Європа ризикує відстати від інших ринків через затримки в розвитку 5G Standalone.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Європа готується до запуску 6G, але відстає в 5G",
+    "summary": "Оператори зв'язку вже планують запуск 6G, очікуваний близько 2030 року, хоча впровадження 5G ще не завершено. Згідно з звітом Ericsson, Європа ризикує відстати від інших ринків через затримки в розвитку 5G Standalone.",
+    "link": "https://www.economica.net/industria-telecom-are-deja-un-calendar-pentru-lansarea-6g-ce-va-insemna-noua-tehnologie-pentru-utilizatori-si-cat-de-pregatita-este-romania_1002545.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "498ff38ffb1b",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/sah-la-grupul-francez-lactalis-cel-mai-mare-jucator-pe-piata-lactatelor-din-romania-ce-impact-ar-putea-avea-tranzactia-napolact-olympus_1002909.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Șah la grupul francez Lactalis, cel mai mare jucător pe piața lactatelor din România. Ce impact ar putea avea tranzacția Napolact-Olympus",
+    "body_orig": "Aflați în fața primei achiziții pe piața locală, după investiții greenfield și extinderi succesive ale capacităților de producție, grupul grecesc Hellenic Dairies (Olympus) ar putea deveni al doilea cel mai mare jucător pe piața lactatelor din România. Dacă autoritățile de concurență își vor da acordul asupra tranzacției cu FrieslandCampina pentru preluarea fabricilor și brandului Napolact, producătorul de la Brașov ar putea depăși Danone, Hochland și chiar Albalact, vârful de lance al francezilor de la Lactalis.",
+    "published": "2026-12-08T20:31:00",
+    "fetched": "2026-12-09T01:40:45.948356",
+    "title_uk": "Hellenic Dairies може стати другим гравцем на ринку молочних продуктів Румунії",
+    "summary_uk": "Група Hellenic Dairies (Olympus) планує придбати фабрики та бренд Napolact у FrieslandCampina. Якщо угода буде схвалена, Olympus може стати другим найбільшим гравцем на ринку, перевершивши Danone та Hochland. Це перша угода такого масштабу на ринку Румунії після розширення виробничих потужностей.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Ця угода може змінити конкурентне середовище на ринку молочних продуктів, що вплине на стратегії закупівель та переговори з постачальниками."
+    },
+    "tags": [
+      "виробництво",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "deal",
+    "title": "Hellenic Dairies може стати другим гравцем на ринку молочних продуктів Румунії",
+    "summary": "Група Hellenic Dairies (Olympus) планує придбати фабрики та бренд Napolact у FrieslandCampina. Якщо угода буде схвалена, Olympus може стати другим найбільшим гравцем на ринку, перевершивши Danone та Hochland. Це перша угода такого масштабу на ринку Румунії після розширення виробничих потужностей.",
+    "link": "https://www.economica.net/sah-la-grupul-francez-lactalis-cel-mai-mare-jucator-pe-piata-lactatelor-din-romania-ce-impact-ar-putea-avea-tranzactia-napolact-olympus_1002909.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "43446c4a7c4c",
+    "source": "Business Review Romania",
+    "source_url": "https://business-review.eu/tech/it/european-cfos-are-increasingly-interested-in-adopting-artificial-intelligence-deloitte-study-304162",
+    "market": "ro",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "European CFOs are increasingly interested in adopting artificial intelligence – Deloitte study",
+    "body_orig": "Chief Financial Officers in Europe are increasingly interested in adopting artificial intelligence (AI), as organisations expand their use of this technology, although measuring return on investment remains a challenge, according to the Deloitte European CFO Survey Autumn 2026, conducted in 12 European countries. Half of the CFOs surveyed say they are not yet able to [&#8230;]\nThe post European CFOs are increasingly interested in adopting artificial intelligence &#8211; Deloitte study appeared first on Business Review.",
+    "published": "2026-12-08T20:06:37",
+    "fetched": "2026-12-09T01:40:49.060770",
+    "title_uk": "Фінансові директори Європи зацікавлені в штучному інтелекті",
+    "summary_uk": "Згідно з дослідженням Deloitte, фінансові директори в Європі все більше цікавляться впровадженням штучного інтелекту. Половина опитаних CFO зазначила, що їм важко оцінити повернення інвестицій у цю технологію. Дослідження охопило 12 європейських країн.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Фінансові директори Європи зацікавлені в штучному інтелекті",
+    "summary": "Згідно з дослідженням Deloitte, фінансові директори в Європі все більше цікавляться впровадженням штучного інтелекту. Половина опитаних CFO зазначила, що їм важко оцінити повернення інвестицій у цю технологію. Дослідження охопило 12 європейських країн.",
+    "link": "https://business-review.eu/tech/it/european-cfos-are-increasingly-interested-in-adopting-artificial-intelligence-deloitte-study-304162",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fa205df22b48",
+    "source": "Business Review Romania",
+    "source_url": "https://business-review.eu/education/the-iuliu-hatieganu-university-of-medicine-and-pharmacy-in-cluj-napoca-completes-two-projects-of-nearly-ron-70-million-304159",
+    "market": "ro",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "The “Iuliu Hațieganu” University of Medicine and Pharmacy in Cluj-Napoca completes two projects of nearly RON 70 million",
+    "body_orig": "The “Iuliu Hațieganu” University of Medicine and Pharmacy in Cluj-Napoca has completed two projects to develop the university’s infrastructure, with a combined contract value of RON 69.3 million, aimed at building a new library and the complete refurbishment of Hall of Residence X on the Hașdeu campus. Through these two investments, funded by the National [&#8230;]\nThe post The “Iuliu Hațieganu” University of Medicine and Pharmacy in Cluj-Napoca completes two projects of nearly RON 70 million appeared first on Business Review.",
+    "published": "2026-12-08T19:59:36",
+    "fetched": "2026-12-09T01:40:49.060778",
+    "title_uk": "Університет медицини в Клуж-Напоці завершив проекти на €14 млн",
+    "summary_uk": "Університет медицини та фармації «Iuliu Hațieganu» у Клуж-Напоці завершив два проекти з розвитку інфраструктури на загальну суму €14 млн. Інвестиції включають будівництво нової бібліотеки та повну реконструкцію гуртожитку X на кампусі Hașdeu. Проекти фінансувалися з державного бюджету Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Університет медицини в Клуж-Напоці завершив проекти на €14 млн",
+    "summary": "Університет медицини та фармації «Iuliu Hațieganu» у Клуж-Напоці завершив два проекти з розвитку інфраструктури на загальну суму €14 млн. Інвестиції включають будівництво нової бібліотеки та повну реконструкцію гуртожитку X на кампусі Hașdeu. Проекти фінансувалися з державного бюджету Румунії.",
+    "link": "https://business-review.eu/education/the-iuliu-hatieganu-university-of-medicine-and-pharmacy-in-cluj-napoca-completes-two-projects-of-nearly-ron-70-million-304159",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "323a2b0109d9",
+    "source": "Business Review Romania",
+    "source_url": "https://business-review.eu/tech/it/hitachi-digital-launches-harc-compose-which-transforms-companies-business-objectives-into-reliable-results-at-ai-speed-304156",
+    "market": "ro",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Hitachi Digital launches HARC Compose, which transforms companies’ business objectives into reliable results at AI speed",
+    "body_orig": "Hitachi Digital, the global digital services company recently launched by Hitachi, Ltd., is launching HARC Compose, a unified product that combines technology and services to help companies consistently manage the lifecycle of agent-based engineering in complex, artificial intelligence (AI)-driven systems, based on each company’s specific context, guardrails and intent. Built on Hitachi’s expertise, HARC Compose [&#8230;]\nThe post Hitachi Digital launches HARC Compose, which transforms companies’ business objectives into reliable results at AI speed appeared first on Business Review.",
+    "published": "2026-12-08T19:45:53",
+    "fetched": "2026-12-09T01:40:49.060785",
+    "title_uk": "Hitachi Digital запускає HARC Compose для бізнесу на основі AI",
+    "summary_uk": "Hitachi Digital представила HARC Compose — продукт для управління життєвим циклом інженерії в системах на основі штучного інтелекту. Це рішення об'єднує технології та послуги, адаптуючись до специфіки кожної компанії. HARC Compose допоможе бізнесам досягати результатів швидше, використовуючи AI.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Hitachi Digital запускає HARC Compose для бізнесу на основі AI",
+    "summary": "Hitachi Digital представила HARC Compose — продукт для управління життєвим циклом інженерії в системах на основі штучного інтелекту. Це рішення об'єднує технології та послуги, адаптуючись до специфіки кожної компанії. HARC Compose допоможе бізнесам досягати результатів швидше, використовуючи AI.",
+    "link": "https://business-review.eu/tech/it/hitachi-digital-launches-harc-compose-which-transforms-companies-business-objectives-into-reliable-results-at-ai-speed-304156",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "dbd18173643f",
+    "source": "Business Review Romania",
+    "source_url": "https://business-review.eu/tech/telecom/orange-launches-an-online-buy-back-service-304153",
+    "market": "ro",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Orange launches an online Buy-Back service",
+    "body_orig": "Orange Romania has launched a 100% digital Buy-Back option on orange.ro, together with its partner Dipli. Starting today, anyone can make use of their old devices and receive the money directly in their bank account, no matter if they are Orange clients or not. &#160; Almost all of us have some more or less old [&#8230;]\nThe post Orange launches an online Buy-Back service appeared first on Business Review.",
+    "published": "2026-12-08T19:30:50",
+    "fetched": "2026-12-09T01:40:49.060793",
+    "title_uk": "Orange Romania запустила онлайн-сервіс Buy-Back для старих пристроїв",
+    "summary_uk": "Orange Romania представила 100% цифровий сервіс Buy-Back на orange.ro у співпраці з Dipli. Користувачі можуть здавати старі пристрої та отримувати гроші на банківський рахунок, незалежно від того, є вони клієнтами Orange чи ні. Сервіс доступний з 8 грудня 2026 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Orange Romania запустила онлайн-сервіс Buy-Back для старих пристроїв",
+    "summary": "Orange Romania представила 100% цифровий сервіс Buy-Back на orange.ro у співпраці з Dipli. Користувачі можуть здавати старі пристрої та отримувати гроші на банківський рахунок, незалежно від того, є вони клієнтами Orange чи ні. Сервіс доступний з 8 грудня 2026 року.",
+    "link": "https://business-review.eu/tech/telecom/orange-launches-an-online-buy-back-service-304153",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e7de0ae0250e",
+    "source": "Business Review Romania",
+    "source_url": "https://business-review.eu/business/agriculture/fabrica-de-lapte-brasov-signs-agreement-to-acquire-frieslandcampinas-romanian-operations-304150",
+    "market": "ro",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Fabrica de Lapte Brașov signs agreement to acquire FrieslandCampina’s Romanian operations",
+    "body_orig": "Fabrica de Lapte Brașov, part of Hellenic Dairies, and Royal FrieslandCampina N.V. have signed an agreement for Fabrica de Lapte Brașov to acquire FrieslandCampina’s Romanian operations, including the Napolact brand and the production sites in Cluj-Napoca and Târgu Mureș. Completion of the transaction remains subject to the required regulatory approvals.  &#160; The proposed acquisition would [&#8230;]\nThe post Fabrica de Lapte Brașov signs agreement to acquire FrieslandCampina’s Romanian operations appeared first on Business Review.",
+    "published": "2026-12-08T19:27:02",
+    "fetched": "2026-12-09T01:40:49.060800",
+    "title_uk": "Fabrica de Lapte Brașov купує бізнес FrieslandCampina в Румунії",
+    "summary_uk": "Fabrica de Lapte Brașov, що належить Hellenic Dairies, підписала угоду про придбання румунських активів FrieslandCampina, включаючи бренд Napolact та виробничі потужності в Клуж-Напоці та Тиргу-Муреші. Угода потребує регуляторних схвалень. Завершення угоди очікується найближчим часом.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Ця угода може вплинути на ринок молочних продуктів у Румунії, що варто врахувати при плануванні асортименту та переговорів з постачальниками."
+    },
+    "tags": [
+      "виробництво",
+      "інвестиції",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "deal",
+    "title": "Fabrica de Lapte Brașov купує бізнес FrieslandCampina в Румунії",
+    "summary": "Fabrica de Lapte Brașov, що належить Hellenic Dairies, підписала угоду про придбання румунських активів FrieslandCampina, включаючи бренд Napolact та виробничі потужності в Клуж-Напоці та Тиргу-Муреші. Угода потребує регуляторних схвалень. Завершення угоди очікується найближчим часом.",
+    "link": "https://business-review.eu/business/agriculture/fabrica-de-lapte-brasov-signs-agreement-to-acquire-frieslandcampinas-romanian-operations-304150",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "303220076116",
+    "source": "Business Review Romania",
+    "source_url": "https://business-review.eu/business/auto/the-byd-sealion-7-braves-the-arctic-winter-on-a-thousand-kilometre-expedition-to-nordkapp-304147",
+    "market": "ro",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "The BYD Sealion 7 braves the Arctic winter on a thousand-kilometre expedition to Nordkapp",
+    "body_orig": "BYD Romania is a partner of the LaponiaExpress expedition, a nearly month-long adventure that will take a crew of seven drivers to Nordkapp in northern Norway and back to Romania, covering a route of thousands of kilometres in arctic winter conditions. During the expedition, the BYD Sealion 7 will act as a support vehicle for two [&#8230;]\nThe post The BYD Sealion 7 braves the Arctic winter on a thousand-kilometre expedition to Nordkapp appeared first on Business Review.",
+    "published": "2026-12-08T19:22:12",
+    "fetched": "2026-12-09T01:40:49.060807",
+    "title_uk": "BYD Sealion 7 долає арктичну зиму в експедиції до Норкапа",
+    "summary_uk": "BYD Romania бере участь в експедиції LaponiaExpress, яка триватиме майже місяць. Команда з семи водіїв подолає тисячі кілометрів до Норкапа в Норвегії та назад до Румунії в умовах арктичної зими. Автомобіль BYD Sealion 7 буде виконувати роль допоміжного транспортного засобу.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "BYD Sealion 7 долає арктичну зиму в експедиції до Норкапа",
+    "summary": "BYD Romania бере участь в експедиції LaponiaExpress, яка триватиме майже місяць. Команда з семи водіїв подолає тисячі кілометрів до Норкапа в Норвегії та назад до Румунії в умовах арктичної зими. Автомобіль BYD Sealion 7 буде виконувати роль допоміжного транспортного засобу.",
+    "link": "https://business-review.eu/business/auto/the-byd-sealion-7-braves-the-arctic-winter-on-a-thousand-kilometre-expedition-to-nordkapp-304147",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "58f96dd4ab81",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Космічна компанія Безоса Blue Origin залучила понад $10 млрд: на що спрямують інвестиції та до чого тут SpaceX",
+    "body_orig": "Раунд очолили інвестиційна компанія Coatue та сам Безос. Серед інших учасників — Amazon, NVIDIA та OpenAI, інвестицій JPMorgan Chase Strategic Investment Group.",
+    "published": "2026-12-08T19:00:00",
+    "fetched": "2026-12-09T01:40:37.405863",
+    "title_uk": "Blue Origin залучила понад $10 млрд для розвитку космічних технологій",
+    "summary_uk": "Космічна компанія Blue Origin отримала інвестиції на суму понад $10 млрд. Раунд очолили Coatue та Джефф Безос, серед учасників також Amazon, NVIDIA, OpenAI та JPMorgan Chase. Кошти будуть спрямовані на розвиток технологій та конкурентоспроможність з SpaceX.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Blue Origin залучила понад $10 млрд для розвитку космічних технологій",
+    "summary": "Космічна компанія Blue Origin отримала інвестиції на суму понад $10 млрд. Раунд очолили Coatue та Джефф Безос, серед учасників також Amazon, NVIDIA, OpenAI та JPMorgan Chase. Кошти будуть спрямовані на розвиток технологій та конкурентоспроможність з SpaceX.",
+    "link": "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "125d4d2bf566",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Buntar Aerospace може запустити спільне виробництво з європейським партнером: які країни цікаві для компанії",
+    "body_orig": "Поки що Buntar Aerospace продає свої розвідувальні комплекси «Бунтар-3» лише в Україні. За кордоном компанія бачить можливості й для цивільного застосування безпілотників.",
+    "published": "2026-12-08T17:00:00",
+    "fetched": "2026-12-09T01:40:37.405875",
+    "title_uk": "Buntar Aerospace розглядає спільне виробництво з європейськими партнерами",
+    "summary_uk": "Buntar Aerospace планує розширити продаж своїх безпілотників за межі України, зокрема в цивільному секторі. Компанія вже реалізує розвідувальні комплекси «Бунтар-3» в Україні. Можливості для співпраці з європейськими партнерами можуть відкривати нові ринки.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "можливість співпраці з Buntar Aerospace може відкрити нові ринки для турецьких виробників безпілотників або комплектуючих.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "стартапи",
+      "експорт"
+    ],
+    "impact_score": 1,
+    "category": "opportunity",
+    "title": "Buntar Aerospace розглядає спільне виробництво з європейськими партнерами",
+    "summary": "Buntar Aerospace планує розширити продаж своїх безпілотників за межі України, зокрема в цивільному секторі. Компанія вже реалізує розвідувальні комплекси «Бунтар-3» в Україні. Можливості для співпраці з європейськими партнерами можуть відкривати нові ринки.",
+    "link": "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8f667c1135bd",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/si-agenti-na-cornu-pyatnicyu-zrobili-mense-1-pokupok-938xj1",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "ШІ-агенти масово прийшли в онлайн-магазини на Чорну п’ятницю, але зробили менше ніж 1% покупок",
+    "body_orig": "Чорна п’ятниця 2026 року мала стати першим великим тестом для ШІ-агентів, які самі шукають товари й оформлюють замовлення. Але перші дані платіжних і антифрод-компаній показують: трафік від ШІ на сайтах магазинів різко зріс, а от купувати замість людей агенти майже не почали. Про це пишуть аналітики Forrester та International Business Times.",
+    "published": "2026-12-08T23:40:00",
+    "fetched": "2026-12-09T01:40:38.698574",
+    "title_uk": "ШІ-агенти не змогли здійснити покупки на Чорну п’ятницю",
+    "summary_uk": "На Чорну п’ятницю 2026 року ШІ-агенти значно збільшили трафік на сайтах, але їх частка покупок залишилася менше 1%. Аналітики Forrester та International Business Times відзначають, що, незважаючи на зростання активності, агенти не змогли замінити людей у процесі покупок.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "ШІ-агенти не змогли здійснити покупки на Чорну п’ятницю",
+    "summary": "На Чорну п’ятницю 2026 року ШІ-агенти значно збільшили трафік на сайтах, але їх частка покупок залишилася менше 1%. Аналітики Forrester та International Business Times відзначають, що, незважаючи на зростання активності, агенти не змогли замінити людей у процесі покупок.",
+    "link": "https://speka.ua/news/si-agenti-na-cornu-pyatnicyu-zrobili-mense-1-pokupok-938xj1",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6b3a54890be8",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/microsoft-proponuje-60-tisyac-pracivnikam-piti-z-kompensacijeyu-p0834g",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Microsoft запропонувала 60 000 працівникам піти з компенсацією, але чекає, що погодяться менше ніж 5%",
+    "body_orig": "Microsoft запропонувала приблизно 60 тис. працівників добровільно піти з компанії з компенсацією – це близько чверті її штату. Для співробітників у США строк ухвалити рішення спливає 9 грудня. Водночас сама компанія очікує, що погодяться менше ніж 5% тих, хто отримав пропозицію, повідомляє CNBC.",
+    "published": "2026-12-08T23:25:00",
+    "fetched": "2026-12-09T01:40:38.698581",
+    "title_uk": "Microsoft пропонує 60 тис. працівникам піти з компенсацією",
+    "summary_uk": "Microsoft запропонувала близько 60 тис. працівників добровільно залишити компанію з компенсацією. Це становить приблизно чверть її штату. У США термін для ухвалення рішення — до 9 грудня. Компанія очікує, що погодяться менше ніж 5% працівників.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Microsoft пропонує 60 тис. працівникам піти з компенсацією",
+    "summary": "Microsoft запропонувала близько 60 тис. працівників добровільно залишити компанію з компенсацією. Це становить приблизно чверть її штату. У США термін для ухвалення рішення — до 9 грудня. Компанія очікує, що погодяться менше ніж 5% працівників.",
+    "link": "https://speka.ua/news/microsoft-proponuje-60-tisyac-pracivnikam-piti-z-kompensacijeyu-p0834g",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "494be63cb54a",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/yak-mereza-nunu-za-10-000-zminila-rinok-saurmi-v-kijevi-keis-yuriya-nikityuka-p158oz",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Як мережа NUNU за $10 000 змінила ринок шаурми в Києві: кейс Юрія Нікітюка",
+    "body_orig": "Ще кілька років тому шаурма асоціювалася переважно з вокзальними кіосками, сумнівним майонезом і швидким перекусом «аби наїстися».",
+    "published": "2026-12-08T19:00:00",
+    "fetched": "2026-12-09T01:40:38.698589",
+    "title_uk": "Мережа NUNU змінила ринок шаурми в Києві за $10 000",
+    "summary_uk": "Мережа NUNU інвестувала $10 000 у розвиток бізнесу, що змінило сприйняття шаурми в Києві. Раніше продукт асоціювався з низькою якістю, тепер же NUNU пропонує якісні інгредієнти та сучасний сервіс. Це дозволило залучити нових клієнтів та підвищити попит на шаурму.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зміна сприйняття шаурми може вплинути на категорійні стратегії в ритейлі. Рекомендується переглянути асортимент і включити якісні альтернативи."
+    },
+    "tags": [
+      "стартапи",
+      "ритейл",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Мережа NUNU змінила ринок шаурми в Києві за $10 000",
+    "summary": "Мережа NUNU інвестувала $10 000 у розвиток бізнесу, що змінило сприйняття шаурми в Києві. Раніше продукт асоціювався з низькою якістю, тепер же NUNU пропонує якісні інгредієнти та сучасний сервіс. Це дозволило залучити нових клієнтів та підвищити попит на шаурму.",
+    "link": "https://speka.ua/business/yak-mereza-nunu-za-10-000-zminila-rinok-saurmi-v-kijevi-keis-yuriya-nikityuka-p158oz",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "38b41bd333fd",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/energiya-socmerez-yak-zrobiti-tak-shhob-posti-spivrobitnikiv-pracyuvali-na-pributok-a-ne-na-skandali-9dmoye",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Енергія соцмереж: як зробити так, щоб пости співробітників працювали на прибуток, а не на скандали",
+    "body_orig": "Звільнити співробітника за вірусне відео — найпростіша, але найдорожча реакція керівництва. На прикладі кейсів Plata та Sherwin-Williams розбираємося, де проходять межі NDA, чому не можна змінювати правила по ходу гри та як перетворити особистий бренд команди на актив бізнесу.",
+    "published": "2026-12-08T18:35:00",
+    "fetched": "2026-12-09T01:40:38.698597",
+    "title_uk": "Як пости співробітників можуть приносити прибуток",
+    "summary_uk": "Керівництво компаній часто реагує на вірусні відео звільненням співробітників, що є дорогою помилкою. На прикладі Plata та Sherwin-Williams розглядаються межі NDA та важливість стабільних правил. Публікації співробітників можуть стати активом для бізнесу, якщо їх правильно використовувати.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Розгляньте можливість залучення співробітників до створення контенту. Це може підвищити впізнаваність бренду та залучення клієнтів."
+    },
+    "tags": [
+      "стартапи",
+      "ритейл",
+      "мотивація-ТП"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Як пости співробітників можуть приносити прибуток",
+    "summary": "Керівництво компаній часто реагує на вірусні відео звільненням співробітників, що є дорогою помилкою. На прикладі Plata та Sherwin-Williams розглядаються межі NDA та важливість стабільних правил. Публікації співробітників можуть стати активом для бізнесу, якщо їх правильно використовувати.",
+    "link": "https://speka.ua/business/energiya-socmerez-yak-zrobiti-tak-shhob-posti-spivrobitnikiv-pracyuvali-na-pributok-a-ne-na-skandali-9dmoye",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "71bc657793a6",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/technologies/kitsoft-zaversiv-rozrobku-drugoyi-cergi-dsom-dlya-playcity-v71nx6",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Kitsoft завершив розробку другої черги ДСОМ для PlayCity",
+    "body_orig": "Kitsoft завершив розробку другої черги Державної системи онлайн-моніторингу азартних ігор (ДСОМ) для державного агентства PlayCity. Друга черга розширює моніторинг легального грального ринку: система приймає нові типи даних від організаторів, а аналітичні звіти допомагають PlayCity визначати, які операції потребують перевірки.",
+    "published": "2026-12-08T16:42:00",
+    "fetched": "2026-12-09T01:40:38.698604",
+    "title_uk": "Kitsoft завершив розробку другої черги ДСОМ для PlayCity",
+    "summary_uk": "Kitsoft завершив розробку другої черги Державної системи онлайн-моніторингу азартних ігор для PlayCity. Система тепер приймає нові типи даних від організаторів азартних ігор, що дозволяє краще контролювати ринок. Аналітичні звіти допоможуть виявляти операції, які потребують перевірки.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "Kitsoft завершив розробку другої черги ДСОМ для PlayCity",
+    "summary": "Kitsoft завершив розробку другої черги Державної системи онлайн-моніторингу азартних ігор для PlayCity. Система тепер приймає нові типи даних від організаторів азартних ігор, що дозволяє краще контролювати ринок. Аналітичні звіти допоможуть виявляти операції, які потребують перевірки.",
+    "link": "https://speka.ua/technologies/kitsoft-zaversiv-rozrobku-drugoyi-cergi-dsom-dlya-playcity-v71nx6",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "f077825b4074",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "Lululemon plots footwear exit as revenue plummets 9%",
+    "body_orig": "The activewear retailer slashed its outlook for the year and now expects revenue to fall as much 17% in the critical holiday quarter.",
+    "published": "2026-12-08T21:38:00",
+    "fetched": "2026-12-09T01:40:54.292085",
+    "title_uk": "Lululemon зменшує прогнози через падіння доходів на 9%",
+    "summary_uk": "Lululemon знизила прогноз доходів на рік, очікуючи падіння до 17% у святковому кварталі. Причини — зменшення попиту на активний одяг та взуття. Компанія планує вихід з сегменту взуття.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зменшення прогнозів Lululemon може вплинути на попит у сегменті активного одягу. Рекомендується переглянути асортимент та акції на цю категорію."
+    },
+    "tags": [
+      "ритейл",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Lululemon зменшує прогнози через падіння доходів на 9%",
+    "summary": "Lululemon знизила прогноз доходів на рік, очікуючи падіння до 17% у святковому кварталі. Причини — зменшення попиту на активний одяг та взуття. Компанія планує вихід з сегменту взуття.",
+    "link": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b6a4fe39f9e2",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "DSW stumbles as consumers drag their feet",
+    "body_orig": "At the shoe retailer, a warm autumn cut into normally robust Q3 boot sales, while cautious discretionary spending undermined footwear in general.",
+    "published": "2026-12-08T17:32:00",
+    "fetched": "2026-12-09T01:40:54.292096",
+    "title_uk": "DSW стикається з труднощами через зниження попиту",
+    "summary_uk": "Продажі черевиків у DSW знизились через теплу осінь, що вплинула на традиційно сильні продажі в третьому кварталі. Споживачі стали більш обережними у витратах на взуття. Це може свідчити про загальний тренд зниження попиту на взуття.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зниження продажів у DSW може вплинути на загальний попит на взуття в ритейлі. Рекомендується переглянути асортимент і акції для підтримки продажів."
+    },
+    "tags": [
+      "ритейл",
+      "дистрибуція"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "DSW стикається з труднощами через зниження попиту",
+    "summary": "Продажі черевиків у DSW знизились через теплу осінь, що вплинула на традиційно сильні продажі в третьому кварталі. Споживачі стали більш обережними у витратах на взуття. Це може свідчити про загальний тренд зниження попиту на взуття.",
+    "link": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e2f68deed359",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "Best Buy’s new music, collectibles shops expand experiential strategy",
+    "body_orig": "The retailer &mdash; focused on elevating experience under CEO Jason Bonfig &mdash; is growing its efforts in trading cards with a WeTheHobby partnership.",
+    "published": "2026-12-08T17:23:00",
+    "fetched": "2026-12-09T01:40:54.292104",
+    "title_uk": "Best Buy розширює магазини музики та колекційних товарів",
+    "summary_uk": "Best Buy під керівництвом Джейсона Бонфіга розвиває концепцію досвіду покупок. Компанія уклала партнерство з WeTheHobby для розширення асортименту карток для колекціонування. Це частина стратегії підвищення залученості клієнтів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Ця стратегія може бути корисною для категорійних менеджерів, які працюють з колекційними товарами. Розгляньте можливість впровадження подібних концепцій у своїх магазинах для підвищення залученості покупців."
+    },
+    "tags": [
+      "ритейл",
+      "дистрибуція"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Best Buy розширює магазини музики та колекційних товарів",
+    "summary": "Best Buy під керівництвом Джейсона Бонфіга розвиває концепцію досвіду покупок. Компанія уклала партнерство з WeTheHobby для розширення асортименту карток для колекціонування. Це частина стратегії підвищення залученості клієнтів.",
+    "link": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b79b87626799",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "Famous Footwear to close 50 stores by the end of the year",
+    "body_orig": "Parent company Caleres has been working with an external partner to improve the brand&rsquo;s financial performance, executives said on an earnings call.&nbsp;",
+    "published": "2026-12-08T17:11:00",
+    "fetched": "2026-12-09T01:40:54.292110",
+    "title_uk": "Famous Footwear закриє 50 магазинів до кінця року",
+    "summary_uk": "Компанія Caleres оголосила про закриття 50 магазинів Famous Footwear до кінця року. Це рішення прийнято в рамках співпраці з зовнішнім партнером для покращення фінансових показників бренду. Закриття магазинів відбудеться в умовах загального зниження продажів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Famous Footwear закриє 50 магазинів до кінця року",
+    "summary": "Компанія Caleres оголосила про закриття 50 магазинів Famous Footwear до кінця року. Це рішення прийнято в рамках співпраці з зовнішнім партнером для покращення фінансових показників бренду. Закриття магазинів відбудеться в умовах загального зниження продажів.",
+    "link": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e6c60b50c809",
+    "source": "Retail Dive",
+    "source_url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
+    "market": "global",
+    "source_lang": "en",
+    "niche": "distribution",
+    "title_orig": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+    "body_orig": "Around 40% of both generations are willing to let the technology handle all of their gift buying to avoid the stress of the seasonal gift hunt.",
+    "published": "2026-12-08T16:18:00",
+    "fetched": "2026-12-09T01:40:54.292116",
+    "title_uk": "Gen Z та мілленіали обирають AI для покупок на свята",
+    "summary_uk": "Приблизно 40% представників Gen Z та мілленіалів готові довірити технологіям процес покупки подарунків, щоб уникнути стресу під час свят. Це свідчить про зростаючу популярність штучного інтелекту у сфері ритейлу. Технології можуть суттєво спростити процес вибору та покупки товарів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Це може вплинути на стратегії продажів, оскільки ритейлери можуть почати впроваджувати AI для оптимізації процесів. Рекомендується дослідити можливості інтеграції AI у власні стратегії."
+    },
+    "tags": [
+      "ритейл",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Gen Z та мілленіали обирають AI для покупок на свята",
+    "summary": "Приблизно 40% представників Gen Z та мілленіалів готові довірити технологіям процес покупки подарунків, щоб уникнути стресу під час свят. Це свідчить про зростаючу популярність штучного інтелекту у сфері ритейлу. Технології можуть суттєво спростити процес вибору та покупки товарів.",
+    "link": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
