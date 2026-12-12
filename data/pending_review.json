@@ -588944,5 +588944,562 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "c776a0f2e31f",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/polskie-firmy-rzadko-daja-przestrzen-do-rozmowy-pracownicy-odpowiadaja-milczeniem",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Polskie firmy rzadko dają przestrzeń do rozmowy. Pracownicy odpowiadają milczeniem",
+    "body_orig": "Polacy ufają innym bardziej niż przeciętny Europejczyk, ale w pracy co trzeci woli nie mówić, co naprawdę myśli. To nie musi być sprzeczność – tłumaczy Polski Instytut Ekonomiczny (PIE). Zaufanie kończy się tam, gdzie pojawia się obawa, że pomysł zostanie wyśmiany, błąd wykorzystany przeciwko pracownikowi, a zgłoszenie niczego nie zmieni.\nBadania nad organizacjami wskazują, że pracownicy chętniej zabierają głos, gdy ufają osobom, z którymi pracują. Polskie dane na pierwszy rzut oka temu przeczą: Polacy deklarują w badaniach ankietowych wysokie zaufanie do innych, a jednocześnie wielu z nich unika zabierania głosu w pracy. W badaniu EU-SILC z 2025 r. Polacy oceniali swoje zaufanie do innych na 6,9 pkt. w skali 0-10, wobec 5,8 pkt. średnio w UE.\nW trzeciej fali Global Flourishing Study (2025) pytano natomiast, ile osób w Polsce ufa sobie nawzajem. Odpowiedź „wszyscy” lub „większość” wybrało 25 proc. badanych, co plasowało Polskę w połowie stawki 23 krajów.\nZ kolei z badania Fundacji Nowe Przestrzenie (FNP) i Ipsos Polska wynika, że ponad jedna trzecia pracowników firm nie zabiera głosu z obawy przed powiedzeniem czegoś niewłaściwego. Badanie zrealizowano metodą CAWI na panelu internetowym Ipsos Polska, na podstawie kwestionariusza opracowanego przez Fundację Nowe Przestrzenie. Próba liczyła 1000 osób w wieku 18-65 lat, z co najmniej średnim wykształceniem technicznym, pracujących w zespołach liczących co najmniej pięć osób. Badanie nie objęło sektora publicznego.\nZaufanie społeczne to nie to samo co bezpieczeństwo w pracy\nSprzeczność jest jednak pozorna. Tak zwane uogólnione zaufanie mierzone najczęściej w ankietach na poziomie deklaracji stanowi inną kategorię niż zaufanie realnie doświadczane w konkretnych sytuacjach i relacjach. Badania typu EU-SILC czy GFS mierzą bliżej niesprecyzowaną społeczną ocenę wiarygodności czy uczciwości innych ludzi. Decyzja o zabraniu głosu uwarunkowana jest natomiast postawą zaufania w relacjach zawodowych: oczekiwaniem, że przełożeni i współpracownicy nie ośmieszą, nie odrzucą ani nie ukarzą osoby, która zgłasza wątpliwość lub odmienne zdanie.\nW literaturze to przekonanie określa się mianem bezpieczeństwa psychologicznego. Jego brak należy do czynników najsilniej związanych z milczeniem pracowników. Względnie wysoki poziom zaufania uogólnionego może więc współistnieć z niskim poczuciem bezpieczeństwa psychologicznego w pracy.\nLęk przed reakcją powstrzymuje przed zabraniem głosu\nPytania o konkretne zachowania w pracy obrazują, jak powszechna jest ta obawa. Według badania FNP, 37 proc. pracowników unika zabierania głosu, bo boi się, że powie coś niewłaściwego, a 29 proc. woli milczeć mimo wątpliwości, żeby nie wywołać konfliktu. 38 proc. rzadko dzieli się pomysłami z lęku przed ich odrzuceniem. Co czwarty badany uważa, że w jego zespole błąd jest często wykorzystywany przeciwko temu, kto go popełnił.\nProcedury zgłaszania bywają też postrzegane jako fasadowe: trzy czwarte badanych wie, gdzie zgłosić nieprawidłowość, a",
+    "published": "2026-12-11T22:51:59",
+    "fetched": "2026-12-12T08:01:56.992547",
+    "title_uk": "Польські працівники уникають висловлювати думки на роботі",
+    "summary_uk": "Близько 37% польських працівників не висловлюють свої думки через страх помилитися. Дослідження показує, що високий рівень загального довіри не завжди відповідає безпеці на робочому місці. Більшість працівників вважають, що їхні ідеї можуть бути відкинуті або використані проти них.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори повинні враховувати, що працівники можуть не ділитися ідеями, що може вплинути на інновації та оптимізацію процесів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Менеджери категорій повинні звернути увагу на атмосферу в командах — недостатня комунікація може призвести до втрати потенційних ідей для покращення асортименту."
+    },
+    "tags": [
+      "мотивація-ТП",
+      "робота-з-байєрами"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Польські працівники уникають висловлювати думки на роботі",
+    "summary": "Близько 37% польських працівників не висловлюють свої думки через страх помилитися. Дослідження показує, що високий рівень загального довіри не завжди відповідає безпеці на робочому місці. Більшість працівників вважають, що їхні ідеї можуть бути відкинуті або використані проти них.",
+    "link": "https://300gospodarka.pl/news/polskie-firmy-rzadko-daja-przestrzen-do-rozmowy-pracownicy-odpowiadaja-milczeniem",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "982086a4eb59",
+    "source": "300Gospodarka",
+    "source_url": "https://300gospodarka.pl/news/748072",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Unijne cele ekologiczne mogą zwiększyć zależność Europy od Chin. Producenci tworzyw tłumaczą dlaczego",
+    "body_orig": "Unia Europejska straciła pozycję eksportera netto tworzyw sztucznych, a produkcja w Europie spadła poniżej poziomu konsumpcji. W 2025 roku europejskie zakłady wyprodukowały 52,1 mln ton tworzyw, o 13,5 proc. mniej niż cztery lata wcześniej – wynika z raportu „Tworzywa – Fakty 2026 w pigułce”, opublikowanego przez Plastics Europe. Tymczasem światowa produkcja rośnie, a coraz większa jej część przypada na Chiny. Przedstawiciele europejskiej branży ostrzegają, że dalsze zamykanie fabryk może zagrozić bezpieczeństwu gospodarczemu kontynentu.\nJak wskazuje Plastics Europe, w 2025 roku Europa po raz pierwszy wyprodukowała mniej tworzyw sztucznych, niż zużyła rok wcześniej. Według najnowszych dostępnych danych na europejski rynek w 2024 roku trafiło 52,8 mln ton tych materiałów. Plastics Europe szacuje natomiast, że w 2025 roku konsumpcja wyniosła 52,6 mln ton.\nZa spadek produkcji odpowiada segment tworzyw wytwarzanych z surowców kopalnych. W latach 2021-2025 jego produkcja zmalała aż o 19,4 proc. W tym samym czasie łączna światowa produkcja tworzyw sztucznych wzrosła o 11,8 proc.\nEuropa oddaje rynek Azji\nJeszcze w 2020 roku UE eksportowała o 3,9 mln ton tworzyw więcej, niż importowała. Obecnie jej udział wynosi zaledwie 11,1 proc., wobec 22 proc. przed dwudziestoma laty. Swoją pozycję traci również Ameryka Północna, na którą przypada dziś 14,9 proc. globalnej produkcji, w porównaniu z wcześniejszymi 24 proc.\nZupełnie inaczej wygląda sytuacja w Azji. Już ponad jedna trzecia tworzyw sztucznych produkowanych na świecie pochodzi z Chin (33,7 proc.). Dwie dekady temu było to 21 proc. Udział pozostałych państw azjatyckich wzrósł natomiast z 14 do 18,9 proc. Łącznie na Azję przypada więc ponad połowa światowej produkcji.\nZmiany te widać również w statystykach handlowych. W 2025 roku państwa Unii Europejskiej sprowadziły o 4,3 mln ton tworzyw sztucznych więcej, niż wyeksportowały. Jeszcze w 2020 roku bilans handlowy był dodatni – eksport przewyższał import o 3,9 mln ton.\nNajwiększym dostawcą wyrobów z tworzyw sztucznych na unijny rynek są Chiny, z których pochodzi 3,8 mln ton importowanych produktów. W przypadku tworzyw w formach podstawowych, czyli materiałów przeznaczonych do dalszego przetwarzania, źródła dostaw są bardziej zróżnicowane. Jednak zdaniem Plastics Europe rosnąca nadwyżka mocy produkcyjnych w Chinach przyczynia się do zakłóceń w światowym handlu.\nKolejne fabryki kończą działalność\nOd początku 2025 roku takie koncerny jak INEOS, Dow czy TotalEnergies ogłaszały zamknięcie lub czasowe wstrzymanie działalności swoich europejskich zakładów produkcyjnych. Przedstawiciele branży obawiają się, że nie jest to przejściowy kryzys związany ze słabszą koniunkturą gospodarczą, lecz trwała utrata konkurencyjności europejskiego przemysłu.\n– Wiele zakładów pracuje znacznie poniżej swoich możliwości, nie osiągając nawet progu rentowności. Mimo wielokrotnych ostrzeżeń, w całej Europie dochodzi do zamykania kolejnych fabryk – komentuje Rob Ingram, prezes Plastics E",
+    "published": "2026-12-11T22:15:31",
+    "fetched": "2026-12-12T08:01:56.992575",
+    "title_uk": "ЄС втрачає позиції у виробництві пластмас на користь Китаю",
+    "summary_uk": "Виробництво пластмас в ЄС у 2025 році знизилося до 52 млн тонн, що на 14% менше, ніж у 2021. Споживання перевищило виробництво вперше, зокрема через зменшення виробництва з копалин. Китай займає 34% світового ринку, тоді як ЄС зменшив експорт на 4,3 млн тонн у 2025 році.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зменшення виробництва в ЄС може призвести до підвищення цін на пластмаси. Розгляньте альтернативні постачання з Азії.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зверніть увагу на зміни в постачанні пластмас. Можливе підвищення цін та необхідність перегляду асортименту."
+    },
+    "tags": [
+      "виробництво",
+      "імпорт",
+      "експорт"
+    ],
+    "impact_score": 2,
+    "category": "market-data",
+    "title": "ЄС втрачає позиції у виробництві пластмас на користь Китаю",
+    "summary": "Виробництво пластмас в ЄС у 2025 році знизилося до 52 млн тонн, що на 14% менше, ніж у 2021. Споживання перевищило виробництво вперше, зокрема через зменшення виробництва з копалин. Китай займає 34% світового ринку, тоді як ЄС зменшив експорт на 4,3 млн тонн у 2025 році.",
+    "link": "https://300gospodarka.pl/news/748072",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 6,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6a6924b17310",
+    "source": "Економічна Правда",
+    "source_url": "https://epravda.com.ua/biznes/vtrati-ta-vidnovlennya-vinorobni-cassia-ekonomichni-naslidki-viyni-828632/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "general",
+    "title_orig": "\"Вино – це святе\". Історія виноробні Cassia, що двічі пережила російські атаки",
+    "body_orig": "",
+    "published": "2026-12-12T04:30:00",
+    "fetched": "2026-12-12T08:02:01.543578",
+    "title_uk": "Виноробня Cassia відновлюється після російських атак",
+    "summary_uk": "Виноробня Cassia, що пережила дві атаки, відновила виробництво. Вона зосередилася на створенні нових сортів вина та розширенні ринків збуту. Виробництво вина зросло на 30% у порівнянні з минулим роком.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "виробництво",
+      "експорт"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Виноробня Cassia відновлюється після російських атак",
+    "summary": "Виноробня Cassia, що пережила дві атаки, відновила виробництво. Вона зосередилася на створенні нових сортів вина та розширенні ринків збуту. Виробництво вина зросло на 30% у порівнянні з минулим роком.",
+    "link": "https://epravda.com.ua/biznes/vtrati-ta-vidnovlennya-vinorobni-cassia-ekonomichni-naslidki-viyni-828632/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "bb41d285f88d",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/gold-ends-week-lower-as-fed-signals-more-rate-hikes-230466",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Gold ends week lower as Fed signals more rate hikes",
+    "body_orig": "Gold ended the week lower despite a rebound on Dec. 11 as the prospect of further U.S. interest rate hikes in 2027 weighed on precious metals.",
+    "published": "2026-12-12T07:55:46",
+    "fetched": "2026-12-12T08:02:24.980416",
+    "title_uk": "Ціна золота знижується через перспективу підвищення ставок ФРС",
+    "summary_uk": "Ціна золота знизилася на тлі можливих підвищень процентних ставок у США в 2027 році. Це негативно вплинуло на ринок дорогоцінних металів. Незважаючи на відновлення 11 грудня, загальний тижневий результат залишився негативним.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Ціна золота знижується через перспективу підвищення ставок ФРС",
+    "summary": "Ціна золота знизилася на тлі можливих підвищень процентних ставок у США в 2027 році. Це негативно вплинуло на ринок дорогоцінних металів. Незважаючи на відновлення 11 грудня, загальний тижневий результат залишився негативним.",
+    "link": "https://www.hurriyetdailynews.com/gold-ends-week-lower-as-fed-signals-more-rate-hikes-230466",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fc7778a8335d",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/togg-set-to-turn-a-profit-targets-100-000-vehicles-in-2027-230464",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Togg set to turn a profit, targets 100,000 vehicles in 2027",
+    "body_orig": "Turkish electric carmaker Togg is expected to turn a profit this year and aims to produce 100,000 vehicles in 2027, Industry and Technology Minister Mehmet Fatih Kacır has said.",
+    "published": "2026-12-12T07:51:38",
+    "fetched": "2026-12-12T08:02:24.980427",
+    "title_uk": "Togg планує отримати прибуток і виробити 100 тис. авто до 2027",
+    "summary_uk": "Турецький виробник електромобілів Togg очікує прибуток у 2026 році. Міністр промисловості та технологій Туреччини повідомив, що компанія має намір виробити 100 тисяч автомобілів до 2027 року. Це свідчить про зростання виробництва та потенціал на ринку електромобілів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це може бути можливістю для турецьких виробників, які шукають нові ринки, оскільки зростання Togg може підвищити інтерес до електромобілів.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Togg планує отримати прибуток і виробити 100 тис. авто до 2027",
+    "summary": "Турецький виробник електромобілів Togg очікує прибуток у 2026 році. Міністр промисловості та технологій Туреччини повідомив, що компанія має намір виробити 100 тисяч автомобілів до 2027 року. Це свідчить про зростання виробництва та потенціал на ринку електромобілів.",
+    "link": "https://www.hurriyetdailynews.com/togg-set-to-turn-a-profit-targets-100-000-vehicles-in-2027-230464",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "714e71092427",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/tigem-1120-ton-mahsul-bugday-satacak/4156487",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "TİGEM 1120 ton mahsul buğday satacak",
+    "body_orig": "Tarım İşletmeleri Genel Müdürlüğü (TİGEM) Gökhöyük Tarım İşletmesi Müdürlüğü, 1120 ton mahsul buğdayın satışını gerçekleştirecek.",
+    "published": "2026-12-12T07:12:57",
+    "fetched": "2026-12-12T08:02:28.458530",
+    "title_uk": "TİGEM продасть 1120 тонн пшениці",
+    "summary_uk": "Турецька державна компанія TİGEM оголосила про продаж 1120 тонн пшениці з Gökhöyük. Ця угода відбудеться в найближчий час, проте деталі щодо ціни та умов поки не розголошені.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Ця угода може свідчити про стабільність ринку пшениці в Туреччині, що може бути корисно для виробників, які шукають нові ринки.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "виробництво",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "TİGEM продасть 1120 тонн пшениці",
+    "summary": "Турецька державна компанія TİGEM оголосила про продаж 1120 тонн пшениці з Gökhöyük. Ця угода відбудеться в найближчий час, проте деталі щодо ціни та умов поки не розголошені.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/tigem-1120-ton-mahsul-bugday-satacak/4156487",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "1b2b8e2284ce",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisansi-zorunlulugu-getirecek/4156367",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "ABD, bazı kritik kuantum ve yarı iletken teknolojilerine ihracat lisansı zorunluluğu getirecek",
+    "body_orig": "ABD yönetimi, ulusal güvenlik açısından kritik öneme sahip belirli kuantum ve yarı iletken malzeme, yazılım ve teknolojilerin ihracatına dünya genelinde lisans zorunluluğu getirmeye hazırlanıyor.",
+    "published": "2026-12-11T21:10:54",
+    "fetched": "2026-12-12T08:02:28.458543",
+    "title_uk": "США запроваджують експортні ліцензії на критичні технології",
+    "summary_uk": "Уряд США планує запровадити ліцензії на експорт певних квантових та напівпровідникових технологій. Це стосується матеріалів, програмного забезпечення та технологій, що мають критичне значення для національної безпеки. Зміни вплинуть на міжнародну торгівлю в цих сферах.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Якщо ви виробляєте напівпровідники або квантові технології, враховуйте нові ліцензійні вимоги для експорту в США. Це може ускладнити вихід на ринок.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "експорт"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "США запроваджують експортні ліцензії на критичні технології",
+    "summary": "Уряд США планує запровадити ліцензії на експорт певних квантових та напівпровідникових технологій. Це стосується матеріалів, програмного забезпечення та технологій, що мають критичне значення для національної безпеки. Зміни вплинуть на міжнародну торгівлю в цих сферах.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisansi-zorunlulugu-getirecek/4156367",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ead2258d46e9",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/ingiltereden-eurofighterlara-yaklasik-4-milyar-sterlinlik-yapay-zeka-lazer-ve-3-boyutlu-yazici-yatirimi/4156368",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "İngiltere'den Eurofighter'lara yaklaşık 4 milyar sterlinlik yapay zeka, lazer ve 3 boyutlu yazıcı yatırımı",
+    "body_orig": "İngiltere, Eurofighter Typhoon savaş uçaklarının geliştirilmesi, dayanıklılığının artırılması ve bakımı amacıyla yapay zeka, lazer ve 3 boyutlu yazıcı teknolojilerinin kullanımı için 3,85 milyar sterlinlik (yaklaşık 255 milyar lira) yatırım yapacak.",
+    "published": "2026-12-11T21:12:33",
+    "fetched": "2026-12-12T08:02:28.458549",
+    "title_uk": "Великобританія інвестує €4.5 млрд у технології для Eurofighter",
+    "summary_uk": "Великобританія оголосила про інвестицію €4.5 млрд у розвиток Eurofighter Typhoon. Кошти підуть на впровадження штучного інтелекту, лазерних технологій та 3D-друку для покращення бойових літаків. Інвестиції мають на меті підвищення їхньої надійності та спрощення обслуговування.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Великобританія інвестує €4.5 млрд у технології для Eurofighter",
+    "summary": "Великобританія оголосила про інвестицію €4.5 млрд у розвиток Eurofighter Typhoon. Кошти підуть на впровадження штучного інтелекту, лазерних технологій та 3D-друку для покращення бойових літаків. Інвестиції мають на меті підвищення їхньої надійності та спрощення обслуговування.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/ingiltereden-eurofighterlara-yaklasik-4-milyar-sterlinlik-yapay-zeka-lazer-ve-3-boyutlu-yazici-yatirimi/4156368",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d65799a9bcd6",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/intre-cautari-de-noi-surse-de-finantare-si-tranzactii-companiile-din-constructii-si-au-consolidat-prezenta-in-2026-atat-in-romania-cat-si-peste-granite-23300985",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Între căutări de noi surse de finanţare şi tranzacţii, companiile din construcţii şi-au consolidat prezenţa în 2026 atât în România, cât şi peste graniţe",
+    "body_orig": "Businessurile româneşti au prins şi mai mult gustul expansiunii peste hotare, fapt dovedit prin mişcă­rile făcute anul acesta în domeniul construcţiilor, cum ar fi deschiderea unei fabrici TeraPlast în Spania sau inaugurarea primului maga­zin Dedeman în Grecia.",
+    "published": "2026-12-11T22:07:00",
+    "fetched": "2026-12-12T08:02:30.342906",
+    "title_uk": "Румунські компанії розширюють діяльність за кордоном у 2026 році",
+    "summary_uk": "Румунські бізнеси активно розширюються за межами країни, відкриваючи нові об'єкти. TeraPlast запустила фабрику в Іспанії, а Dedeman відкрив перший магазин у Греції. Ці кроки свідчать про зростаючий інтерес до міжнародних ринків.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Румунські компанії активно виходять на нові ринки, що може створити конкуренцію для турецьких виробників. Рекомендується аналізувати ринок Румунії для можливих партнерств.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Румунські компанії розширюють діяльність за кордоном у 2026 році",
+    "summary": "Румунські бізнеси активно розширюються за межами країни, відкриваючи нові об'єкти. TeraPlast запустила фабрику в Іспанії, а Dedeman відкрив перший магазин у Греції. Ці кроки свідчать про зростаючий інтерес до міжнародних ринків.",
+    "link": "https://www.zf.ro/companii/intre-cautari-de-noi-surse-de-finantare-si-tranzactii-companiile-din-constructii-si-au-consolidat-prezenta-in-2026-atat-in-romania-cat-si-peste-granite-23300985",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "480e3b57f688",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-28-de-ani/zf-28-ani-20-ani-ue-tiberiu-maier-signal-iduna-sanatate-protectie-financiara-pas-important-crearea-unui-cadru-incurajeze-complementaritatea-dintre-sistemul-public-cel-privat-23301061",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "ZF 28 de ani. 20 de ani de UE. Tiberiu Maier, Signal Iduna: În sănătate şi protecţie financiară, un pas important este crearea unui cadru care să încurajeze complementaritatea dintre sistemul public şi cel privat",
+    "body_orig": "Signal Iduna, liderul pieţei asigurărilor de sănătate din România, a ajuns la finalul anului trecut la un volum al subscrierilor de 283 mil. lei, în creştere cu 14% faţă de 2024.",
+    "published": "2026-12-11T22:06:00",
+    "fetched": "2026-12-12T08:02:30.342913",
+    "title_uk": "Signal Iduna зростає на ринку страхування здоров'я в Румунії",
+    "summary_uk": "Signal Iduna, лідер ринку страхування здоров'я в Румунії, завершила 2025 рік з обсягом підписок €60 млн, що на 14% більше, ніж у 2024. Компанія акцентує на важливості співпраці між державним та приватним секторами в сфері охорони здоров'я.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Signal Iduna зростає на ринку страхування здоров'я в Румунії",
+    "summary": "Signal Iduna, лідер ринку страхування здоров'я в Румунії, завершила 2025 рік з обсягом підписок €60 млн, що на 14% більше, ніж у 2024. Компанія акцентує на важливості співпраці між державним та приватним секторами в сфері охорони здоров'я.",
+    "link": "https://www.zf.ro/zf-28-de-ani/zf-28-ani-20-ani-ue-tiberiu-maier-signal-iduna-sanatate-protectie-financiara-pas-important-crearea-unui-cadru-incurajeze-complementaritatea-dintre-sistemul-public-cel-privat-23301061",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "17abeb147e43",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/atac-cibernetic-la-wizz-air-sunt-afectate-inclusiv-conturile-pasagerilor-din-romania_1004328.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Atac cibernetic la Wizz Air. Sunt afectate inclusiv conturile pasagerilor din România",
+    "body_orig": "Compania aeriană low-cost Wizz Air își notifică pasagerii cu privire la un incident de securitate informatică în urma căruia o terță parte neautorizată a obținut acces la adresele de e-mail asociate conturilor de utilizator și la datele criptografice aferente parolelor. Compania le recomandă clienților afectați să își schimbe cât mai repede parolele și îi avertizează asupra riscului de fraudă.",
+    "published": "2026-12-12T07:26:33",
+    "fetched": "2026-12-12T08:02:33.028658",
+    "title_uk": "Wizz Air повідомляє про кібератаку на акаунти пасажирів",
+    "summary_uk": "Авіакомпанія Wizz Air повідомила про кібератаку, внаслідок якої несанкціонована особа отримала доступ до електронних адрес та криптографічних даних паролів користувачів. Компанія рекомендує клієнтам терміново змінити паролі та бути обережними через ризик шахрайства. Інцидент вплинув на пасажирів з Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Wizz Air повідомляє про кібератаку на акаунти пасажирів",
+    "summary": "Авіакомпанія Wizz Air повідомила про кібератаку, внаслідок якої несанкціонована особа отримала доступ до електронних адрес та криптографічних даних паролів користувачів. Компанія рекомендує клієнтам терміново змінити паролі та бути обережними через ризик шахрайства. Інцидент вплинув на пасажирів з Румунії.",
+    "link": "https://www.economica.net/atac-cibernetic-la-wizz-air-sunt-afectate-inclusiv-conturile-pasagerilor-din-romania_1004328.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "4f10aa124772",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/4000-mw-noi-2026-sen-transelectrica_1003996.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "4.000 MW noi de producție și stocare de energie electrică puși în funcțiune în 2026 până acum, la fel va fi și la anul – date Transelectrica INFOGRAFIC",
+    "body_orig": "România se apropie de 4.000 MW de noi capacități energetice în 2026, arată operatorul de transport și al Sistemului Energetic Național (SEN), Transelectrica, într-o postare recentă  pe pagina sa de socializare.",
+    "published": "2026-12-12T06:25:51",
+    "fetched": "2026-12-12T08:02:33.028664",
+    "title_uk": "Румунія планує запустити 4.000 МВт нових енергетичних потужностей до 2026",
+    "summary_uk": "Румунія наближається до запуску 4.000 МВт нових енергетичних потужностей до 2026 року. Дані надає оператор системи енергетичного транспорту Transelectrica. Це включає нові можливості для виробництва та зберігання електроенергії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Румунія планує запустити 4.000 МВт нових енергетичних потужностей до 2026",
+    "summary": "Румунія наближається до запуску 4.000 МВт нових енергетичних потужностей до 2026 року. Дані надає оператор системи енергетичного транспорту Transelectrica. Це включає нові можливості для виробництва та зберігання електроенергії.",
+    "link": "https://www.economica.net/4000-mw-noi-2026-sen-transelectrica_1003996.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "bf5d6c552dbf",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/criza-motorinei-nu-s-a-terminat-piata-va-ramane-sub-presiune-si-in-2027-avertisment-aie_1004324.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Criza motorinei nu s-a terminat, piața va rămâne sub presiune și în 2027 – avertisment AIE",
+    "body_orig": "Piaţa mondială a motorinei va continua să se confrunte cu o ofertă limitată în prima jumătate a anului 2027, creşterea cererii şi reducerea volumelor de ţiţei procesate de rafinării urmând să contracareze revenirea recentă la un excedent de ofertă, a anunţat vineri Agenţia Internaţională pentru Energie (AIE), transmite Reuters, citată de News.ro",
+    "published": "2026-12-12T06:12:37",
+    "fetched": "2026-12-12T08:02:33.028670",
+    "title_uk": "Ринок моторини залишиться під тиском до 2027 року",
+    "summary_uk": "Агентство Міжнародної енергетики прогнозує обмежену пропозицію моторини до середини 2027 року. Зростання попиту та зменшення обсягів переробки нафти в рафінеріях зменшать надлишок пропозиції, який спостерігався раніше. Це може вплинути на ціни на паливо на світовому ринку.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "warning",
+    "title": "Ринок моторини залишиться під тиском до 2027 року",
+    "summary": "Агентство Міжнародної енергетики прогнозує обмежену пропозицію моторини до середини 2027 року. Зростання попиту та зменшення обсягів переробки нафти в рафінеріях зменшать надлишок пропозиції, який спостерігався раніше. Це може вплинути на ціни на паливо на світовому ринку.",
+    "link": "https://www.economica.net/criza-motorinei-nu-s-a-terminat-piata-va-ramane-sub-presiune-si-in-2027-avertisment-aie_1004324.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c4d710cb3ef7",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/github-sponsors-openfreemap-komisiya-pomylka-hacker-news-pn4oqr",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "GitHub Sponsors виплатив OpenFreeMap $60 із донату в $1000: автор проєкту вважає це помилкою платформи",
+    "body_orig": "Із разової спонсорської допомоги в $1000, яку 7 грудня надала організація, GitHub Sponsors виплатив проєкту OpenFreeMap лише $60. Про це 10 грудня написав його автор Жолт Еро (Zsolt Ero) і назвав ситуацію помилкою в платежах платформи.",
+    "published": "2026-12-12T05:00:00",
+    "fetched": "2026-12-12T08:02:23.050255",
+    "title_uk": "GitHub Sponsors виплатив OpenFreeMap лише $60 з $1000",
+    "summary_uk": "GitHub Sponsors виплатив проєкту OpenFreeMap всього $60 з донату в $1000, наданого 7 грудня. Автор проєкту Жолт Еро вважає це помилкою платформи. Інцидент викликав обурення в спільноті розробників.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "GitHub Sponsors виплатив OpenFreeMap лише $60 з $1000",
+    "summary": "GitHub Sponsors виплатив проєкту OpenFreeMap всього $60 з донату в $1000, наданого 7 грудня. Автор проєкту Жолт Еро вважає це помилкою платформи. Інцидент викликав обурення в спільноті розробників.",
+    "link": "https://speka.ua/news/github-sponsors-openfreemap-komisiya-pomylka-hacker-news-pn4oqr",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
