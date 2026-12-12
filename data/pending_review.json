@@ -589501,5 +589501,721 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "f96d6c1ecc4e",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-lot-hakerzy-wykradli-dane-narodowego-przewoznik/nef7ztm",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Cyberatak na LOT. Hakerzy wykradli dane narodowego przewoźnika",
+    "body_orig": "Doszło do cyberataku na zewnętrzną firmę obsługującą systemy reklamacyjne PLL LOT. Cyberprzestępcy uzyskali dostęp do części danych przewoźnika i zdążyli je pobrać, zanim dostęp został zablokowany — poinformowała w sobotę Polska Grupa Lotnicza.",
+    "published": "2026-12-12T14:16:29",
+    "fetched": "2026-12-12T19:54:19.665987",
+    "title_uk": "Кібератаку зазнав польський авіаперевізник LOT",
+    "summary_uk": "На зовнішню компанію, що обслуговує системи LOT, стався кібератак. Хакери отримали доступ до частини даних перевізника та встигли їх завантажити до блокування доступу. Інформацію підтвердила Польська Група Лотничка.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Кібератаку зазнав польський авіаперевізник LOT",
+    "summary": "На зовнішню компанію, що обслуговує системи LOT, стався кібератак. Хакери отримали доступ до частини даних перевізника та встигли їх завантажити до блокування доступу. Інформацію підтвердила Польська Група Лотничка.",
+    "link": "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-lot-hakerzy-wykradli-dane-narodowego-przewoznik/nef7ztm",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "589236130cdb",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gielda/koniec-gieldowej-hossy-moze-zabolec-ekspert-wskazuje-zagrozenie-7359178753194432v.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Koniec giełdowej hossy może zaboleć. Ekspert wskazuje zagrożenie",
+    "body_orig": "Inwestowanie na giełdzie przez lata przynosiło wielu osobom zyski, ale eksperci przypominają, że dobra passa nie trwa wiecznie. Grzegorz Zalewski ostrzega, że portfel akcji nie zastąpi finansowej poduszki bezpieczeństwa. W czasie recesji może stracić na wartości właśnie wtedy, gdy najbardziej potrzebujemy pieniędzy.",
+    "published": "2026-12-12T16:13:21",
+    "fetched": "2026-12-12T19:54:21.934612",
+    "title_uk": "Експерти попереджають про ризики інвестування на фондовому ринку",
+    "summary_uk": "Інвестування на фондовому ринку приносило прибутки, але експерти застерігають, що позитивна тенденція не триватиме вічно. Григорій Залевський наголошує, що акції не можуть замінити фінансову подушку безпеки. У часи рецесії портфель акцій може втратити вартість, коли гроші будуть найбільш потрібні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Експерти попереджають про ризики інвестування на фондовому ринку",
+    "summary": "Інвестування на фондовому ринку приносило прибутки, але експерти застерігають, що позитивна тенденція не триватиме вічно. Григорій Залевський наголошує, що акції не можуть замінити фінансову подушку безпеки. У часи рецесії портфель акцій може втратити вартість, коли гроші будуть найбільш потрібні.",
+    "link": "https://www.money.pl/gielda/koniec-gieldowej-hossy-moze-zabolec-ekspert-wskazuje-zagrozenie-7359178753194432v.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "3b46bfbe9f23",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/gabar-oil-production-adds-6-3-billion-to-turkish-economy-230471",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Gabar oil production adds $6.3 billion to Turkish economy",
+    "body_orig": "Oil production in the southeastern Gabar region has contributed $6.3 billion to Türkiye’s economy over the past four years, Energy and Natural Resources Minister Alparslan Bayraktar said on Dec. 12.",
+    "published": "2026-12-12T10:04:27",
+    "fetched": "2026-12-12T19:54:29.034033",
+    "title_uk": "Видобуток нафти в Габарі приніс Туреччині $6.3 млрд",
+    "summary_uk": "Видобуток нафти в регіоні Габар за чотири роки додав $6.3 млрд до економіки Туреччини. Міністр енергетики Алпарслан Байрактар повідомив про це 12 грудня. Цей внесок свідчить про зростання енергетичного сектора в країні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зростання видобутку нафти може створити нові можливості для турецьких виробників, які шукають ринки в Україні, Польщі чи Румунії.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Видобуток нафти в Габарі приніс Туреччині $6.3 млрд",
+    "summary": "Видобуток нафти в регіоні Габар за чотири роки додав $6.3 млрд до економіки Туреччини. Міністр енергетики Алпарслан Байрактар повідомив про це 12 грудня. Цей внесок свідчить про зростання енергетичного сектора в країні.",
+    "link": "https://www.hurriyetdailynews.com/gabar-oil-production-adds-6-3-billion-to-turkish-economy-230471",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "3036d4691023",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/turk-mobilya-sektorunun-urunleri-istanbuldaki-uluslararasi-fuarda-gorucuye-cikacak/4156530",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Türk mobilya sektörünün ürünleri İstanbul'daki uluslararası fuarda görücüye çıkacak",
+    "body_orig": "Türkiye Odalar ve Borsalar Birliği Türkiye Mobilya Ürünleri Meclis Başkanı Ercan Ata, 19-23 Ocak 2027 tarihlerinde İstanbul'da düzenlenecek Uluslararası Mobilya Fuarı'nın, sektördeki tüm ürün gruplarını aynı çatı altında buluşturduğunu belirtti.",
+    "published": "2026-12-12T08:12:47",
+    "fetched": "2026-12-12T19:54:33.344080",
+    "title_uk": "Турецька меблева продукція на міжнародній виставці в Стамбулі",
+    "summary_uk": "19-23 січня 2027 року в Стамбулі відбудеться міжнародна меблева виставка. Подія об'єднає всі групи меблевої продукції. Організатором є Турецька рада торгових палат і бірж.",
+    "what_it_means": {
+      "ua_importer": "Це можливість для українських імпортерів меблів знайти нових постачальників та розширити асортимент. Рекомендується планувати візит для налагодження контактів.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Виставка — шанс для турецьких виробників представити свою продукцію на міжнародному ринку та знайти нових партнерів.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "виробництво",
+      "експорт"
+    ],
+    "impact_score": 1,
+    "category": "opportunity",
+    "title": "Турецька меблева продукція на міжнародній виставці в Стамбулі",
+    "summary": "19-23 січня 2027 року в Стамбулі відбудеться міжнародна меблева виставка. Подія об'єднає всі групи меблевої продукції. Організатором є Турецька рада торгових палат і бірж.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/turk-mobilya-sektorunun-urunleri-istanbuldaki-uluslararasi-fuarda-gorucuye-cikacak/4156530",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "cb0bba301ad0",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/yilin-10-ayinda-turkiyeye-9-4-milyar-dolar-uluslararasi-dogrudan-yatirim-geldi/4156627",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Yılın 10 ayında Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi",
+    "body_orig": "Türkiye'ye uluslararası doğrudan yatırım (UDY) girişi, yılın 10 ayında 2025'in aynı dönemine göre yüzde 17 azalışla 9,4 milyar dolara geriledi.",
+    "published": "2026-12-12T09:30:42",
+    "fetched": "2026-12-12T19:54:33.344089",
+    "title_uk": "Прямі іноземні інвестиції в Туреччину знизились до $9.4 млрд",
+    "summary_uk": "У Туреччині обсяг міжнародних прямих іноземних інвестицій за 10 місяців 2026 року склав $9.4 млрд, що на 17% менше, ніж за аналогічний період 2025 року. Це свідчить про зниження інвестиційної активності в країні. Зменшення інвестицій може вплинути на економічний розвиток Туреччини.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зниження інвестицій може свідчити про зменшення попиту на продукцію, що може вплинути на плани виходу на нові ринки.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Прямі іноземні інвестиції в Туреччину знизились до $9.4 млрд",
+    "summary": "У Туреччині обсяг міжнародних прямих іноземних інвестицій за 10 місяців 2026 року склав $9.4 млрд, що на 17% менше, ніж за аналогічний період 2025 року. Це свідчить про зниження інвестиційної активності в країні. Зменшення інвестицій може вплинути на економічний розвиток Туреччини.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/yilin-10-ayinda-turkiyeye-9-4-milyar-dolar-uluslararasi-dogrudan-yatirim-geldi/4156627",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c3b1f9660c68",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlarinin-genisletilmesine-iliskin-paylasim/4156594",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Bakan Kurum'dan elektrikli araç şarj istasyonlarının kurulum alanlarının genişletilmesine ilişkin paylaşım",
+    "body_orig": "Kurum \"Elektrikli araç kullanıcılarına güzel bir haberimiz var. Yeni yönetmeliğimizle, kamu kurumları, okul, hastane, üniversite ve konutların ortak alanlarında şarj istasyonu kurulabilmesinin önünü açıyor, ruhsat alabilmesine imkan sağlıyoruz\" dedi.",
+    "published": "2026-12-12T09:02:54",
+    "fetched": "2026-12-12T19:54:33.344097",
+    "title_uk": "Туреччина розширює зони для зарядних станцій електромобілів",
+    "summary_uk": "Міністр навколишнього середовища Туреччини оголосив про нові правила, які дозволять встановлення зарядних станцій для електромобілів у громадських установах, школах, лікарнях, університетах та житлових комплексах. Це спростить отримання ліцензій на їх установку. Очікується, що це сприятиме зростанню використання електромобілів у країні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Розширення зон для зарядних станцій може створити нові можливості для виробників електромобілів у Туреччині. Рекомендується розглянути можливість співпраці з місцевими партнерами.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "інвестиції"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Туреччина розширює зони для зарядних станцій електромобілів",
+    "summary": "Міністр навколишнього середовища Туреччини оголосив про нові правила, які дозволять встановлення зарядних станцій для електромобілів у громадських установах, школах, лікарнях, університетах та житлових комплексах. Це спростить отримання ліцензій на їх установку. Очікується, що це сприятиме зростанню використання електромобілів у країні.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlarinin-genisletilmesine-iliskin-paylasim/4156594",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "44453a21e4ee",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi",
+    "body_orig": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+    "published": "2026-12-12T08:55:09",
+    "fetched": "2026-12-12T19:54:33.344113",
+    "title_uk": "Туреччина отримала $6.3 млрд від видобутку нафти в Габарі",
+    "summary_uk": "Міністр енергетики Туреччини Алпарслан Байрактор повідомив, що видобуток нафти в Габарі приніс економіці країни $6.3 млрд. Ця сума відображає досягнення в енергетичному секторі Туреччини. Виробництво триває, що може вплинути на подальші інвестиції.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зростання видобутку нафти може стимулювати внутрішній ринок, що вигідно для виробників, які шукають нові можливості в Туреччині.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Туреччина отримала $6.3 млрд від видобутку нафти в Габарі",
+    "summary": "Міністр енергетики Туреччини Алпарслан Байрактор повідомив, що видобуток нафти в Габарі приніс економіці країни $6.3 млрд. Ця сума відображає досягнення в енергетичному секторі Туреччини. Виробництво триває, що може вплинути на подальші інвестиції.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b2e4eda3e3df",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/burse-fonduri-mutuale/bursa-vanzarile-vinurilor-purcari-polonia-au-urcat-860-dupa-venirea-maspex-scaderea-bostavan-anulat-castigul-vanzarile-totale-grupului-polonia-cehia-slovacia-au-ramas-19-mil-lei-23297334",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Bursă. Vânzările vinurilor Purcari în Polonia au urcat cu 860% după venirea Maspex, dar scăderea Bostavan a anulat câştigul. Vânzările totale ale grupului în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei",
+    "body_orig": "Vânzările vinurilor cu marca Purcari în Polonia au urcat cu 860% în primele nouă luni din 2026 după ce grupul polonez Maspex a preluat controlul Purcari Wineries. Scăderea vinurilor Bostavan a anulat însă câştigul, aşa că vânzările totale în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei (4 mil. euro).",
+    "published": "2026-12-12T19:00:00",
+    "fetched": "2026-12-12T19:54:38.204384",
+    "title_uk": "Продажі вин Purcari в Польщі зросли на 860% після приходу Maspex",
+    "summary_uk": "В продажах вин Purcari в Польщі спостерігається зростання на 860% за дев'ять місяців 2026 року після того, як Maspex отримав контроль над Purcari Wineries. Проте падіння продажів бренду Bostavan знизило загальні результати. Всього в Польщі, Чехії та Словаччині продажі залишилися на рівні 19 млн. леїв (близько €4 млн).",
+    "what_it_means": {
+      "ua_importer": "Зростання продажів Purcari в Польщі може відкрити нові можливості для українських імпортерів, які працюють з вином. Рекомендується звернути увагу на зміни в попиті на українські вина.",
+      "pl_distributor": "Дистриб'ютори в Польщі можуть скористатися зростанням популярності Purcari для розширення асортименту. Рекомендується переглянути умови співпраці з Maspex.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зміни в продажах Purcari можуть вплинути на категорійні стратегії в ритейлі. Рекомендується аналізувати вплив на полиці та переглядати асортимент."
+    },
+    "tags": [
+      "дистрибуція",
+      "FMCG",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Продажі вин Purcari в Польщі зросли на 860% після приходу Maspex",
+    "summary": "В продажах вин Purcari в Польщі спостерігається зростання на 860% за дев'ять місяців 2026 року після того, як Maspex отримав контроль над Purcari Wineries. Проте падіння продажів бренду Bostavan знизило загальні результати. Всього в Польщі, Чехії та Словаччині продажі залишилися на рівні 19 млн. леїв (близько €4 млн).",
+    "link": "https://www.zf.ro/burse-fonduri-mutuale/bursa-vanzarile-vinurilor-purcari-polonia-au-urcat-860-dupa-venirea-maspex-scaderea-bostavan-anulat-castigul-vanzarile-totale-grupului-polonia-cehia-slovacia-au-ramas-19-mil-lei-23297334",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "0f9c5e9cb0ed",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/cum-e-posibil-ca-olandezii-de-la-frieslandcampina-sa-vanda-producatorul-roman-de-lactate-napolact-de-doua-ori-intr-o-luna-catre-doi-cumparatori-diferiti-23298630",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Cum e posibil ca olandezii de la FrieslandCampina să vândă producătorul român de lactate Napolact de două ori într-o lună către doi cumpărători diferiţi?",
+    "body_orig": "Grupul olandez FrieslandCampina a reuşit ca într-o singură lună să vândă aceeaşi companie românească - producătorul lactatelor Napolact – către doi cumpărători diferiţi, ambii străini – iniţial ungurii de la Bonafarm şi ulterior grecii de la Hellenic Dairies, care deţin brandul Olympus.",
+    "published": "2026-12-12T16:00:00",
+    "fetched": "2026-12-12T19:54:38.204403",
+    "title_uk": "FrieslandCampina двічі продає Napolact за місяць",
+    "summary_uk": "FrieslandCampina продала румунського виробника Napolact спочатку угорській Bonafarm, а потім грецьким Hellenic Dairies. Обидві угоди відбулися в межах одного місяця. Це свідчить про активність на ринку молочних продуктів у Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Ця ситуація може вплинути на динаміку ринку молочних продуктів у Румунії, що варто врахувати при плануванні закупівель та асортименту."
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "deal",
+    "title": "FrieslandCampina двічі продає Napolact за місяць",
+    "summary": "FrieslandCampina продала румунського виробника Napolact спочатку угорській Bonafarm, а потім грецьким Hellenic Dairies. Обидві угоди відбулися в межах одного місяця. Це свідчить про активність на ринку молочних продуктів у Румунії.",
+    "link": "https://www.zf.ro/companii/cum-e-posibil-ca-olandezii-de-la-frieslandcampina-sa-vanda-producatorul-roman-de-lactate-napolact-de-doua-ori-intr-o-luna-catre-doi-cumparatori-diferiti-23298630",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "306f17e75eed",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/cel-mai-mare-parc-eolian-plutitor-din-lume-de-3-600-mw-a-fost-avizat-este-in-europa_1004443.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Cel mai mare parc eolian plutitor din lume, de 3.600 MW, a fost avizat. Este în Europa",
+    "body_orig": "Un consorțiu format din SSE, Marubeni și Copenhagen Offshore Partners a înregistrat un progres major în cadrul proiectului de parc eolian offshore plutitor Ossian, cu o capacitate de 3,6 GW, în Marea Nordului, la nord-est de Scoția. După ce a primit undă verde din partea guvernului scoțian, acesta a devenit cea mai mare investiție aprobată de acest tip din lume, potrivit presei de energie.",
+    "published": "2026-12-12T18:32:11",
+    "fetched": "2026-12-12T19:54:41.880097",
+    "title_uk": "В Європі затверджено найбільший у світі плаваючий вітропарк",
+    "summary_uk": "Консорціум SSE, Marubeni та Copenhagen Offshore Partners отримав дозвіл на будівництво вітропарку Ossian потужністю 3,6 ГВт у Північному морі, на північному сході Шотландії. Це найбільша інвестиція у плаваючі вітрові електростанції в світі. Проект отримав схвалення від уряду Шотландії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "В Європі затверджено найбільший у світі плаваючий вітропарк",
+    "summary": "Консорціум SSE, Marubeni та Copenhagen Offshore Partners отримав дозвіл на будівництво вітропарку Ossian потужністю 3,6 ГВт у Північному морі, на північному сході Шотландії. Це найбільша інвестиція у плаваючі вітрові електростанції в світі. Проект отримав схвалення від уряду Шотландії.",
+    "link": "https://www.economica.net/cel-mai-mare-parc-eolian-plutitor-din-lume-de-3-600-mw-a-fost-avizat-este-in-europa_1004443.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2c45d8f09111",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/cand-scade-factura-la-curent-17-000-mw-de-noi-capacitati-din-regenerabil-in-romania-au-toate-avizele-luate-5-miliarde-de-euro-sunt-doar-investitiile-in-ce-se-construieste-acum-pe-teren_1004433.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Când scade factura la curent? 17.000 MW de noi capacități din regenerabil în România au toate avizele luate, 5 miliarde de euro sunt doar investițiile în ce se construiește acum pe teren",
+    "body_orig": "Atât numărul, cât și puterea instalată a proiectelor de producție de energie electrică din surse regenerabile care au toate autorizațiile obținute continuă să crească. Peste 17.000 MW noi sunt așteptați să intre în sistem.",
+    "published": "2026-12-12T16:59:01",
+    "fetched": "2026-12-12T19:54:41.880133",
+    "title_uk": "Румунія планує додати 17.000 МВт нових потужностей з відновлювальної енергії",
+    "summary_uk": "У Румунії зростає кількість проектів з виробництва електроенергії з відновлювальних джерел. Очікується, що понад 17.000 МВт нових потужностей отримають всі необхідні дозволи. Інвестиції в будівництво цих проектів оцінюються в €5 млрд.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Румунія планує додати 17.000 МВт нових потужностей з відновлювальної енергії",
+    "summary": "У Румунії зростає кількість проектів з виробництва електроенергії з відновлювальних джерел. Очікується, що понад 17.000 МВт нових потужностей отримають всі необхідні дозволи. Інвестиції в будівництво цих проектів оцінюються в €5 млрд.",
+    "link": "https://www.economica.net/cand-scade-factura-la-curent-17-000-mw-de-noi-capacitati-din-regenerabil-in-romania-au-toate-avizele-luate-5-miliarde-de-euro-sunt-doar-investitiile-in-ce-se-construieste-acum-pe-teren_1004433.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "3fa6152119f8",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/intretinere-masini-electrice-sondaj-castrol_1004430.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Două treimi dintre șoferii români se așteaptă la facturi mai mari în service pentru mașinile electrice – studiu Castrol",
+    "body_orig": "Percepția privind cheltuielile ulterioare achiziției reprezintă una dintre principalele frâne economice în adoptarea automobilelor electrice pe piața locală consideră oficialii Castrol.",
+    "published": "2026-12-12T16:52:17",
+    "fetched": "2026-12-12T19:54:41.880142",
+    "title_uk": "Дві третини румунських водіїв очікують підвищення витрат на електромобілі",
+    "summary_uk": "Згідно з дослідженням Castrol, 66% румунських водіїв вважають, що витрати на обслуговування електромобілів зростуть. Це сприйняття є основною перешкодою для впровадження електромобілів в Румунії. Офіційні особи компанії зазначають, що споживачі стурбовані майбутніми витратами.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ринок",
+      "FMCG"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Дві третини румунських водіїв очікують підвищення витрат на електромобілі",
+    "summary": "Згідно з дослідженням Castrol, 66% румунських водіїв вважають, що витрати на обслуговування електромобілів зростуть. Це сприйняття є основною перешкодою для впровадження електромобілів в Румунії. Офіційні особи компанії зазначають, що споживачі стурбовані майбутніми витратами.",
+    "link": "https://www.economica.net/intretinere-masini-electrice-sondaj-castrol_1004430.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8918dbd3850c",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/carnea-de-porc-a-inceput-sa-se-scumpeasca-cu-o-luna-inainte-de-craciun_1004239.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Carnea de porc a început să se scumpească cu o lună înainte de Crăciun",
+    "body_orig": "Prețul cărnii de porc a poarta fermelor s-a scumpit cu 0,9% în ultima săptămână a lunii noiembrie față de săptămână anterioară. Costul rămâne cu peste 14% mai mic decât în perioada similară a anului trecut.",
+    "published": "2026-12-12T15:03:18",
+    "fetched": "2026-12-12T19:54:41.880167",
+    "title_uk": "Ціни на свинину зросли в Румунії перед святами",
+    "summary_uk": "Ціна на свинину на фермах зросла на 1% в останній тиждень листопада. Проте, в порівнянні з минулим роком, вартість залишається нижчою на понад 14%. Зростання цін може вплинути на ринок перед святами.",
+    "what_it_means": {
+      "ua_importer": "Зростання цін на свинину в Румунії може вплинути на імпортні ціни для українських компаній, які працюють з румунськими постачальниками.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зростання цін на свинину може вплинути на планування промо-акцій та цінову політику в категорії м'яса в ритейлі."
+    },
+    "tags": [
+      "ціни-сировина",
+      "FMCG",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Ціни на свинину зросли в Румунії перед святами",
+    "summary": "Ціна на свинину на фермах зросла на 1% в останній тиждень листопада. Проте, в порівнянні з минулим роком, вартість залишається нижчою на понад 14%. Зростання цін може вплинути на ринок перед святами.",
+    "link": "https://www.economica.net/carnea-de-porc-a-inceput-sa-se-scumpeasca-cu-o-luna-inainte-de-craciun_1004239.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ed7f37d54b16",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/11/nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "NVIDIA перебудує модель продажу ШІ-чипів через ризик їхнього потрапляння до Китаю: що зміниться",
+    "body_orig": "Компанія зберігатиме право власності на обладнання, яке постачає регіональним хмарним провайдерам, і перевірятиме, де та ким його використовують.",
+    "published": "2026-12-12T14:59:59",
+    "fetched": "2026-12-12T19:54:25.426670",
+    "title_uk": "NVIDIA змінює модель продажу ШІ-чипів через ризики для Китаю",
+    "summary_uk": "NVIDIA планує зберігати право власності на обладнання, яке постачає хмарним провайдерам. Компанія буде контролювати, де і ким використовуються ці чипи. Це пов'язано з ризиками потрапляння технологій до Китаю.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "NVIDIA змінює модель продажу ШІ-чипів через ризики для Китаю",
+    "summary": "NVIDIA планує зберігати право власності на обладнання, яке постачає хмарним провайдерам. Компанія буде контролювати, де і ким використовуються ці чипи. Це пов'язано з ризиками потрапляння технологій до Китаю.",
+    "link": "https://ain.ua/2026/12/11/nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2866433cf506",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/11/ci-je-ukrayina-maibutnim-xabom-dlia-zelenogo-vodniu-ta-biometanu-dlia-jes/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Україна може виробляти до 21,8 млрд кубометрів біометану на рік — дослідження",
+    "body_orig": "Цей обсяг значно перевищує нинішній імпорт природного газу. Водночас розвитку виробництва та експорту біометану заважають висока собівартість і регуляторні обмеження на ринку ЄС.",
+    "published": "2026-12-12T08:20:00",
+    "fetched": "2026-12-12T19:54:25.426699",
+    "title_uk": "Україна може виробляти до 21,8 млрд кубометрів біометану на рік",
+    "summary_uk": "Дослідження показало, що Україна здатна виробляти до 21,8 млрд кубометрів біометану щорічно. Цей обсяг перевищує імпорт природного газу. Однак, розвиток галузі стримують висока собівартість та регуляторні обмеження в ЄС.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "регуляція",
+      "експорт"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Україна може виробляти до 21,8 млрд кубометрів біометану на рік",
+    "summary": "Дослідження показало, що Україна здатна виробляти до 21,8 млрд кубометрів біометану щорічно. Цей обсяг перевищує імпорт природного газу. Однак, розвиток галузі стримують висока собівартість та регуляторні обмеження в ЄС.",
+    "link": "https://ain.ua/2026/12/11/ci-je-ukrayina-maibutnim-xabom-dlia-zelenogo-vodniu-ta-biometanu-dlia-jes/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "84f561c7052e",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/technologies/kilka-misyaciv-tomu-persa-versiya-nasogo-open-source-rusiya-dlya-internet-magaziniv-zibrala-xvilyu-kritiki-rozpovidajemo-shho-zlamalosya-i-yak-pererobili-yadro-9dmo6o",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Кілька місяців тому перша версія нашого open-source рушія для інтернет-магазинів зібрала хвилю критики. Розповідаємо, що зламалося і як переробили ядро.",
+    "body_orig": "Кілька місяців тому я вперше показав розробникам свій open-source e-commerce фреймворк на чистому PHP. Тоді ми отримали чимало справедливої критики. Відверто кажучи, перший реліз виявився сирим — скоріше набором амбіцій, ніж інструментом, готовим до реального бізнесу та великих навантажень.Замість того щоб захищати невдалі рішення, ми зробили роботу над помилками та повністю переписали архітектуру. Ось чому перша версія не злетіла і що змінилося зараз.Що пішло не так з першого разу",
+    "published": "2026-12-12T18:59:00",
+    "fetched": "2026-12-12T19:54:27.141019",
+    "title_uk": "Розробники переписали open-source фреймворк для інтернет-магазинів",
+    "summary_uk": "Розробники open-source e-commerce фреймворку на PHP отримали критику за перший реліз, який виявився недосконалим. Вони повністю переписали архітектуру, щоб підвищити ефективність та готовність до навантажень. Зміни спрямовані на покращення функціоналу для бізнесу.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Розробники переписали open-source фреймворк для інтернет-магазинів",
+    "summary": "Розробники open-source e-commerce фреймворку на PHP отримали критику за перший реліз, який виявився недосконалим. Вони повністю переписали архітектуру, щоб підвищити ефективність та готовність до навантажень. Зміни спрямовані на покращення функціоналу для бізнесу.",
+    "link": "https://speka.ua/technologies/kilka-misyaciv-tomu-persa-versiya-nasogo-open-source-rusiya-dlya-internet-magaziniv-zibrala-xvilyu-kritiki-rozpovidajemo-shho-zlamalosya-i-yak-pererobili-yadro-9dmo6o",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "f2cb96d73d89",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/yak-izrayilska-profesiina-kosmetika-feminine-lab-viisla-na-rinok-ukrayini-intervyu-iz-zasnovnikom-illeyu-polsikovim-9q4q2m",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Як ізраїльська професійна косметика Feminine Lab вийшла на ринок України: інтерв'ю із засновником Іллею Польшиковим",
+    "body_orig": "Ізраїльський бренд професійної косметики Feminine Lab офіційно відкрив інтернет-магазин в Україні — https://femininelab.com.ua. Про те, чому український ринок став пріоритетом, чим відрізняється ізраїльська космецевтика та як працює доставка по країні, розповідає засновник бренду Ілля Польшиков.",
+    "published": "2026-12-12T14:22:00",
+    "fetched": "2026-12-12T19:54:27.141049",
+    "title_uk": "Ізраїльська косметика Feminine Lab запустила інтернет-магазин в Україні",
+    "summary_uk": "Бренд Feminine Lab відкрив інтернет-магазин в Україні. Засновник Ілля Польшиков розповів про пріоритетність українського ринку та особливості доставки. Бренд спеціалізується на професійній косметиці з Ізраїлю.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "стартапи",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Ізраїльська косметика Feminine Lab запустила інтернет-магазин в Україні",
+    "summary": "Бренд Feminine Lab відкрив інтернет-магазин в Україні. Засновник Ілля Польшиков розповів про пріоритетність українського ринку та особливості доставки. Бренд спеціалізується на професійній косметиці з Ізраїлю.",
+    "link": "https://speka.ua/business/yak-izrayilska-profesiina-kosmetika-feminine-lab-viisla-na-rinok-ukrayini-intervyu-iz-zasnovnikom-illeyu-polsikovim-9q4q2m",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8ee04acbf8bd",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/vidnovlennya-pislya-insultu-pigulka-vdvici-pidvishhila-sansipigulka-pislya-insultu-vdvici-pidvishhila-sansi-na-oduzannya-bez-invalidnosti-vz82re",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Пігулка після інсульту вдвічі підвищила шанси на одужання без інвалідності",
+    "body_orig": "Пігулки з едаравоном значно покращують відновлення після інсульту, спричиненого закупоркою судин мозку. Майже дві третини пацієнтів, які приймали препарат 28 днів, через три місяці не мали інвалідності або мали лише незначні порушення.",
+    "published": "2026-12-12T13:10:00",
+    "fetched": "2026-12-12T19:54:27.141059",
+    "title_uk": "Пігулка після інсульту підвищує шанси на одужання",
+    "summary_uk": "Препарат едаравон покращує відновлення після інсульту, викликаного закупоркою судин мозку. Майже 66% пацієнтів, які приймали пігулки протягом 28 днів, через три місяці не мали інвалідності або мали лише незначні порушення. Це відкриття може вплинути на лікування інсультів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Пігулка після інсульту підвищує шанси на одужання",
+    "summary": "Препарат едаравон покращує відновлення після інсульту, викликаного закупоркою судин мозку. Майже 66% пацієнтів, які приймали пігулки протягом 28 днів, через три місяці не мали інвалідності або мали лише незначні порушення. Це відкриття може вплинути на лікування інсультів.",
+    "link": "https://speka.ua/news/vidnovlennya-pislya-insultu-pigulka-vdvici-pidvishhila-sansipigulka-pislya-insultu-vdvici-pidvishhila-sansi-na-oduzannya-bez-invalidnosti-vz82re",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
