@@ -590217,5 +590217,166 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "f2f46d38d99a",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/gospodarka/branza-ktorej-sie-nie-widzi-boja-sie-chin-bez-naszych-produktow-nie-bedzie-przemyslu-7359117013502336a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Branża, której się nie widzi. Boją się Chin. \"Bez naszych produktów nie będzie przemysłu\"",
+    "body_orig": "- Niewiele się o nas mówi, ale bez naszych produktów nie będzie przemysłu. Jeśli nic się nie zmieni, to za kilka lat zaczną się masowe zwolnienia i zamykanie firm – mówi o przyszłości branży formierskiej w Polsce Piotr Wojciechowski. Dyrektor Bydgoskiego Klastra Przemysłowego Dolina Narzędziowa nie kryje obaw przed dalszym zalewem tanich produktów z Dalekiego Wschodu.",
+    "published": "2026-12-13T04:37:04",
+    "fetched": "2026-12-13T06:14:39.740311",
+    "title_uk": "Польська промислова галузь стурбована конкуренцією з Китаю",
+    "summary_uk": "Піотр Войцеховський, директор Бидгощського кластеру, попереджає про можливі масові звільнення в галузі формування в Польщі через зростання конкуренції з дешевими китайськими товарами. Він зазначає, що без підтримки місцевих виробників промисловість може зіткнутися з серйозними проблемами.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори, які працюють з формувальними продуктами, повинні переглянути свої стратегії, щоб зберегти конкурентоспроможність на фоні зростання імпорту з Китаю.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Польські категорійні менеджери мають бути обережними з асортиментом формувальних товарів, оскільки зростання імпорту може знизити попит на місцеві продукти."
+    },
+    "tags": [
+      "виробництво",
+      "імпорт",
+      "дистрибуція"
+    ],
+    "impact_score": 2,
+    "category": "market-data",
+    "title": "Польська промислова галузь стурбована конкуренцією з Китаю",
+    "summary": "Піотр Войцеховський, директор Бидгощського кластеру, попереджає про можливі масові звільнення в галузі формування в Польщі через зростання конкуренції з дешевими китайськими товарами. Він зазначає, що без підтримки місцевих виробників промисловість може зіткнутися з серйозними проблемами.",
+    "link": "https://www.money.pl/gospodarka/branza-ktorej-sie-nie-widzi-boja-sie-chin-bez-naszych-produktow-nie-bedzie-przemyslu-7359117013502336a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 6,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c68dec9c1bd4",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/napolact-a-pierdut-6-din-cele-8-fabrici-si-2-000-de-angajati-sub-olandezi-ce-vor-face-grecii-de-la-olympus-cu-ultimele-doua-fabrici-si-cei-400-de-angajati-23302817",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Napolact a pierdut 6 din cele 8 fabrici şi 2.000 de angajaţi sub olandezi. Ce vor face grecii de la Olympus cu ultimele două fabrici şi cei 400 de angajaţi?",
+    "body_orig": "",
+    "published": "2026-12-12T22:40:00",
+    "fetched": "2026-12-13T06:14:50.190560",
+    "title_uk": "Napolact втратила 6 з 8 заводів і 2.000 працівників",
+    "summary_uk": "Румунська компанія Napolact втратила 6 з 8 своїх заводів і 2.000 працівників під управлінням голландських інвесторів. Грецька компанія Olympus тепер контролює залишилися два заводи та 400 працівників. Це свідчить про значні зміни в ринку молочної продукції Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зменшення виробничих потужностей Napolact може вплинути на конкуренцію в категорії молочних продуктів. Рекомендується переглянути асортимент та стратегії закупівель у зв'язку з можливими змінами в пропозиції на ринку."
+    },
+    "tags": [
+      "виробництво",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Napolact втратила 6 з 8 заводів і 2.000 працівників",
+    "summary": "Румунська компанія Napolact втратила 6 з 8 своїх заводів і 2.000 працівників під управлінням голландських інвесторів. Грецька компанія Olympus тепер контролює залишилися два заводи та 400 працівників. Це свідчить про значні зміни в ринку молочної продукції Румунії.",
+    "link": "https://www.zf.ro/companii/napolact-a-pierdut-6-din-cele-8-fabrici-si-2-000-de-angajati-sub-olandezi-ce-vor-face-grecii-de-la-olympus-cu-ultimele-doua-fabrici-si-cei-400-de-angajati-23302817",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e9b4d9cce03d",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/mersul-trenurilor-2026-2027-rame-noie-tarife-cfr_1004446.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "De astăzi, Mersul Trenurilor aduce rame Alstom și PESA pe rute noi, dar și bilete mai scumpe",
+    "body_orig": "Începând de duminică, 13 decembrie 2026, a intrat în vigoare Mersul Trenurilor 2026–2027, valabil până la 11 decembrie 2027. Schimbarea graficului de circulație aduce prețuri majorate pentru bilete. Iată cu cât.",
+    "published": "2026-12-13T04:43:05",
+    "fetched": "2026-12-13T06:14:52.629741",
+    "title_uk": "Нові маршрути та підвищення цін на квитки в румунських поїздах",
+    "summary_uk": "З 13 грудня 2026 року вступає в силу новий розклад руху поїздів в Румунії, який діятиме до 11 грудня 2027 року. В рамках змін запроваджено нові маршрути з використанням поїздів Alstom та PESA. Очікується підвищення цін на квитки, проте конкретні цифри не вказані.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Нові маршрути та підвищення цін на квитки в румунських поїздах",
+    "summary": "З 13 грудня 2026 року вступає в силу новий розклад руху поїздів в Румунії, який діятиме до 11 грудня 2027 року. В рамках змін запроваджено нові маршрути з використанням поїздів Alstom та PESA. Очікується підвищення цін на квитки, проте конкретні цифри не вказані.",
+    "link": "https://www.economica.net/mersul-trenurilor-2026-2027-rame-noie-tarife-cfr_1004446.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "9660bf3543bb",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/aem-faliment-vanzare_1003846.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Nou preț pentru fosta uzină AEM: Lichidatorii au tăiat aproape 9,5 milioane de euro din suma cerută în vară pentru terenul din Timișoara",
+    "body_orig": "Fosta fabrică de contoare, cea mai mare din România, care a intrat anul acesta în faliment după încercări de reorganizare, este din nou scoasă la licitație. Pentru construcțiile și terenul AEM, prețul e acum este cu 40% mai mic decât cel de la licitația din vară.",
+    "published": "2026-12-12T20:20:26",
+    "fetched": "2026-12-13T06:14:52.629748",
+    "title_uk": "Ціна на землю колишньої фабрики AEM знижена на 40%",
+    "summary_uk": "Колишня фабрика AEM у Тімішоарі знову виставлена на продаж після банкрутства. Ціна на землю та будівлі знижена на €9.5 млн, що становить 40% від початкової вартості на ліцензії влітку. Ліквідатори сподіваються на нові пропозиції від інвесторів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "можливість інвестувати в нерухомість у Румунії за зниженою ціною, якщо плануєте розширення на ринок.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "deal",
+    "title": "Ціна на землю колишньої фабрики AEM знижена на 40%",
+    "summary": "Колишня фабрика AEM у Тімішоарі знову виставлена на продаж після банкрутства. Ціна на землю та будівлі знижена на €9.5 млн, що становить 40% від початкової вартості на ліцензії влітку. Ліквідатори сподіваються на нові пропозиції від інвесторів.",
+    "link": "https://www.economica.net/aem-faliment-vanzare_1003846.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
