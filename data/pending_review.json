@@ -635066,5 +635066,847 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "c6af932adfa4",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/prawo/podatki-skladki-i-l4-po-nowemu-co-czeka-przedsiebiorcow-od-2027-r/mzchyyx",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Siedem ważnych zmian dla przedsiębiorców od 2027. Podatki, ZUS, składki i nie tylko",
+    "body_orig": "Każdy, kto prowadzi działalność gospodarczą, musi wiedzieć, co się zmienia w podatkach, KSeF-ie, ZUS-ie i kadrach od 1 stycznia 2027 r. To nowe obowiązki, wyższe podatki i składki, które trzeba uwzględnić. Zmian w przepisach są dziesiątki, ale wybraliśmy z nich siedem najważniejszych.",
+    "published": "2026-12-27T09:55:48",
+    "fetched": "2026-12-27T11:18:26.919956",
+    "title_uk": "Зміни в податках і ЗУС для підприємців Польщі з 2027 року",
+    "summary_uk": "З 1 січня 2027 року в Польщі запроваджуються нові податкові зобов'язання та підвищення ставок. Підприємці повинні врахувати зміни в KSeF, ЗУС та кадрових питаннях. Всього заплановано десятки змін, з яких виділено сім найважливіших.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Польські дистриб'ютори повинні підготуватися до нових податкових зобов'язань, що можуть вплинути на собівартість товарів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "податки"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Зміни в податках і ЗУС для підприємців Польщі з 2027 року",
+    "summary": "З 1 січня 2027 року в Польщі запроваджуються нові податкові зобов'язання та підвищення ставок. Підприємці повинні врахувати зміни в KSeF, ЗУС та кадрових питаннях. Всього заплановано десятки змін, з яких виділено сім найважливіших.",
+    "link": "https://businessinsider.com.pl/prawo/podatki-skladki-i-l4-po-nowemu-co-czeka-przedsiebiorcow-od-2027-r/mzchyyx",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e422063da90c",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/gielda/ostatni-dzwonek-na-podatek-belki-na-gpw-jak-obnizyc-danine-przed-koncem-roku/tm33p9f",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Ostatni dzień na optymalizację podatku. Oto legalne sposoby",
+    "body_orig": "Grudzień to dla inwestorów giełdowych nie tylko czas podsumowań, ale także ostatni moment na zaplanowanie rozliczenia podatku w ramach PIT-38, w którym uwzględniane są transakcje dotyczące większości instrumentów finansowych. Są rozwiązania, które pozwalają obniżyć lub odroczyć podatek od zysków kapitałowych, ale czasu nie pozostało dużo.",
+    "published": "2026-12-27T07:59:00",
+    "fetched": "2026-12-27T11:18:26.919997",
+    "title_uk": "Останній шанс оптимізувати податки для інвесторів у Польщі",
+    "summary_uk": "Грудень — останній момент для планування розрахунків податку PIT-38 для інвесторів. Є законні способи зменшення або відстрочки податку на капітальні прибутки. Часу залишилось обмаль.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори можуть скористатися цими порадами для оптимізації податкових зобов'язань, що може вплинути на фінансові результати.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "податки"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Останній шанс оптимізувати податки для інвесторів у Польщі",
+    "summary": "Грудень — останній момент для планування розрахунків податку PIT-38 для інвесторів. Є законні способи зменшення або відстрочки податку на капітальні прибутки. Часу залишилось обмаль.",
+    "link": "https://businessinsider.com.pl/gielda/ostatni-dzwonek-na-podatek-belki-na-gpw-jak-obnizyc-danine-przed-koncem-roku/tm33p9f",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ee08ed74e658",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/podatki/zmiany-w-skladkach-w-2027-r-czesc-polakow-zarobi-mniej-7365763821128160a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Zmiany w składkach w 2027 r. Część Polaków zarobi mniej",
+    "body_orig": "W 2027 r. część pracowników może otrzymać niższe wynagrodzenie netto, mimo że ich pensja brutto pozostanie bez zmian. Wszystko za sprawą podwyższenia limitu składek ZUS, który w przyszłym roku przekroczy 300 tys. zł. Jednocześnie, po prezydenckim wecie, nie dojdzie do zapowiadanej obniżki PIT – pisze dla money.pl Małgorzata Samborska, doradczyni podatkowa.",
+    "published": "2026-12-27T10:14:54",
+    "fetched": "2026-12-27T11:18:29.411564",
+    "title_uk": "Польща підвищує ліміт внесків до ZUS з 2027 року",
+    "summary_uk": "У 2027 році частина працівників в Польщі може отримати нижче чисте заробітне плато через підвищення ліміту внесків до ZUS, який перевищить 300 тис. злотих. Обіцяна знижка на PIT не відбудеться через вето президента. Це вплине на зарплати, хоча брутто залишиться незмінним.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зверніть увагу на зміни в чистих зарплатах працівників. Це може вплинути на споживчі витрати в 2027 році.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "податки"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Польща підвищує ліміт внесків до ZUS з 2027 року",
+    "summary": "У 2027 році частина працівників в Польщі може отримати нижче чисте заробітне плато через підвищення ліміту внесків до ZUS, який перевищить 300 тис. злотих. Обіцяна знижка на PIT не відбудеться через вето президента. Це вплине на зарплати, хоча брутто залишиться незмінним.",
+    "link": "https://www.money.pl/podatki/zmiany-w-skladkach-w-2027-r-czesc-polakow-zarobi-mniej-7365763821128160a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "057d3846e4e9",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/biznes-klasa/tajemniczy-miliarder-sprzedaje-miliony-sztuk-pieczywa-7365082374699488v.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Tajemniczy miliarder. Sprzedaje miliony sztuk pieczywa",
+    "body_orig": "Wojciech Śmiechowski współtworzy Inter Europol, największą firmę piekarniczą w Polsce. \"Forbes\" w 2026 szacował jego majątek na 2,43 mld zł. W programie Biznes Klasa opowiada, jak z małej piekarni w bloku stała się firmą z miliardowymi przychodami. Zobacz najnowszy odcinek.",
+    "published": "2026-12-27T05:29:31",
+    "fetched": "2026-12-27T11:18:29.411586",
+    "title_uk": "Мільярдер Wojciech Śmiechowski розвиває бізнес з виробництва хліба",
+    "summary_uk": "Wojciech Śmiechowski, співзасновник Inter Europol, розповів про зростання компанії з маленької пекарні до найбільшого виробника хліба в Польщі. У 2026 році його статки оцінювалися в €0.54 млрд. Інтерв'ю транслюється в програмі Biznes Klasa.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зверніть увагу на зростання виробництва хліба в Польщі. Це може вплинути на попит на імпортні альтернативи.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зростання виробництва хліба в Польщі може вплинути на категорійні стратегії. Розгляньте можливість співпраці з польськими виробниками."
+    },
+    "tags": [
+      "виробництво",
+      "FMCG",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Мільярдер Wojciech Śmiechowski розвиває бізнес з виробництва хліба",
+    "summary": "Wojciech Śmiechowski, співзасновник Inter Europol, розповів про зростання компанії з маленької пекарні до найбільшого виробника хліба в Польщі. У 2026 році його статки оцінювалися в €0.54 млрд. Інтерв'ю транслюється в програмі Biznes Klasa.",
+    "link": "https://www.money.pl/biznes-klasa/tajemniczy-miliarder-sprzedaje-miliony-sztuk-pieczywa-7365082374699488v.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b04567e1cfa5",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/turkiyes-crop-production-hits-record-high-as-fruit-output-surges-231051",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Türkiye’s crop production hits record high as fruit output surges",
+    "body_orig": "Türkiye’s crop production rose 19.8 percent year-on-year to a record 143.6 million tons in 2026, with several fruit varieties posting increases of more than 100 percent, according to data from the Turkish Statistical Institute (TÜİK).",
+    "published": "2026-12-27T08:38:39",
+    "fetched": "2026-12-27T11:18:36.397762",
+    "title_uk": "Виробництво сільгосппродукції в Туреччині досягло рекорду",
+    "summary_uk": "Виробництво сільгосппродукції в Туреччині зросло на 20% до 144 млн тонн у 2026 році. Деякі види фруктів показали приріст понад 100%. Дані надані Турецьким статистичним інститутом (TÜİK).",
+    "what_it_means": {
+      "ua_importer": "Зростання виробництва фруктів в Туреччині може створити можливості для імпорту нових сортів. Рекомендується переглянути асортимент і контракти з постачальниками.",
+      "pl_distributor": "Збільшення пропозиції фруктів з Туреччини може знизити ціни на ринку Польщі. Дистриб'юторам варто розглянути нові закупівлі.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зростання виробництва фруктів може вплинути на ціни в категорії. Рекомендується переглянути стратегії закупівель та промо-акцій."
+    },
+    "tags": [
+      "виробництво",
+      "експорт",
+      "імпорт",
+      "FMCG"
+    ],
+    "impact_score": 2,
+    "category": "market-data",
+    "title": "Виробництво сільгосппродукції в Туреччині досягло рекорду",
+    "summary": "Виробництво сільгосппродукції в Туреччині зросло на 20% до 144 млн тонн у 2026 році. Деякі види фруктів показали приріст понад 100%. Дані надані Турецьким статистичним інститутом (TÜİK).",
+    "link": "https://www.hurriyetdailynews.com/turkiyes-crop-production-hits-record-high-as-fruit-output-surges-231051",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 6,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "7a2a64a5e031",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/turkiyes-defense-manufacturer-mke-eyes-breakthrough-year-in-2027-231049",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Türkiye’s defense manufacturer MKE eyes breakthrough year in 2027",
+    "body_orig": "Türkiye’s Machinery and Chemical Industry (MKE) is preparing for a breakthrough year in 2027, driven by major investments, expanded production capacity and a growing international presence, the company’s General Manager İlhami Keleş has said.",
+    "published": "2026-12-27T06:49:00",
+    "fetched": "2026-12-27T11:18:36.397773",
+    "title_uk": "Турецький виробник MKE планує прорив у 2027 році",
+    "summary_uk": "Компанія MKE готується до проривного року в 2027 завдяки великим інвестиціям та розширенню виробництва. Генеральний директор Ілхамі Келеш повідомив про зростаючу міжнародну присутність компанії. Очікується, що ці зміни суттєво вплинуть на ринок оборонної продукції.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це може відкрити нові можливості для турецьких виробників, які шукають ринки в Україні, Польщі або Румунії. Розширення виробництва може призвести до збільшення обсягів експорту.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "інвестиції",
+      "експорт"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Турецький виробник MKE планує прорив у 2027 році",
+    "summary": "Компанія MKE готується до проривного року в 2027 завдяки великим інвестиціям та розширенню виробництва. Генеральний директор Ілхамі Келеш повідомив про зростаючу міжнародну присутність компанії. Очікується, що ці зміни суттєво вплинуть на ринок оборонної продукції.",
+    "link": "https://www.hurriyetdailynews.com/turkiyes-defense-manufacturer-mke-eyes-breakthrough-year-in-2027-231049",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6702d6179019",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/yased-expects-investment-appetite-to-rise-in-2027-231048",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "YASED expects investment appetite to rise in 2027",
+    "body_orig": "International Investors Association (YASED) President Ali Fuat Orhonoğlu said investment appetite in Türkiye is expected to increase in 2027 as financing conditions gradually improve and economic growth accelerates.",
+    "published": "2026-12-27T06:32:00",
+    "fetched": "2026-12-27T11:18:36.397783",
+    "title_uk": "YASED прогнозує зростання інвестицій в Туреччині у 2027 році",
+    "summary_uk": "Президент YASED Алі Фуат Орхоноглу заявив, що інвестиційний апетит у Туреччині зросте у 2027 році. Це пов'язано з покращенням фінансових умов та прискоренням економічного зростання. Очікується, що ці фактори позитивно вплинуть на інвестиції.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зростання інвестицій може відкрити нові можливості для турецьких виробників, які шукають ринки в Україні, Польщі та Румунії. Рекомендується слідкувати за змінами в економічному середовищі.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "YASED прогнозує зростання інвестицій в Туреччині у 2027 році",
+    "summary": "Президент YASED Алі Фуат Орхоноглу заявив, що інвестиційний апетит у Туреччині зросте у 2027 році. Це пов'язано з покращенням фінансових умов та прискоренням економічного зростання. Очікується, що ці фактори позитивно вплинуть на інвестиції.",
+    "link": "https://www.hurriyetdailynews.com/yased-expects-investment-appetite-to-rise-in-2027-231048",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b88c70716bcc",
+    "source": "Hurriyet Daily News",
+    "source_url": "https://www.hurriyetdailynews.com/turkiyes-energy-storage-investments-set-to-accelerate-in-2027-231047",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Türkiye’s energy storage investments set to accelerate in 2027",
+    "body_orig": "Energy storage investments in Türkiye are expected to accelerate in 2027 as the sector moves from project development to implementation, Energy Storage Industries Association (EDEDER) Chair Doğa Can Bayram has said.",
+    "published": "2026-12-27T06:28:00",
+    "fetched": "2026-12-27T11:18:36.397793",
+    "title_uk": "Інвестиції в енергозберігання в Туреччині зростуть у 2027 році",
+    "summary_uk": "В Туреччині очікується прискорення інвестицій в енергозберігання у 2027 році. Сектор переходить від розробки проектів до їх реалізації, за словами голови асоціації EDEDER Дога Кана Байрама. Це може призвести до збільшення обсягів інвестицій у цю галузь.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це може створити нові можливості для турецьких виробників, які шукають ринки в Україні, Польщі чи Румунії, оскільки зростання інвестицій може стимулювати попит на енергоефективні рішення.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Інвестиції в енергозберігання в Туреччині зростуть у 2027 році",
+    "summary": "В Туреччині очікується прискорення інвестицій в енергозберігання у 2027 році. Сектор переходить від розробки проектів до їх реалізації, за словами голови асоціації EDEDER Дога Кана Байрама. Це може призвести до збільшення обсягів інвестицій у цю галузь.",
+    "link": "https://www.hurriyetdailynews.com/turkiyes-energy-storage-investments-set-to-accelerate-in-2027-231047",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "028a5cf427c0",
+    "source": "Anadolu Agency EN",
+    "source_url": "https://www.aa.com.tr/en/economy/turkiye-s-celebi-aviation-eyes-bangladesh-expansion-after-serving-40-million-passengers-in-2026/4172312",
+    "market": "tr",
+    "source_lang": "en",
+    "niche": "general",
+    "title_orig": "Türkiye’s Celebi Aviation eyes Bangladesh expansion after serving 40 million passengers in 2026",
+    "body_orig": "Ground handler targets emerging markets after expanding in Kenya and Indonesia",
+    "published": "2026-12-27T09:04:47",
+    "fetched": "2026-12-27T11:18:38.614939",
+    "title_uk": "Celebi Aviation планує розширення в Бангладеш після обслуговування 40 млн пасажирів",
+    "summary_uk": "Турецька компанія Celebi Aviation оголосила про наміри розширити свою діяльність в Бангладеш. Це рішення стало можливим після обслуговування 40 млн пасажирів у 2026 році. Компанія вже розширила свою присутність в Кенії та Індонезії, націлюючись на нові ринки.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Розширення Celebi Aviation може створити нові можливості для турецьких виробників, які шукають ринки в Бангладеш. Рекомендується вивчити потенційні партнерства.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "логістика"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Celebi Aviation планує розширення в Бангладеш після обслуговування 40 млн пасажирів",
+    "summary": "Турецька компанія Celebi Aviation оголосила про наміри розширити свою діяльність в Бангладеш. Це рішення стало можливим після обслуговування 40 млн пасажирів у 2026 році. Компанія вже розширила свою присутність в Кенії та Індонезії, націлюючись на нові ринки.",
+    "link": "https://www.aa.com.tr/en/economy/turkiye-s-celebi-aviation-eyes-bangladesh-expansion-after-serving-40-million-passengers-in-2026/4172312",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "495ddb00311b",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "2B arazilerinde 5 milyon kişinin tapu engeli kalktı",
+    "body_orig": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman vasfını yitiren ve kamuoyunda \"2B\" olarak bilinen arazilerde bugüne kadar 5 milyon kişinin tapu almasının önündeki engeli kaldırdı.",
+    "published": "2026-12-27T09:00:10",
+    "fetched": "2026-12-27T11:18:40.320043",
+    "title_uk": "5 мільйонів осіб отримали право на землю в Туреччині",
+    "summary_uk": "Міністерство охорони навколишнього середовища Туреччини скасувало обмеження на отримання прав власності на землі, які втратили статус лісу. Це стосується 5 мільйонів осіб, які тепер можуть оформити свої земельні ділянки. Зміни покликані спростити процес оформлення прав власності.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це може відкрити нові можливості для турецьких виробників, які планують розширення на внутрішньому ринку, оскільки легше оформлені земельні ділянки можуть бути використані для нових виробничих потужностей.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "5 мільйонів осіб отримали право на землю в Туреччині",
+    "summary": "Міністерство охорони навколишнього середовища Туреччини скасувало обмеження на отримання прав власності на землі, які втратили статус лісу. Це стосується 5 мільйонів осіб, які тепер можуть оформити свої земельні ділянки. Зміни покликані спростити процес оформлення прав власності.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ffa5788d5d76",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "IPARD projelerinde ortopedik engelli yatırımcılara pozitif ayrımcılık dönemi",
+    "body_orig": "TKDK Başkanı Ahmet Antalyalı, desteklerde kadın girişimcilere ve gençlere pozitif ayrımcılık yaptıklarını belirterek \"Şu anda ortopedik engelli olan vatandaşlarımızı da programımıza dahil ederek onlara da ilave 10 puan vereceğiz.\" dedi.",
+    "published": "2026-12-27T08:50:58",
+    "fetched": "2026-12-27T11:18:40.320062",
+    "title_uk": "Туреччина запроваджує позитивну дискримінацію для інвесторів з інвалідністю",
+    "summary_uk": "Туреччина розширює програму IPARD, включаючи інвесторів з ортопедичними інвалідностями. Вони отримають додаткові 10 балів у рамках програми підтримки, що вже передбачає позитивну дискримінацію для жінок і молоді. Це рішення має на меті поліпшити доступ до фінансування для цієї групи населення.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це може створити нові можливості для турецьких виробників, які працюють з інвесторами з інвалідністю. Рекомендується враховувати цю категорію при розробці нових продуктів.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "Туреччина запроваджує позитивну дискримінацію для інвесторів з інвалідністю",
+    "summary": "Туреччина розширює програму IPARD, включаючи інвесторів з ортопедичними інвалідностями. Вони отримають додаткові 10 балів у рамках програми підтримки, що вже передбачає позитивну дискримінацію для жінок і молоді. Це рішення має на меті поліпшити доступ до фінансування для цієї групи населення.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "13a4d0d5720b",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Çelebi Havacılık 2026'da yaklaşık 40 milyon yolcu ve 200 bin uçuşa hizmet verdi",
+    "body_orig": "Çelebi Havacılık CEO’su Dave Dorner, bu yıl ~40 milyon yolcu, 200 bin+ uçuş ve ~545-550 bin ton kargoya hizmet verdiklerini; gelecek yıl gelişmekte olan pazarlarda büyümeyi sürdüreceklerini ve Bangladeş pazarına girmek için çalıştıklarını açıkladı.",
+    "published": "2026-12-27T08:11:32",
+    "fetched": "2026-12-27T11:18:40.320075",
+    "title_uk": "Çelebi Havacılık обслуговує 40 млн пасажирів у 2026 році",
+    "summary_uk": "Çelebi Havacılık повідомила про обслуговування близько 40 млн пасажирів та 200 тис. рейсів у 2026 році. Компанія планує продовжити зростання на ринках, що розвиваються, та працює над виходом на ринок Бангладеш. Обсяг вантажоперевезень склав близько 550 тис. тонн.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Розширення Çelebi Havacılık на нові ринки може створити можливості для турецьких виробників, які шукають нові канали збуту в UA/PL/RO.",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Çelebi Havacılık обслуговує 40 млн пасажирів у 2026 році",
+    "summary": "Çelebi Havacılık повідомила про обслуговування близько 40 млн пасажирів та 200 тис. рейсів у 2026 році. Компанія планує продовжити зростання на ринках, що розвиваються, та працює над виходом на ринок Бангладеш. Обсяг вантажоперевезень склав близько 550 тис. тонн.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "384b12b420f1",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/migrosun-8-6-milyar-liraya-ulasan-9-aylik-yatirim-pastasinda-lider-teknoloji-oldu/4172262",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Migros'un 8,6 milyar liraya ulaşan 9 aylık yatırım pastasında lider teknoloji oldu",
+    "body_orig": "Migros, perakendecilik faaliyetlerini dijital alışveriş, finansal teknolojiler, lojistik ve tarım yatırımlarıyla genişleterek 2026'nın ocak-eylül döneminde yaptığı 8,6 milyar liralık yatırımın yüzde 70'ini teknoloji ve yenilemeye ayırdı.",
+    "published": "2026-12-27T08:19:54",
+    "fetched": "2026-12-27T11:18:40.320127",
+    "title_uk": "Migros інвестує €3 млрд у технології та інновації",
+    "summary_uk": "Migros оголосив про інвестиції в €3 млрд за 9 місяців 2026 року. 70% цих коштів спрямовано на технології та інновації в ритейлі, включаючи цифрові рішення, фінансові технології та логістику. Це свідчить про активний розвиток компанії в умовах зростаючої конкуренції.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Це може бути можливістю для турецьких виробників, які шукають партнерів у сфері технологій. Рекомендується звернути увагу на інноваційні рішення Migros.",
+      "category_manager": "Інвестиції Migros в технології можуть вплинути на стратегії категорійного менеджменту. Рекомендується переглянути асортимент та впроваджувати нові технології для покращення обслуговування клієнтів."
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл",
+      "технології"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Migros інвестує €3 млрд у технології та інновації",
+    "summary": "Migros оголосив про інвестиції в €3 млрд за 9 місяців 2026 року. 70% цих коштів спрямовано на технології та інновації в ритейлі, включаючи цифрові рішення, фінансові технології та логістику. Це свідчить про активний розвиток компанії в умовах зростаючої конкуренції.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/migrosun-8-6-milyar-liraya-ulasan-9-aylik-yatirim-pastasinda-lider-teknoloji-oldu/4172262",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "9d791d9b46bb",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/profesii/cum-a-ajuns-oana-radu-head-of-marketing-lidl-romania-care-are-un-business-de-27-mld-lei-23318378",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Cum a ajuns Oana Radu head of marketing Lidl România, care are un business de 27 mld. lei",
+    "body_orig": "",
+    "published": "2026-12-27T11:00:00",
+    "fetched": "2026-12-27T11:18:43.185867",
+    "title_uk": "Оана Радо очолила маркетинг Lidl Румунія з бізнесом €5.5 млрд",
+    "summary_uk": "Оана Радо стала новим керівником маркетингу Lidl Румунія. Компанія має річний обіг близько €5.5 млрд. Вона має досвід у маркетингу та управлінні брендами, що може вплинути на стратегію компанії в регіоні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Оана Радо очолила маркетинг Lidl Румунія з бізнесом €5.5 млрд",
+    "summary": "Оана Радо стала новим керівником маркетингу Lidl Румунія. Компанія має річний обіг близько €5.5 млрд. Вона має досвід у маркетингу та управлінні брендами, що може вплинути на стратегію компанії в регіоні.",
+    "link": "https://www.zf.ro/profesii/cum-a-ajuns-oana-radu-head-of-marketing-lidl-romania-care-are-un-business-de-27-mld-lei-23318378",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "18b7e3d1b487",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/eveniment/andrea-bandini-wellhub-ajuns-sanatatea-angajatilor-strategie-angajatorilor-reincadram-wellbeing-ul-discutia-cfo-ul-cheltuiala-suplimentara-ci-strategie-protectie-capitalului-23318381",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Andrea Bandini, Wellhub: Cum a ajuns sănătatea angajaţilor o strategie a angajatorilor: Trebuie să reîncadrăm wellbeing-ul în discuţia cu CFO-ul. \"Nu este o cheltuială suplimentară, ci o strategie de protecţie a capitalului\"",
+    "body_orig": "",
+    "published": "2026-12-27T10:00:00",
+    "fetched": "2026-12-27T11:18:43.185898",
+    "title_uk": "Wellhub про важливість здоров'я працівників для бізнесу",
+    "summary_uk": "Andrea Bandini з Wellhub підкреслює, що інвестиції в здоров'я працівників — це не витрати, а стратегія захисту капіталу. Він закликає включити wellbeing в обговорення з CFO. Це може позитивно вплинути на продуктивність і знизити витрати на охорону здоров'я.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Інвестиції в wellbeing можуть стати важливим аргументом для перегляду асортименту та підвищення лояльності працівників у ритейлі."
+    },
+    "tags": [
+      "мотивація-ТП",
+      "стартапи",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Wellhub про важливість здоров'я працівників для бізнесу",
+    "summary": "Andrea Bandini з Wellhub підкреслює, що інвестиції в здоров'я працівників — це не витрати, а стратегія захисту капіталу. Він закликає включити wellbeing в обговорення з CFO. Це може позитивно вплинути на продуктивність і знизити витрати на охорону здоров'я.",
+    "link": "https://www.zf.ro/eveniment/andrea-bandini-wellhub-ajuns-sanatatea-angajatilor-strategie-angajatorilor-reincadram-wellbeing-ul-discutia-cfo-ul-cheltuiala-suplimentara-ci-strategie-protectie-capitalului-23318381",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "af4ce15b79d0",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-24-superbet-group-23318486",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "100 Cele mai valoroase companii din România 2026: 24 - SUPERBET GROUP",
+    "body_orig": "Superbet este cel mai mare operator de pariuri sportive din România. În aproximativ un deceniu şi jumătate, Superbet şi-a extins rapid modelul de afaceri, devenind lider de piaţă în mai multe ţări din regiunea Europei Centrale şi de Est. Grupul a fost fondat în 2008 de către Sacha Dragic.",
+    "published": "2026-12-27T10:00:00",
+    "fetched": "2026-12-27T11:18:43.185909",
+    "title_uk": "Superbet — найбільший оператор ставок у Румунії",
+    "summary_uk": "Superbet, заснований у 2008 році, став лідером ринку ставок у Румунії та розширився в Центральній та Східній Європі. Компанія швидко зростала протягом 15 років, здобувши популярність у кількох країнах. Зараз вона входить до списку 100 найцінніших компаній Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Superbet — найбільший оператор ставок у Румунії",
+    "summary": "Superbet, заснований у 2008 році, став лідером ринку ставок у Румунії та розширився в Центральній та Східній Європі. Компанія швидко зростала протягом 15 років, здобувши популярність у кількох країнах. Зараз вона входить до списку 100 найцінніших компаній Румунії.",
+    "link": "https://www.zf.ro/suplimente/100-cele-mai-valoroase-companii-din-romania-2026-24-superbet-group-23318486",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "f9c01e55a0fa",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/auto/sapte-ani-jumatate-trec-medie-deschiderea-unui-tronson-autostrada-romania-pana-prima-benzinarie-nici-autostrada-moldovei-gandita-statii-incarcare-soferii-pot-alimenta-incarca-masina-23318763",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Şapte ani şi jumătate trec, în medie, de la deschiderea unui tronson de autostradă din România până la prima benzinărie. Nici pe Autostrada Moldovei, gândită cu staţii de încărcare, şoferii nu pot alimenta sau încărca maşina",
+    "body_orig": "",
+    "published": "2026-12-27T09:26:08",
+    "fetched": "2026-12-27T11:18:43.185920",
+    "title_uk": "На автотрасах Румунії довго чекають на бензозаправки",
+    "summary_uk": "Відкриття нових ділянок автодоріг в Румунії затримується на 7,5 років до появи перших бензозаправок. Навіть на запланованій Автостраді Молдови водії не можуть заправити або зарядити свої автомобілі. Це викликає занепокоєння серед водіїв та планувальників інфраструктури.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "На автотрасах Румунії довго чекають на бензозаправки",
+    "summary": "Відкриття нових ділянок автодоріг в Румунії затримується на 7,5 років до появи перших бензозаправок. Навіть на запланованій Автостраді Молдови водії не можуть заправити або зарядити свої автомобілі. Це викликає занепокоєння серед водіїв та планувальників інфраструктури.",
+    "link": "https://www.zf.ro/auto/sapte-ani-jumatate-trec-medie-deschiderea-unui-tronson-autostrada-romania-pana-prima-benzinarie-nici-autostrada-moldovei-gandita-statii-incarcare-soferii-pot-alimenta-incarca-masina-23318763",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e4cf013596cb",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/cheltuieli-turisti-straini_1008471.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "INS: Turiştii nerezidenţi au cheltuit în România aproape 7 miliarde lei, în primele 9 luni din 2026",
+    "body_orig": "Numărul total al turiştilor nerezidenţi cazaţi în structurile de cazare turistică colective, în primele 9 luni din 2026, a fost de 1.923.200, cheltuielile acestora însumând 6,975 miliarde lei (în medie 3.626,7 lei / persoană), conform datelor centralizate de Institutul Naţional de Statistică.",
+    "published": "2026-12-27T11:03:35",
+    "fetched": "2026-12-27T11:18:46.557394",
+    "title_uk": "Туристи в Румунії витратили майже 7 млрд леїв за 9 місяців 2026 року",
+    "summary_uk": "У Румунії за перші 9 місяців 2026 року туристи нerezidenţi витратили 7 млрд леїв. Загальна кількість туристів склала 1.9 млн осіб, що в середньому становить 3.6 тис. леїв на людину. Дані надані Національним інститутом статистики.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Ця інформація може бути корисною для турецьких виробників, які планують вихід на ринок Румунії. Зростання туристичних витрат свідчить про потенційний попит на споживчі товари.",
+      "category_manager": "Зростання витрат туристів може позитивно вплинути на продажі в категоріях, пов'язаних із HoReCa. Рекомендується переглянути асортимент для залучення туристів."
+    },
+    "tags": [
+      "FMCG",
+      "HoReCa"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Туристи в Румунії витратили майже 7 млрд леїв за 9 місяців 2026 року",
+    "summary": "У Румунії за перші 9 місяців 2026 року туристи нerezidenţi витратили 7 млрд леїв. Загальна кількість туристів склала 1.9 млн осіб, що в середньому становить 3.6 тис. леїв на людину. Дані надані Національним інститутом статистики.",
+    "link": "https://www.economica.net/cheltuieli-turisti-straini_1008471.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "f7c62351a503",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/gazele-lichefiate-rusesti-se-grabesc-sa-ajunga-in-ue-inainte-de-intrarea-in-vigoare-a-interdictiei-de-import_1008456.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Gazele lichefiate ruseşti se grăbesc să ajungă în UE înainte de intrarea în vigoare a interdicţiei de import",
+    "body_orig": "Navele încărcate cu gaz natural lichefiat (GNL) rusesc se grăbesc să ajungă în Uniunea Europeană până în ajunul Anului Nou, în contextul în care, la 1 ianuarie 2027, Uniunea Europeană va sista complet achiziţiile de gaze naturale lichefiate din Rusia, transmite Bloomberg.",
+    "published": "2026-12-27T09:39:31",
+    "fetched": "2026-12-27T11:18:46.557446",
+    "title_uk": "Російський газ спішить до ЄС до заборони імпорту",
+    "summary_uk": "Кораблі з російським зрідженим газом намагаються дістатися до ЄС до 1 січня 2027, коли заборонять імпорт. Це пов'язано з новими регуляціями, які вступлять в силу на початку наступного року. Bloomberg повідомляє, що постачання газу з Росії до ЄС зменшиться.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Російський газ спішить до ЄС до заборони імпорту",
+    "summary": "Кораблі з російським зрідженим газом намагаються дістатися до ЄС до 1 січня 2027, коли заборонять імпорт. Це пов'язано з новими регуляціями, які вступлять в силу на початку наступного року. Bloomberg повідомляє, що постачання газу з Росії до ЄС зменшиться.",
+    "link": "https://www.economica.net/gazele-lichefiate-rusesti-se-grabesc-sa-ajunga-in-ue-inainte-de-intrarea-in-vigoare-a-interdictiei-de-import_1008456.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fee961ff469c",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/24/amerikanska-neros-pocala-postacati-droni-perexopliuvaci-bandit-v-ukrayinu/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Американська Neros відправила дрони-перехоплювачі Bandit в Україну",
+    "body_orig": "Bandit призначений для протидії безпілотникам. За словами Neros, це її другий продукт, який пройшов шлях від початку розробки до передачі користувачам менш ніж за дев’ять місяців.",
+    "published": "2026-12-27T09:05:00",
+    "fetched": "2026-12-27T11:18:32.319330",
+    "title_uk": "Neros відправила дрони-перехоплювачі Bandit в Україну",
+    "summary_uk": "Американська компанія Neros представила дрони-перехоплювачі Bandit, призначені для протидії безпілотникам. Це вже другий продукт компанії, який був розроблений та переданий користувачам за менше ніж дев’ять місяців. Bandit може стати важливим елементом у забезпеченні безпеки в Україні.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Neros відправила дрони-перехоплювачі Bandit в Україну",
+    "summary": "Американська компанія Neros представила дрони-перехоплювачі Bandit, призначені для протидії безпілотникам. Це вже другий продукт компанії, який був розроблений та переданий користувачам за менше ніж дев’ять місяців. Bandit може стати важливим елементом у забезпеченні безпеки в Україні.",
+    "link": "https://ain.ua/2026/12/24/amerikanska-neros-pocala-postacati-droni-perexopliuvaci-bandit-v-ukrayinu/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "08793c30b2df",
+    "source": "Wiadomości Handlowe (PL)",
+    "source_url": "https://www.wiadomoscihandlowe.pl/ai-w-handlu/agentom-potrzebne-sa-dane/",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "distribution",
+    "title_orig": "Elżbieta Hałas, GS1: Agentom potrzebne są dobrej jakości dane. Bez nich produkt zginie",
+    "body_orig": "Zdaniem prezeski GS1 w Polsce wraz z rozwojem agentic commerce producenci muszą zadbać o jakość danych dostarczanych agentom. W przeciwnym razie ich produkt będzie kompletnie niezauważalny w rekomendacjach.",
+    "published": "2026-12-27T08:15:00",
+    "fetched": "2026-12-27T11:18:54.857423",
+    "title_uk": "GS1: Якість даних критично важлива для агентів",
+    "summary_uk": "Ельжбета Халас, президент GS1 Польща, наголосила на важливості якісних даних для агентів у сфері комерції. Вона зазначила, що без належної інформації продукти можуть залишитися непоміченими у рекомендаціях. Це стосується всіх виробників, які прагнуть успіху на ринку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори в Польщі повинні звернути увагу на якість даних від постачальників, щоб уникнути проблем з видимістю продуктів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Менеджери категорій повинні забезпечити, щоб дані про продукти були точними та актуальними, щоб підвищити їх видимість на полицях."
+    },
+    "tags": [
+      "дистрибуція",
+      "ритейл",
+      "категорійний-менеджмент"
+    ],
+    "impact_score": 1,
+    "category": "distribution-case",
+    "title": "GS1: Якість даних критично важлива для агентів",
+    "summary": "Ельжбета Халас, президент GS1 Польща, наголосила на важливості якісних даних для агентів у сфері комерції. Вона зазначила, що без належної інформації продукти можуть залишитися непоміченими у рекомендаціях. Це стосується всіх виробників, які прагнуть успіху на ринку.",
+    "link": "https://www.wiadomoscihandlowe.pl/ai-w-handlu/agentom-potrzebne-sa-dane/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
