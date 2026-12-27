@@ -635908,5 +635908,882 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "296b9ad470cd",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/falszywy-formularz-i-kradziez-kart-18-tys-klientow-electroluxa-na-celowniku-hakerow-9244121.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Fałszywy formularz i kradzież kart. 18 tys. klientów Electroluxa na celowniku hakerów",
+    "body_orig": "Szwedzki producent sprzętu gospodarstwa domowego Electrolux Group poinformował w niedzielę, że około 18 tys. klientów mogło zostać poszkodowanych na skutek cyberataku, podczas którego mogło dojść do kradzieży danych kart kredytowych pięciu australijskich sklepów online tej firmy.",
+    "published": "2026-12-27T16:00:00",
+    "fetched": "2026-12-27T20:23:48.168575",
+    "title_uk": "Хакери атакували клієнтів Electrolux: можливе викрадення даних",
+    "summary_uk": "Electrolux Group повідомила про кібератаку, внаслідок якої дані карт кредитів 18 тисяч клієнтів могли бути викрадені. Атака стосувалася п'яти австралійських онлайн-магазинів компанії. Клієнти повинні бути обережними з використанням своїх карт.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Хакери атакували клієнтів Electrolux: можливе викрадення даних",
+    "summary": "Electrolux Group повідомила про кібератаку, внаслідок якої дані карт кредитів 18 тисяч клієнтів могли бути викрадені. Атака стосувалася п'яти австралійських онлайн-магазинів компанії. Клієнти повинні бути обережними з використанням своїх карт.",
+    "link": "https://www.bankier.pl/wiadomosc/falszywy-formularz-i-kradziez-kart-18-tys-klientow-electroluxa-na-celowniku-hakerow-9244121.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "154624f62682",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/technologie/motoryzacja/jak-porsche-lakieruje-samochody-ai-wykrywa-wady/9jzcfpb",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "600 aut dziennie i zero miejsca na błędy. Tak działa fabryka Porsche",
+    "body_orig": "Wystarczy drobinka kurzu, by lakier samochodu wartego ponad pół miliona złotych wymagał poprawek. W fabryce Porsche w Lipsku, gdzie powstaje nawet 600 aut dziennie, takie błędy oznaczają kosztowne opóźnienia. Dlatego niemiecki producent wykorzystuje 139 robotów lakierniczych i sztuczną inteligencję, która w zaledwie 72 sekundy analizuje 10 tys. zdjęć karoserii. System potrafi wykryć niedoskonałości o wielkości zaledwie pół milimetra. Jednak ostatnie słowo nadal należy do człowieka.",
+    "published": "2026-12-27T18:26:00",
+    "fetched": "2026-12-27T20:23:49.461754",
+    "title_uk": "Фабрика Porsche у Лейпцигу виробляє 600 автомобілів щодня",
+    "summary_uk": "На заводі Porsche у Лейпцигу щодня виготовляють до 600 автомобілів. Використання 139 роботів та штучного інтелекту дозволяє виявляти дефекти лаку розміром до 0.5 мм за 72 секунди. Проте остаточне рішення завжди залишається за людьми.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Фабрика Porsche у Лейпцигу виробляє 600 автомобілів щодня",
+    "summary": "На заводі Porsche у Лейпцигу щодня виготовляють до 600 автомобілів. Використання 139 роботів та штучного інтелекту дозволяє виявляти дефекти лаку розміром до 0.5 мм за 72 секунди. Проте остаточне рішення завжди залишається за людьми.",
+    "link": "https://businessinsider.com.pl/technologie/motoryzacja/jak-porsche-lakieruje-samochody-ai-wykrywa-wady/9jzcfpb",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "412716913de9",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/praca/tak-sie-zarabia-na-vinted-w-rok-zgarnal-ponad-700-tys-zl/fw849k4",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Interes życia. Tak 20-latek zarobił 700 tys. zł na Vinted",
+    "body_orig": "Kontuzja kolana w wieku 17 lat przekreśliła marzenia Morgana Purnella o zawodowym rugby. Brytyjczyk wydał 200 funtów na 50 kg spodni Ralph Lauren i zaczął je odsprzedawać w internecie. W 2025 r. jego firma miała ponad 142 tys. funtów (ok. 750 tys. zł) przychodu, a największą część przyniosła sprzedaż na Vinted. Opowiada, jak zbudował biznes na odzieży vintage i dlaczego wybrał go zamiast studiów.",
+    "published": "2026-12-27T17:00:00",
+    "fetched": "2026-12-27T20:23:49.461767",
+    "title_uk": "20-річний підприємець заробив 700 тис. зл на Vinted",
+    "summary_uk": "Морган Пурнелл, 20-річний підприємець з Великої Британії, заробив €142 тис. (близько 700 тис. зл) на продажу одягу Ralph Lauren через Vinted. Його бізнес почався після травми коліна, яка завадила кар'єрі в регбі. У 2025 році він вирішив зосередитися на продажу вінтажного одягу замість навчання.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "20-річний підприємець заробив 700 тис. зл на Vinted",
+    "summary": "Морган Пурнелл, 20-річний підприємець з Великої Британії, заробив €142 тис. (близько 700 тис. зл) на продажу одягу Ralph Lauren через Vinted. Його бізнес почався після травми коліна, яка завадила кар'єрі в регбі. У 2025 році він вирішив зосередитися на продажу вінтажного одягу замість навчання.",
+    "link": "https://businessinsider.com.pl/praca/tak-sie-zarabia-na-vinted-w-rok-zgarnal-ponad-700-tys-zl/fw849k4",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "5d7c48b36f49",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/gospodarka/prezes-nationale-nederlanden-o-przyszlosci-ubezpieczen/r1bjv82",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Dwa zjawiska będą najważniejsze. Prezes Nationale-Nederlanden o przyszłości ubezpieczeń",
+    "body_orig": "Dwa zjawiska będą miały największe znaczenie dla rynku ubezpieczeń w najbliższym czasie — AI i długowieczność. Ubezpieczenia grupowe mogą natomiast stać się motorami wzrostów w nadchodzących latach — pisze dla Business Insider Polska Paweł Kacprzyk, CEO Nationale-Nederlanden w Polsce.",
+    "published": "2026-12-27T16:44:00",
+    "fetched": "2026-12-27T20:23:49.461774",
+    "title_uk": "AI та діловічність змінять ринок страхування в Польщі",
+    "summary_uk": "CEO Nationale-Nederlanden в Польщі зазначає, що штучний інтелект та діловічність стануть ключовими факторами для ринку страхування. Групові страхування можуть стати основним драйвером зростання в найближчі роки.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Групові страхування можуть стати новим трендом на польському ринку. Розгляньте можливість співпраці з страховими компаніями для розширення пропозицій.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "FMCG"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "AI та діловічність змінять ринок страхування в Польщі",
+    "summary": "CEO Nationale-Nederlanden в Польщі зазначає, що штучний інтелект та діловічність стануть ключовими факторами для ринку страхування. Групові страхування можуть стати основним драйвером зростання в найближчі роки.",
+    "link": "https://businessinsider.com.pl/gospodarka/prezes-nationale-nederlanden-o-przyszlosci-ubezpieczen/r1bjv82",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "4c74fa8f3a1f",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/praca/jak-rozkrecic-wlasny-biznes-moj-byl-rentowny-juz-po-miesiacu/spdqmg3",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Rzuciłam korporację, by wypiekać cynamonki. Po miesiącu osiągnęliśmy rentowność",
+    "body_orig": "Przez lata pracowałam w obszarze strategii i finansów w korporacyjnym sektorze kosmetycznym, ale zawsze wiedziałam, że chcę otworzyć własną firmę i być sobie szefem. W zeszłym roku w końcu się na to zdecydowałam.",
+    "published": "2026-12-27T15:16:00",
+    "fetched": "2026-12-27T20:23:49.461780",
+    "title_uk": "Жінка залишила корпоративну роботу, щоб відкрити бізнес з випічки",
+    "summary_uk": "Після роботи в корпоративному секторі косметики жінка вирішила відкрити власну пекарню. Через місяць роботи її бізнес став прибутковим. Вона планує розширити асортимент продукції, зокрема, додати нові смаки для булочок.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Якщо ви постачаєте інгредієнти для випічки, зверніть увагу на нові тренди в малому бізнесі. Можливо, варто розглянути співпрацю з новими підприємцями.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Вивчайте нові бізнес-моделі малих виробників. Це може надихнути на нові ідеї для асортименту в ритейлі."
+    },
+    "tags": [
+      "стартапи",
+      "виробництво",
+      "ритейл"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Жінка залишила корпоративну роботу, щоб відкрити бізнес з випічки",
+    "summary": "Після роботи в корпоративному секторі косметики жінка вирішила відкрити власну пекарню. Через місяць роботи її бізнес став прибутковим. Вона планує розширити асортимент продукції, зокрема, додати нові смаки для булочок.",
+    "link": "https://businessinsider.com.pl/praca/jak-rozkrecic-wlasny-biznes-moj-byl-rentowny-juz-po-miesiacu/spdqmg3",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "db30cdcc4e0d",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/finanse/tyle-polacy-wydaja-na-ferie-jeden-wyjazd-to-dwie-srednie-pensje/bq8pdvj",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Tyle Polacy wydają na ferie. Jeden wyjazd pochłania dwie pensje",
+    "body_orig": "Do tradycyjnych liderów w postaci Egiptu i Hiszpanii dołączył trzeci gracz. To Malta, która w tym roku zyskuje na popularności wśród Polaków. Mamy też najnowsze dane na temat tego, ile zamierzamy wydać na zimowy wypoczynek.",
+    "published": "2026-12-27T12:33:30",
+    "fetched": "2026-12-27T20:23:49.461799",
+    "title_uk": "Польща: витрати на зимові канікули зростають, популярна Мальта",
+    "summary_uk": "Польські туристи планують витратити на зимовий відпочинок значні суми, що еквівалентно двом місячним зарплатам. Мальта стала новим популярним напрямком поряд з традиційними Єгиптом і Іспанією. Зростання інтересу до цього напрямку може вплинути на туристичний ринок.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зростання витрат на відпочинок може призвести до підвищення попиту на продукти та послуги в сегменті HoReCa. Розгляньте можливість розширення асортименту для туристів.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "FMCG",
+      "HoReCa"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Польща: витрати на зимові канікули зростають, популярна Мальта",
+    "summary": "Польські туристи планують витратити на зимовий відпочинок значні суми, що еквівалентно двом місячним зарплатам. Мальта стала новим популярним напрямком поряд з традиційними Єгиптом і Іспанією. Зростання інтересу до цього напрямку може вплинути на туристичний ринок.",
+    "link": "https://businessinsider.com.pl/finanse/tyle-polacy-wydaja-na-ferie-jeden-wyjazd-to-dwie-srednie-pensje/bq8pdvj",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "1c24f1c40873",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
+    "body_orig": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı yapacak.",
+    "published": "2026-12-27T15:47:12",
+    "fetched": "2026-12-27T20:24:15.455801",
+    "title_uk": "Türkiye Şeker Fabrikaları AŞ планує найняти 259 постійних працівників",
+    "summary_uk": "Türkiye Şeker Fabrikaları AŞ (Türkşeker) оголосила про намір найняти 259 постійних працівників для своїх цукрових та машинобудівних заводів. Це рішення має на меті забезпечити стабільність виробництва та підвищити ефективність роботи підприємства.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Türkiye Şeker Fabrikaları AŞ планує найняти 259 постійних працівників",
+    "summary": "Türkiye Şeker Fabrikaları AŞ (Türkşeker) оголосила про намір найняти 259 постійних працівників для своїх цукрових та машинобудівних заводів. Це рішення має на меті забезпечити стабільність виробництва та підвищити ефективність роботи підприємства.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "28257a8e2c71",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/business-hi-tech/investitorii-asigura-masa-contra-unui-crash-protectia-datoriile-oracle-ajuns-cost-record-420-000-dolari-an-10-milioane-costul-asigurarii-contra-neplatii-atins-maxime-istorice-spacex-alphabet-amazon-23319048",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Investitorii se asigură în masă contra unui crash AI: protecţia pentru datoriile Oracle a ajuns la un cost record, 420.000 de dolari pe an la fiecare 10 milioane. Costul asigurării contra neplăţii a atins maxime istorice şi pentru SpaceX, Alphabet, Amazon, Meta, Broadcom şi Nvidia",
+    "body_orig": "",
+    "published": "2026-12-27T19:55:00",
+    "fetched": "2026-12-27T20:24:19.538468",
+    "title_uk": "Інвестори страхують дії проти ризиків AI: рекорди для Oracle та інших",
+    "summary_uk": "Інвестори масово купують страхування від ризиків, пов'язаних з AI. Вартість страхування для Oracle досягла рекорду — $420 тис. на рік на кожні $10 млн. Аналогічні тенденції спостерігаються у SpaceX, Alphabet, Amazon, Meta, Broadcom та Nvidia.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Інвестори страхують дії проти ризиків AI: рекорди для Oracle та інших",
+    "summary": "Інвестори масово купують страхування від ризиків, пов'язаних з AI. Вартість страхування для Oracle досягла рекорду — $420 тис. на рік на кожні $10 млн. Аналогічні тенденції спостерігаються у SpaceX, Alphabet, Amazon, Meta, Broadcom та Nvidia.",
+    "link": "https://www.zf.ro/business-hi-tech/investitorii-asigura-masa-contra-unui-crash-protectia-datoriile-oracle-ajuns-cost-record-420-000-dolari-an-10-milioane-costul-asigurarii-contra-neplatii-atins-maxime-istorice-spacex-alphabet-amazon-23319048",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b151354fd52a",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-live/sfarsitul-it-ului-usor-vrea-ajunga-programator-era-fie-gata-studieze-precum-neurochirurg-nevoia-arhitecti-oameni-specializati-mare-iar-cei-vor-continua-castige-bine-aiba-succes-video-23193735",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Sfârşitul IT-ului „uşor”. Cine vrea să mai ajungă programator în era AI trebuie să fie gata să studieze precum un neurochirurg. „Nevoia de arhitecţi şi de oameni specializaţi va fi mare, iar ei sunt cei care vor continua să câştige bine şi să aibă succes” VIDEO",
+    "body_orig": "",
+    "published": "2026-12-27T14:30:00",
+    "fetched": "2026-12-27T20:24:19.538496",
+    "title_uk": "Зміни на ринку IT: нові вимоги до програмістів в еру AI",
+    "summary_uk": "Експерти прогнозують, що попит на спеціалістів в IT зросте, але вимоги до знань значно ускладняться. Програмісти повинні будуть навчатися на рівні нейрохірургів, щоб залишатися конкурентоспроможними. Це створить можливості для висококваліфікованих фахівців, які зможуть добре заробляти.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Зміни на ринку IT: нові вимоги до програмістів в еру AI",
+    "summary": "Експерти прогнозують, що попит на спеціалістів в IT зросте, але вимоги до знань значно ускладняться. Програмісти повинні будуть навчатися на рівні нейрохірургів, щоб залишатися конкурентоспроможними. Це створить можливості для висококваліфікованих фахівців, які зможуть добре заробляти.",
+    "link": "https://www.zf.ro/zf-live/sfarsitul-it-ului-usor-vrea-ajunga-programator-era-fie-gata-studieze-precum-neurochirurg-nevoia-arhitecti-oameni-specializati-mare-iar-cei-vor-continua-castige-bine-aiba-succes-video-23193735",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ea1e5906dace",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-24/ajuns-george-peltecu-investitor-industria-medicala-romania-dupa-8-ani-petrecuti-sua-actul-medical-responsabilitatea-medicului-investitiile-extinderea-finantarea-organizarea-responsabilitatea-mea-23318397",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Cum a ajuns George Peltecu investitor în industria medicală din România după 8 ani petrecuţi în SUA. Actul medical este responsabilitatea medicului. Investiţiile, extinderea, finanţarea şi organizarea sunt responsabilitatea mea",
+    "body_orig": "",
+    "published": "2026-12-27T14:00:00",
+    "fetched": "2026-12-27T20:24:19.538503",
+    "title_uk": "Досвід Джорджа Пелтеку в інвестиціях у медицину Румунії",
+    "summary_uk": "Джордж Пелтек, після 8 років у США, інвестував у медичну індустрію Румунії. Він підкреслює, що відповідальність за медичні послуги лежить на лікарях, тоді як його роль полягає в інвестиціях і організації. Пелтек акцентує на важливості фінансування та розширення бізнесу в цій сфері.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Досвід Джорджа Пелтеку в інвестиціях у медицину Румунії",
+    "summary": "Джордж Пелтек, після 8 років у США, інвестував у медичну індустрію Румунії. Він підкреслює, що відповідальність за медичні послуги лежить на лікарях, тоді як його роль полягає в інвестиціях і організації. Пелтек акцентує на важливості фінансування та розширення бізнесу в цій сфері.",
+    "link": "https://www.zf.ro/zf-24/ajuns-george-peltecu-investitor-industria-medicala-romania-dupa-8-ani-petrecuti-sua-actul-medical-responsabilitatea-medicului-investitiile-extinderea-finantarea-organizarea-responsabilitatea-mea-23318397",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d8a5a0b8d95a",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/zf-24/prahova-a-atras-cu-17-7-mai-multi-turisti-straini-in-acest-an-judetul-are-4-hoteluri-incluse-in-ghidul-michelin-din-cele-25-la-nivel-national-23318856",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Prahova a atras cu 17,7% mai mulţi turişti străini în acest an. Judeţul are 4 hoteluri incluse în ghidul Michelin, din cele 25 la nivel naţional",
+    "body_orig": "",
+    "published": "2026-12-27T13:26:56",
+    "fetched": "2026-12-27T20:24:19.538509",
+    "title_uk": "Прагова залучила на 18% більше іноземних туристів у 2026 році",
+    "summary_uk": "У 2026 році Прагова збільшила кількість іноземних туристів на 18%. У регіоні працює 4 готелі, включені в гід Michelin, з 25 в країні. Це свідчить про зростання туристичної привабливості області.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "Зростання туристичного потоку може відкрити нові можливості для турецьких виробників, які постачають продукцію в HoReCa. Рекомендується дослідити ринок Прагова.",
+      "category_manager": "Зростання туристів може підвищити попит на певні категорії товарів у ритейлі. Рекомендується переглянути асортимент, щоб задовольнити потреби туристів."
+    },
+    "tags": [
+      "HoReCa",
+      "туризм",
+      "ринок"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Прагова залучила на 18% більше іноземних туристів у 2026 році",
+    "summary": "У 2026 році Прагова збільшила кількість іноземних туристів на 18%. У регіоні працює 4 готелі, включені в гід Michelin, з 25 в країні. Це свідчить про зростання туристичної привабливості області.",
+    "link": "https://www.zf.ro/zf-24/prahova-a-atras-cu-17-7-mai-multi-turisti-straini-in-acest-an-judetul-are-4-hoteluri-incluse-in-ghidul-michelin-din-cele-25-la-nivel-national-23318856",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d05b26938e77",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/foto-ultimele-oferte-de-revelion-sub-sigla-carrefour-inainte-de-zece-produsele-preferate-de-romani-care-vor-disparea-dupa-preluarea-de-catre-fratii-paval-dedeman-ce-pregatesc-noii-proprietari_1008518.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "FOTO Ultimele oferte de Revelion sub sigla Carrefour, înainte de ZECE. Produsele preferate de români care vor dispărea după preluarea de către frații Pavăl (Dedeman). Ce pregătesc noii proprietari",
+    "body_orig": "Revelionul din 2026 ar putea fi ultimul în care românii își vor face cumpărăturile de sărbători din magazinele care poartă exclusiv sigla Carrefour. Schimbarea numelui rețelei în ZECE, anunțată oficial de familia Pavăl, ar putea aduce modificări importante inclusiv la raft, acolo unde se găsesc astăzi numeroase produse comercializate sub mărcile proprii ale retailerului francez.",
+    "published": "2026-12-27T20:02:53",
+    "fetched": "2026-12-27T20:24:22.530831",
+    "title_uk": "Carrefour змінить назву на ZECE, вплине на асортимент",
+    "summary_uk": "Carrefour в Румунії змінить назву на ZECE, що може вплинути на асортимент товарів. Нові власники, брати Павал, планують значні зміни, зокрема в приватних марках. Очікується, що зміни відбудуться до 2026 року.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зміна назви може вплинути на стратегії категорійних менеджерів в ритейлі. Рекомендується переглянути асортимент приватних марок, оскільки нові власники можуть змінити їх наявність."
+    },
+    "tags": [
+      "ритейл",
+      "private-label"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Carrefour змінить назву на ZECE, вплине на асортимент",
+    "summary": "Carrefour в Румунії змінить назву на ZECE, що може вплинути на асортимент товарів. Нові власники, брати Павал, планують значні зміни, зокрема в приватних марках. Очікується, що зміни відбудуться до 2026 року.",
+    "link": "https://www.economica.net/foto-ultimele-oferte-de-revelion-sub-sigla-carrefour-inainte-de-zece-produsele-preferate-de-romani-care-vor-disparea-dupa-preluarea-de-catre-fratii-paval-dedeman-ce-pregatesc-noii-proprietari_1008518.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c30629f7bdef",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/americanii-de-la-belden-care-au-investit-in-productia-de-cabluri-din-ungaria-vin-acum-in-romania-ce-angajati-cauta-grupul-cu-venituri-de-miliarde-de-dolari_1008009.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Americanii de la Belden, care au investit în producția de cabluri din Ungaria, vin acum în România. Ce angajați caută grupul cu venituri de miliarde de dolari",
+    "body_orig": "Grupul american Belden, producător de echipamente și soluții de infrastructură pentru rețele de comunicații, centre de date și automatizări industriale, cu venituri de 2,7 miliarde de dolari în 2025, a intrat pe piața din România. Compania și-a înființat o subsidiară la București și a început recrutările pentru dezvoltarea unei echipe locale de cercetare și dezvoltare (R&#038;D).",
+    "published": "2026-12-27T20:02:31",
+    "fetched": "2026-12-27T20:24:22.530843",
+    "title_uk": "Belden відкриває офіс у Румунії та шукає працівників",
+    "summary_uk": "Американська компанія Belden, виробник рішень для комунікаційних мереж, розпочала діяльність у Румунії. Компанія створила дочірню структуру в Бухаресті та розпочала набір на посади в команду R&D. Очікується, що доходи компанії досягнуть $2.7 млрд у 2025 році.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Belden відкриває офіс у Румунії та шукає працівників",
+    "summary": "Американська компанія Belden, виробник рішень для комунікаційних мереж, розпочала діяльність у Румунії. Компанія створила дочірню структуру в Бухаресті та розпочала набір на посади в команду R&D. Очікується, що доходи компанії досягнуть $2.7 млрд у 2025 році.",
+    "link": "https://www.economica.net/americanii-de-la-belden-care-au-investit-in-productia-de-cabluri-din-ungaria-vin-acum-in-romania-ce-angajati-cauta-grupul-cu-venituri-de-miliarde-de-dolari_1008009.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e8a604dc4edf",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/bogdan-chiritoiu-procesele-pentru-returnarea-banilor-catre-clientii-bancilor-in-speta-robor-s-ar-putea-intinde-pe-cativa-ani-iar-solicitarile-ar-putea-fi-de-20-din-nivelul-robor-folosit-pe-perioada_1007644.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Bogdan Chirițoiu: Procesele pentru returnarea banilor către clienții băncilor în speța ROBOR s-ar putea întinde pe câțiva ani, iar solicitările ar putea fi de 20% din nivelul ROBOR folosit pe perioada decisă de Consiliu ca anticoncurențială",
+    "body_orig": "Clienții care consideră că au fost prejudiciați de practicile anticoncurențiale sancționate în dosarul ROBOR pot solicita despăgubiri de la bănci, însă recuperarea banilor ar putea dura ani de zile. Președintele Consiliului Concurenței, Bogdan Chirițoiu, spune că persoanele și companiile afectate pot utiliza probele din dosarul autorității pentru a formula acțiuni în instanțele civile, dar nu există încă suficientă experiență în România privind aplicarea acestor proceduri. Teoretic, clienții pot solicita o sumă de circa 20% din indicele ROBOR folosit de bănci în compunerea dobânzilor pe perioada de incălcare a legilor Concurenței.",
+    "published": "2026-12-27T20:02:15",
+    "fetched": "2026-12-27T20:24:22.530850",
+    "title_uk": "Клієнти можуть вимагати компенсацію через практики банків",
+    "summary_uk": "Клієнти, які постраждали від антиконкуренційних практик банків у справі ROBOR, можуть подати позови на компенсацію. Процеси можуть тривати кілька років, а суми компенсацій можуть становити близько 20% від рівня ROBOR, що використовувався банками. Президент Конкуренційного ради Румунії, Богдан Чирітою, зазначає, що досвіду в цій сфері в країні поки недостатньо.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Клієнти можуть вимагати компенсацію через практики банків",
+    "summary": "Клієнти, які постраждали від антиконкуренційних практик банків у справі ROBOR, можуть подати позови на компенсацію. Процеси можуть тривати кілька років, а суми компенсацій можуть становити близько 20% від рівня ROBOR, що використовувався банками. Президент Конкуренційного ради Румунії, Богдан Чирітою, зазначає, що досвіду в цій сфері в країні поки недостатньо.",
+    "link": "https://www.economica.net/bogdan-chiritoiu-procesele-pentru-returnarea-banilor-catre-clientii-bancilor-in-speta-robor-s-ar-putea-intinde-pe-cativa-ani-iar-solicitarile-ar-putea-fi-de-20-din-nivelul-robor-folosit-pe-perioada_1007644.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "dcf55ab034c2",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/jost-extindere-romania_1008494.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "JOST, un gigant european care caută șoferi români cu până la 3.450 de euro pe lună, se extinde în România",
+    "body_orig": "JOST, compania internațională de transport rutier și logistică, prezentă pe piața din România din 2007, a anunțat achiziția grupului FRYSAIE, prezentă de asemenea pe plan local.",
+    "published": "2026-12-27T15:03:43",
+    "fetched": "2026-12-27T20:24:22.530872",
+    "title_uk": "JOST розширює діяльність в Румунії, купивши FRYSAIE",
+    "summary_uk": "Компанія JOST, що займається транспортом і логістикою, придбала румунський групу FRYSAIE. JOST працює в Румунії з 2007 року і пропонує зарплату водіям до €3.450 на місяць. Розширення на ринку може підвищити конкуренцію за кадри у галузі.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "JOST розширює діяльність в Румунії, купивши FRYSAIE",
+    "summary": "Компанія JOST, що займається транспортом і логістикою, придбала румунський групу FRYSAIE. JOST працює в Румунії з 2007 року і пропонує зарплату водіям до €3.450 на місяць. Розширення на ринку може підвищити конкуренцію за кадри у галузі.",
+    "link": "https://www.economica.net/jost-extindere-romania_1008494.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e59210918648",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/12/24/openai-sukaje-pracivnikiv-dlia-fizicnogo-magazinu-proponuje-do-423-000-ta-akciyi/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції",
+    "body_orig": "Кого наймає OpenAI та скільки платить?",
+    "published": "2026-12-27T14:50:00",
+    "fetched": "2026-12-27T20:23:55.398328",
+    "title_uk": "OpenAI відкриває фізичний магазин і шукає працівників",
+    "summary_uk": "OpenAI оголосила про набір співробітників для фізичного магазину з зарплатою до $423 000. Компанія також пропонує акції як частину компенсаційного пакету. Це перший крок OpenAI у ритейлі, що може вплинути на індустрію технологій та продажів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Цей крок OpenAI може стати прикладом для інших технологічних компаній, які розглядають вихід у ритейл. Слідкуйте за новими трендами в категорійному менеджменті."
+    },
+    "tags": [
+      "стартапи",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "OpenAI відкриває фізичний магазин і шукає працівників",
+    "summary": "OpenAI оголосила про набір співробітників для фізичного магазину з зарплатою до $423 000. Компанія також пропонує акції як частину компенсаційного пакету. Це перший крок OpenAI у ритейлі, що може вплинути на індустрію технологій та продажів.",
+    "link": "https://ain.ua/2026/12/24/openai-sukaje-pracivnikiv-dlia-fizicnogo-magazinu-proponuje-do-423-000-ta-akciyi/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "00fc59037286",
+    "source": "AIN.UA (tech/startups)",
+    "source_url": "https://ain.ua/2026/11/25/universitet-pislia-frontu-iak-osvita-moze-dopomogti-veteranam-zminiuvati-ukrayinu/",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Університет після фронту: як освіта може допомогти ветеранам змінювати Україну",
+    "body_orig": "Центр лідерства захисників України Києво-Могилянської академії спільно з університетами Запоріжжя, Івано-Франківська та Полтави розробив модель системної освітньої підтримки ветеранів у регіонах. Підготовлені за підсумками проєкту практичні рекомендації щодо роботи університетських ветеранських центрів у партнерстві з бізнесом та громадами вже поширило МОН серед закладів вищої освіти України.",
+    "published": "2026-12-27T11:30:00",
+    "fetched": "2026-12-27T20:23:55.398343",
+    "title_uk": "Університети підтримують ветеранів через освітні програми",
+    "summary_uk": "Центр лідерства захисників України спільно з університетами Запоріжжя, Івано-Франківська та Полтави розробив модель підтримки ветеранів. Рекомендації щодо роботи ветеранських центрів вже поширені серед закладів вищої освіти України. Проєкт спрямований на інтеграцію ветеранів у суспільство через освіту.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Університети підтримують ветеранів через освітні програми",
+    "summary": "Центр лідерства захисників України спільно з університетами Запоріжжя, Івано-Франківська та Полтави розробив модель підтримки ветеранів. Рекомендації щодо роботи ветеранських центрів вже поширені серед закладів вищої освіти України. Проєкт спрямований на інтеграцію ветеранів у суспільство через освіту.",
+    "link": "https://ain.ua/2026/11/25/universitet-pislia-frontu-iak-osvita-moze-dopomogti-veteranam-zminiuvati-ukrayinu/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a50f5cf3fdbf",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/yak-malomu-biznesu-zamoviti-reklamu-v-blogera-z-byudzetom-do-5-000-grn-v71r85",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Як малому бізнесу замовити рекламу в блогера з бюджетом до 5 000 грн",
+    "body_orig": "Ви знайшли блогерку, яка, здається, ідеально підходить вашому магазину. Написали їй, запитали про вартість реклами й отримали відповідь: 8 000 грн за три сторіс. А у вас на всю рекламну кампанію є п’ять тисяч.",
+    "published": "2026-12-27T16:13:00",
+    "fetched": "2026-12-27T20:24:09.404595",
+    "title_uk": "Як малому бізнесу замовити рекламу в блогера з бюджетом до 5 000 грн",
+    "summary_uk": "Малий бізнес може стикнутися з труднощами при замовленні реклами у блогерів. Наприклад, блогерка пропонує три сторіс за 8 000 грн, тоді як бюджет підприємця складає лише 5 000 грн. Це підкреслює необхідність пошуку альтернативних варіантів співпраці.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "трейд-маркетинг",
+      "промо-акції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Як малому бізнесу замовити рекламу в блогера з бюджетом до 5 000 грн",
+    "summary": "Малий бізнес може стикнутися з труднощами при замовленні реклами у блогерів. Наприклад, блогерка пропонує три сторіс за 8 000 грн, тоді як бюджет підприємця складає лише 5 000 грн. Це підкреслює необхідність пошуку альтернативних варіантів співпраці.",
+    "link": "https://speka.ua/business/yak-malomu-biznesu-zamoviti-reklamu-v-blogera-z-byudzetom-do-5-000-grn-v71r85",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "bf22a009442c",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/patenti-bilse-ne-ryatuyut-comu-startapam-z-ukrayini-ta-csje-brakuje-ne-idei-a-biznes-budivnicix-p15xq5",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Патенти більше не рятують: чому стартапам з України та ЦСЄ бракує не ідей, а бізнес-будівничих",
+    "body_orig": "За шість років поїздок Центральною та Східною Європою Крістіан Кумар бачить той самий перекіс: сильні інженери, яскраві ідеї — і кволі ринкові показники. На варшавському Deep Tech Summit 2026 колишній інвестиційний банкір із 30-річним досвідом у США та Великій Британії пояснив, чому наявність патенту вже не дає стартапам імунітету, а головна перепона на ринку — не конкуренти, а людське небажання змінюватися.",
+    "published": "2026-12-27T14:29:00",
+    "fetched": "2026-12-27T20:24:09.404617",
+    "title_uk": "Стартапи з України та ЦСЄ потребують бізнес-будівничих",
+    "summary_uk": "На Deep Tech Summit 2026 Крістіан Кумар зазначив, що українські стартапи мають сильні ідеї та інженерів, але їх ринкові показники залишаються низькими. Основною проблемою є не конкуренція, а небажання змінюватися. Патенти більше не забезпечують успіху на ринку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Стартапи з України та ЦСЄ потребують бізнес-будівничих",
+    "summary": "На Deep Tech Summit 2026 Крістіан Кумар зазначив, що українські стартапи мають сильні ідеї та інженерів, але їх ринкові показники залишаються низькими. Основною проблемою є не конкуренція, а небажання змінюватися. Патенти більше не забезпечують успіху на ринку.",
+    "link": "https://speka.ua/business/patenti-bilse-ne-ryatuyut-comu-startapam-z-ukrayini-ta-csje-brakuje-ne-idei-a-biznes-budivnicix-p15xq5",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b02766f0f9e2",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/artificial-intelligence/10x-vartosti-patca-proti-masinnogo-casu-ataki-comu-si-graje-na-boci-napadnikiv-i-do-cogo-tut-britanskii-ncf-vmdn7l",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "10x вартості патча проти машинного часу атаки: чому ШІ грає на боці нападників і до чого тут британський NCF",
+    "body_orig": "Агентні ШІ-фреймворки з відкритим кодом перетворилися з лабораторних експериментів на реальні інструменти зламу за лічені місяці — настільки швидко, що ФБР довелося випускати окреме застереження щодо інструмента ARTEX. Та на дискусії The Hack Summit 2026 у Варшаві практики оборони та інфраструктурні архітектори дійшли несподіваного висновку: асиметрію створюють не самі алгоритми, а годинник розгортання, річні закупівлі й десятикратна різниця в ціні повного циклу SDLC.",
+    "published": "2026-12-27T14:29:00",
+    "fetched": "2026-12-27T20:24:09.404647",
+    "title_uk": "Агентні ШІ-фреймворки стають інструментами зламу",
+    "summary_uk": "Агентні ШІ-фреймворки з відкритим кодом швидко перетворились на інструменти зламу, що змусило ФБР випустити застереження щодо ARTEX. На The Hack Summit 2026 у Варшаві обговорили, що асиметрію в кібербезпеці створюють не лише алгоритми, а й затримки у розгортанні та великі витрати на повний цикл SDLC.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Агентні ШІ-фреймворки стають інструментами зламу",
+    "summary": "Агентні ШІ-фреймворки з відкритим кодом швидко перетворились на інструменти зламу, що змусило ФБР випустити застереження щодо ARTEX. На The Hack Summit 2026 у Варшаві обговорили, що асиметрію в кібербезпеці створюють не лише алгоритми, а й затримки у розгортанні та великі витрати на повний цикл SDLC.",
+    "link": "https://speka.ua/artificial-intelligence/10x-vartosti-patca-proti-masinnogo-casu-ataki-comu-si-graje-na-boci-napadnikiv-i-do-cogo-tut-britanskii-ncf-vmdn7l",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "1ed9a22be190",
+    "source": "Wiadomości Handlowe (PL)",
+    "source_url": "https://www.wiadomoscihandlowe.pl/wywiady-i-opinie/tchibo-mariusz-janiec-rynek-fmcg-promocje-retail-media-2027/",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "distribution",
+    "title_orig": "Mariusz Janiec z Tchibo prognozuje 2027 r. Rynek czaka walka o rentowność?",
+    "body_orig": "Producenci FMCG będą musieli szukać nowych sposobów na zwiększanie sprzedaży, ponieważ dotychczasowe źródła wzrostu stopniowo tracą na znaczeniu. Mariusz Janiec, channel key account manager w Tchibo Warszawa, wskazuje na rosnącą rolę promocji, retail media i dokładnego mierzenia efektywności działań marketingowych. Zdaniem Mariusza Jańca, channel key…",
+    "published": "2026-12-27T13:27:00",
+    "fetched": "2026-12-27T20:24:31.940342",
+    "title_uk": "Tchibo прогнозує зміни на ринку FMCG до 2027 року",
+    "summary_uk": "Мариуш Янєц з Tchibo зазначає, що виробники FMCG повинні шукати нові способи для збільшення продажів. Зростає роль промоцій, рітейл-медіа та вимірювання ефективності маркетингових дій. Це пов'язано зі зменшенням традиційних джерел зростання.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Дистриб'ютори FMCG в Польщі повинні зосередитися на нових методах просування, щоб залишатися конкурентоспроможними.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Категорійні менеджери повинні впроваджувати нові стратегії промоцій та аналізу ефективності для покращення KPI."
+    },
+    "tags": [
+      "FMCG",
+      "ритейл",
+      "промо-акції"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Tchibo прогнозує зміни на ринку FMCG до 2027 року",
+    "summary": "Мариуш Янєц з Tchibo зазначає, що виробники FMCG повинні шукати нові способи для збільшення продажів. Зростає роль промоцій, рітейл-медіа та вимірювання ефективності маркетингових дій. Це пов'язано зі зменшенням традиційних джерел зростання.",
+    "link": "https://www.wiadomoscihandlowe.pl/wywiady-i-opinie/tchibo-mariusz-janiec-rynek-fmcg-promocje-retail-media-2027/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "7277a11351ce",
+    "source": "Wiadomości Handlowe (PL)",
+    "source_url": "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/w-polsce-zabraknie-miejsca-dla-nowych-dyskontow-3000-sklepow-to-za-wiele/",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "distribution",
+    "title_orig": "W Polsce zabraknie miejsca dla nowych dyskontów! „3000 sklepów to za wiele”",
+    "body_orig": "Biedronka, Lidl, Dino, Netto i Aldi realizują ambitne plany ekspansji. Dyskonty już teraz absolutnie dominują w handlu spożywczym w Polsce, z udziałem rzędu około 50 proc. Gdzie jest granica ich rozwoju? Zapytaliśmy o to analityka IGD. Biedronka zbliża się do granicy 4000 sklepów w Polsce.…",
+    "published": "2026-12-27T12:25:00",
+    "fetched": "2026-12-27T20:24:31.940354",
+    "title_uk": "У Польщі недостатньо місця для нових дискаунтерів",
+    "summary_uk": "Дискаунтери, такі як Biedronka, Lidl, Dino, Netto та Aldi, планують розширення в Польщі, де їхня частка на ринку продуктів харчування становить близько 50%. Biedronka наближається до відкриття 4000 магазинів. Аналітики вважають, що ринок може бути перенасиченим.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Перенасичення ринку може призвести до зниження цін та конкуренції серед дистриб'юторів. Рекомендується переглянути стратегії закупівель.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зростаюча конкуренція серед дискаунтерів може вплинути на переговори з постачальниками та стратегії розміщення товарів на полицях."
+    },
+    "tags": [
+      "ритейл",
+      "дистрибуція",
+      "категорійний-менеджмент"
+    ],
+    "impact_score": 2,
+    "category": "market-data",
+    "title": "У Польщі недостатньо місця для нових дискаунтерів",
+    "summary": "Дискаунтери, такі як Biedronka, Lidl, Dino, Netto та Aldi, планують розширення в Польщі, де їхня частка на ринку продуктів харчування становить близько 50%. Biedronka наближається до відкриття 4000 магазинів. Аналітики вважають, що ринок може бути перенасиченим.",
+    "link": "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/w-polsce-zabraknie-miejsca-dla-nowych-dyskontow-3000-sklepow-to-za-wiele/",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 6,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
