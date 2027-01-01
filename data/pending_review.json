@@ -652516,5 +652516,521 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "20dba4cbe5db",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/wlasciciel-gucci-oddal-torebki-do-recyklingu-towar-liczony-w-tonach-9244961.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Właściciel Gucci oddał torebki do recyklingu. Towar liczony w tonach",
+    "body_orig": "Kering, właściciel marki Gucci, przekazał do recyklingu 157 tys. niesprzedanych produktów luksusowych w 2025 r. Wśród nich było ponad 53,6 tys. wyrobów skórzanych, w tym torebki i portfele, a także 67,5 tys. par butów i 21,5 tys. sztuk odzieży. Według szacunków Reutersa wartość detaliczna tych produktów mogła sięgać 78,5 mln dolarów.",
+    "published": "2027-01-01T15:00:00",
+    "fetched": "2027-01-01T21:58:22.961860",
+    "title_uk": "Kering передав на переробку 157 тис. товарів Gucci",
+    "summary_uk": "Kering, власник Gucci, відправив на переробку 157 тис. непроданих товарів у 2025 році. Серед них — 54 тис. шкіряних виробів, 68 тис. пар взуття та 22 тис. одиниць одягу. Загальна роздрібна вартість цих товарів могла досягати $79 млн.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Kering передав на переробку 157 тис. товарів Gucci",
+    "summary": "Kering, власник Gucci, відправив на переробку 157 тис. непроданих товарів у 2025 році. Серед них — 54 тис. шкіряних виробів, 68 тис. пар взуття та 22 тис. одиниць одягу. Загальна роздрібна вартість цих товарів могла досягати $79 млн.",
+    "link": "https://www.bankier.pl/wiadomosc/wlasciciel-gucci-oddal-torebki-do-recyklingu-towar-liczony-w-tonach-9244961.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "5b9f12a148c3",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/goscie-tych-hoteli-sa-na-celowniku-oszustow-wyciekly-dane-rezerwacji-9244962.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Goście tych hoteli są na celowniku oszustów. Wyciekły dane rezerwacji",
+    "body_orig": "Dane klientów międzynarodowej grupy hotelowej Accor, do której należą m.in. marki Novotel, Ibis, Mercure i Sofitel, zostały narażone na nieuprawniony dostęp. Wśród przejętych informacji znalazły się dane osobowe gości, szczegóły rezerwacji i częściowo zamaskowane numery kart płatniczych. Cyberprzestępcy wykorzystują informacje do wysyłania fałszywych wiadomości, w których żądają dodatkowego potwierdzenia rezerwacji i danych karty.",
+    "published": "2027-01-01T15:50:00",
+    "fetched": "2027-01-01T21:58:22.961870",
+    "title_uk": "Дані клієнтів готелів Accor стали жертвою кібератаки",
+    "summary_uk": "Клієнтські дані міжнародної готельної групи Accor, що включає Novotel, Ibis, Mercure та Sofitel, були скомпрометовані. У результаті витоку зловмисники отримали доступ до особистої інформації, деталей бронювань та частково замаскованих номерів карток. Зловмисники використовують ці дані для розсилки фальшивих повідомлень з вимогою підтвердження бронювання.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Дані клієнтів готелів Accor стали жертвою кібератаки",
+    "summary": "Клієнтські дані міжнародної готельної групи Accor, що включає Novotel, Ibis, Mercure та Sofitel, були скомпрометовані. У результаті витоку зловмисники отримали доступ до особистої інформації, деталей бронювань та частково замаскованих номерів карток. Зловмисники використовують ці дані для розсилки фальшивих повідомлень з вимогою підтвердження бронювання.",
+    "link": "https://www.bankier.pl/wiadomosc/goscie-tych-hoteli-sa-na-celowniku-oszustow-wyciekly-dane-rezerwacji-9244962.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "537904fb0c26",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/technologie/kaya-rzucila-etat-i-zalozyla-firme-ma-konkretny-cel/x5xbnj6",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Zaczęła biznes od 30 dol. Dziś jej firma szybko rośnie",
+    "body_orig": "Kaya Valdez nie miała doświadczenia w prowadzeniu firmy, kiedy zaczęła produkować mydła w swoim domu w San Antonio w Teksasie. Początkowo było to zajęcie, które pomagało jej radzić sobie z depresją i zespołem stresu pourazowego po służbie wojskowej. Z czasem przerodziło się w biznes. Dziś jej marka Purely Kaya zdobywa klientów dzięki filmom publikowanym w mediach społecznościowych, a prognozowane przychody firmy na drugi rok działalności wynoszą 175 tys. dol. (ok. 630 tys. zł).",
+    "published": "2027-01-01T16:15:00",
+    "fetched": "2027-01-01T21:58:25.055329",
+    "title_uk": "Кая Вальдес почала бізнес з 30 доларів, тепер має €175 тис. доходу",
+    "summary_uk": "Кая Вальдес заснувала бренд Purely Kaya, виробляючи мило вдома. Спочатку це було хобі, яке допомагало їй подолати депресію. Зараз компанія активно розвивається завдяки соціальним мережам, а прогнозовані доходи на другий рік становлять €175 тис.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Кая Вальдес почала бізнес з 30 доларів, тепер має €175 тис. доходу",
+    "summary": "Кая Вальдес заснувала бренд Purely Kaya, виробляючи мило вдома. Спочатку це було хобі, яке допомагало їй подолати депресію. Зараз компанія активно розвивається завдяки соціальним мережам, а прогнозовані доходи на другий рік становлять €175 тис.",
+    "link": "https://businessinsider.com.pl/technologie/kaya-rzucila-etat-i-zalozyla-firme-ma-konkretny-cel/x5xbnj6",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "dfd603218065",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/technologie/zbuduja-w-polsce-centrum-danych-i-magazyn-energii-inwestor-zdobyl-kluczowe-zgody/vzldr9y",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Ogromna inwestycja rośnie na Pomorzu. \"Dwa kamienie milowe\" przyspieszą realizację",
+    "body_orig": "Realizacja ogromnej inwestycji w woj. zachodniopomorskim wchodzi w ważny etap. Pierwsze obiekty związane z budową centrum danych i magazynów energii mogą powstać już w 2029 r. Inwestor — izraelska spółka Energix — zdobyła kluczowe pozwolenia.",
+    "published": "2027-01-01T14:19:41",
+    "fetched": "2027-01-01T21:58:25.055375",
+    "title_uk": "Ізраїльська компанія Energix отримала дозволи для інвестицій у Польщі",
+    "summary_uk": "Ізраїльська компанія Energix розпочинає реалізацію великої інвестиції в Західнопоморському воєводстві. Будівництво центру даних та енергетичних складів може стартувати вже у 2029 році. Компанія отримала ключові дозволи для проекту.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Інвестиції Energix можуть створити нові можливості для дистриб'юторів, які постачають обладнання або послуги для енергетичного сектору.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "логістика"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Ізраїльська компанія Energix отримала дозволи для інвестицій у Польщі",
+    "summary": "Ізраїльська компанія Energix розпочинає реалізацію великої інвестиції в Західнопоморському воєводстві. Будівництво центру даних та енергетичних складів може стартувати вже у 2029 році. Компанія отримала ключові дозволи для проекту.",
+    "link": "https://businessinsider.com.pl/technologie/zbuduja-w-polsce-centrum-danych-i-magazyn-energii-inwestor-zdobyl-kluczowe-zgody/vzldr9y",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "34c482e38899",
+    "source": "Money.pl",
+    "source_url": "https://www.money.pl/biznes/malgorzata-samborska/nowosci-dla-firm-oto-co-sie-zmienia-w-2027-roku-7367914988157344a.html",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Nowości dla firm. Oto co się zmienia w 2027 roku",
+    "body_orig": "Rok 2027 przynosi przedsiębiorcom kolejne zmiany podatkowe. Szczególne znaczenie mają zmiany dotyczące rozliczeń pomiędzy podmiotami powiązanymi oraz dalsza cyfryzacja rozliczeń podatkowych. Nie brak jednak również korzystnych dla firm rozwiązań o charakterze deregulacyjnym. Poniżej przedstawiamy najważniejsze z nich.",
+    "published": "2027-01-01T13:52:02",
+    "fetched": "2027-01-01T21:58:27.635432",
+    "title_uk": "Зміни в податковому законодавстві Польщі з 2027 року",
+    "summary_uk": "У 2027 році підприємці в Польщі зіштовхнуться з новими податковими змінами. Основна увага приділяється розрахункам між пов'язаними особами та подальшій цифровізації податкових звітів. Також заплановані деякі дерегуляційні заходи, які можуть бути вигідними для бізнесу.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "Зміни можуть вплинути на облік та звітність, тому дистриб'юторам слід підготуватися до нових вимог з 2027 року.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція",
+      "податки"
+    ],
+    "impact_score": 1,
+    "category": "regulation",
+    "title": "Зміни в податковому законодавстві Польщі з 2027 року",
+    "summary": "У 2027 році підприємці в Польщі зіштовхнуться з новими податковими змінами. Основна увага приділяється розрахункам між пов'язаними особами та подальшій цифровізації податкових звітів. Також заплановані деякі дерегуляційні заходи, які можуть бути вигідними для бізнесу.",
+    "link": "https://www.money.pl/biznes/malgorzata-samborska/nowosci-dla-firm-oto-co-sie-zmienia-w-2027-roku-7367914988157344a.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "87db256578af",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/burse-fonduri-mutuale/fratii-paval-de-la-dedeman-au-castigat-la-bursa-140-mil-euro-in-doar-un-an-o-singura-actiune-a-adus-85-din-suma-care-este-compania-si-ce-alte-actiuni-au-in-portofoliu-23324333",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Fraţii Pavăl de la Dedeman au câştigat la bursă 140 mil. euro în doar un an. O singură acţiune a adus 85% din sumă. Care este compania şi ce alte acţiuni au în portofoliu",
+    "body_orig": "",
+    "published": "2027-01-01T17:36:41",
+    "fetched": "2027-01-01T21:58:40.830389",
+    "title_uk": "Брати Павал виграли €140 млн на біржі за рік",
+    "summary_uk": "Брати Павал, засновники Dedeman, заробили €140 млн на біржі за рік. Основна частина прибутку — €120 млн — прийшла від однієї акції. Інші активи в портфелі також демонструють позитивну динаміку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Брати Павал виграли €140 млн на біржі за рік",
+    "summary": "Брати Павал, засновники Dedeman, заробили €140 млн на біржі за рік. Основна частина прибутку — €120 млн — прийшла від однієї акції. Інші активи в портфелі також демонструють позитивну динаміку.",
+    "link": "https://www.zf.ro/burse-fonduri-mutuale/fratii-paval-de-la-dedeman-au-castigat-la-bursa-140-mil-euro-in-doar-un-an-o-singura-actiune-a-adus-85-din-suma-care-este-compania-si-ce-alte-actiuni-au-in-portofoliu-23324333",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "eec730eca0b5",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/companii/retail-agrobusiness/100-cele-mai-valoroase-companii-din-romania-2026-50-jti-romania-23318957",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "100 Cele mai valoroase companii din România 2026: 50 - JTI România",
+    "body_orig": "JTI, prima mare multinaţională din industria tutunului care a intrat pe piaţa locală, în 1994, sub numele R.J. Reynolds, îşi pregăteşte cea mai mare mutare din ultimii 30 de ani: o fabrică nouă, de 300 mil. euro, pe un teren de 70.000 de metri pătraţi la Ştefăneştii de Jos, la circa 15 kilometri de Bucureşti. Inves­ti­ţia este una dintre cele mai mari ale grupului japonez în Europa.",
+    "published": "2027-01-01T14:08:00",
+    "fetched": "2027-01-01T21:58:40.830446",
+    "title_uk": "JTI відкриває нову фабрику в Румунії за €300 млн",
+    "summary_uk": "JTI планує інвестувати €300 млн у нову фабрику в Штефанешті де Йос, на території 70 тис. м². Це найбільша інвестиція компанії в Європі за останні 30 років. Відкриття заплановане на 2026 рік.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "інвестиції",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "JTI відкриває нову фабрику в Румунії за €300 млн",
+    "summary": "JTI планує інвестувати €300 млн у нову фабрику в Штефанешті де Йос, на території 70 тис. м². Це найбільша інвестиція компанії в Європі за останні 30 років. Відкриття заплановане на 2026 рік.",
+    "link": "https://www.zf.ro/companii/retail-agrobusiness/100-cele-mai-valoroase-companii-din-romania-2026-50-jti-romania-23318957",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "fa9886eac024",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/unde-mai-are-loc-kfc-sa-se-extinda-in-romania-strategia-unui-lant-cu-peste-110-restaurante_1008007.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Unde mai are loc KFC să se extindă în România. Strategia unui lanț cu peste 110 restaurante",
+    "body_orig": "La aproape 30 de ani de la intrarea pe piața românească și cu o rețea de 113 restaurante, managementul lanțului de restaurante KFC vede în continuare oportunități de dezvoltare în marile orașe ale țării, concomitent cu o atenție tot mai mare acordată localităților mici și mijlocii. Operatorul testează însă și noi formate de restaurante, într-o perioadă în care vânzările unităților comparabile sunt în scădere, consumatorii sunt mai prudenți, iar concurența pe segmentul restaurantelor de tip fast-food se intensifică.",
+    "published": "2027-01-01T19:59:41",
+    "fetched": "2027-01-01T21:58:44.884069",
+    "title_uk": "KFC планує розширення в Румунії, зосередившись на малих містах",
+    "summary_uk": "KFC має 113 ресторанів у Румунії та продовжує розширення, зокрема в малих містах. Оператор тестує нові формати ресторанів на фоні зниження продажів у порівнянні з минулим роком. Конкуренція на ринку швидкого харчування зростає.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Розширення KFC в малих містах може вплинути на конкуренцію в сегменті швидкого харчування. Рекомендується переглянути асортимент та стратегії просування для адаптації до нових умов."
+    },
+    "tags": [
+      "ритейл",
+      "HoReCa"
+    ],
+    "impact_score": 1,
+    "category": "opportunity",
+    "title": "KFC планує розширення в Румунії, зосередившись на малих містах",
+    "summary": "KFC має 113 ресторанів у Румунії та продовжує розширення, зокрема в малих містах. Оператор тестує нові формати ресторанів на фоні зниження продажів у порівнянні з минулим роком. Конкуренція на ринку швидкого харчування зростає.",
+    "link": "https://www.economica.net/unde-mai-are-loc-kfc-sa-se-extinda-in-romania-strategia-unui-lant-cu-peste-110-restaurante_1008007.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b93007b32607",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/reguli-fara-precedent-pentru-openai-google-si-anthropic-orasul-new-york-ia-masuri-dure_1009810.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Reguli fără precedent pentru OpenAI, Google şi Anthropic. Orașul New York ia măsuri dure",
+    "body_orig": "O lege care impune unele dintre cele mai stricte norme de siguranţă în domeniul inteligenţei artificiale din Statele Unite a intrat în vigoare vineri în statul New York, obligând marii dezvoltatori de modele AI să raporteze incidentele critice de securitate în termen de 72 de ore de la descoperirea acestora, transmite CNBC.",
+    "published": "2027-01-01T18:08:08",
+    "fetched": "2027-01-01T21:58:44.884096",
+    "title_uk": "Нью-Йорк запроваджує жорсткі норми для розробників AI",
+    "summary_uk": "У Нью-Йорку набрала чинності нова законодавча ініціатива, що вимагає від великих розробників AI, таких як OpenAI, Google та Anthropic, повідомляти про критичні інциденти безпеки протягом 72 годин. Це одні з найсуворіших норм у США в цій сфері. Закон має на меті підвищення безпеки технологій штучного інтелекту.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "Нью-Йорк запроваджує жорсткі норми для розробників AI",
+    "summary": "У Нью-Йорку набрала чинності нова законодавча ініціатива, що вимагає від великих розробників AI, таких як OpenAI, Google та Anthropic, повідомляти про критичні інциденти безпеки протягом 72 годин. Це одні з найсуворіших норм у США в цій сфері. Закон має на меті підвищення безпеки технологій штучного інтелекту.",
+    "link": "https://www.economica.net/reguli-fara-precedent-pentru-openai-google-si-anthropic-orasul-new-york-ia-masuri-dure_1009810.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "df79366be9d8",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/trendy-ppc-2027-inweb-ai-max-chatgpt-ads-v71g57",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Тренди PPC на 2027 рік: AI Max дав 47% покупок в одній кампанії",
+    "body_orig": "Тренди PPC на 2027 рік визначатиме не ручне налаштування, а якість даних, які бізнес віддає алгоритмам: Google, Meta і Microsoft уже самі добирають аудиторію, призначають ставки й переписують оголошення, а реклама з’являється у відповідях ШІ-асистентів. Про це йдеться в річному&nbsp;прогнозі агенції Inweb.",
+    "published": "2027-01-01T19:04:00",
+    "fetched": "2027-01-01T21:58:32.262294",
+    "title_uk": "Тренди PPC на 2027 рік: AI Max забезпечив 47% покупок",
+    "summary_uk": "У прогнозі агенції Inweb зазначено, що майбутнє PPC залежатиме від якості даних, які бізнес надає алгоритмам. Google, Meta та Microsoft вже автоматизують вибір аудиторії, ставки та оголошення. Реклама також з'являється у відповідях ШІ-асистентів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Ці зміни в PPC можуть вплинути на стратегії реклами в ритейлі. Рекомендується адаптувати рекламні кампанії до нових алгоритмів для підвищення ефективності."
+    },
+    "tags": [
+      "ритейл",
+      "стартапи"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Тренди PPC на 2027 рік: AI Max забезпечив 47% покупок",
+    "summary": "У прогнозі агенції Inweb зазначено, що майбутнє PPC залежатиме від якості даних, які бізнес надає алгоритмам. Google, Meta та Microsoft вже автоматизують вибір аудиторії, ставки та оголошення. Реклама також з'являється у відповідях ШІ-асистентів.",
+    "link": "https://speka.ua/news/trendy-ppc-2027-inweb-ai-max-chatgpt-ads-v71g57",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6ff4db6dc5c8",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/gadgets/violet-phone-smartfon-za-99-bez-android-9gw014",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Violet Phone за $99: смартфон без Android, де застосунки створює ШІ, але дзвінків поки немає",
+    "body_orig": "Американська група Immortal Protocols випустила Violet Phone — смартфон за $99 без Android, на якому застосунки створює ШІ за описом користувача.",
+    "published": "2027-01-01T18:46:00",
+    "fetched": "2027-01-01T21:58:32.262304",
+    "title_uk": "Violet Phone: смартфон за $99 з ШІ, без Android",
+    "summary_uk": "Immortal Protocols представила Violet Phone — смартфон за $99, який не використовує Android. Застосунки на ньому створюються штучним інтелектом за описом користувача. Однак функція дзвінків поки відсутня.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Violet Phone: смартфон за $99 з ШІ, без Android",
+    "summary": "Immortal Protocols представила Violet Phone — смартфон за $99, який не використовує Android. Застосунки на ньому створюються штучним інтелектом за описом користувача. Однак функція дзвінків поки відсутня.",
+    "link": "https://speka.ua/gadgets/violet-phone-smartfon-za-99-bez-android-9gw014",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "e944622f4005",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/ai-cyberattacks-2027-critical-infrastructure-axios-9x16mw",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Велика кібератака може вдарити по економіці вже за рік: Bridgewater оцінює ризик у 33%",
+    "body_orig": "Протягом наступних 18 місяців кібератаки на бізнес та критичну інфраструктуру стануть постійними, складнішими й відчутно порушуватимуть повсякденне життя. До такого одностайного висновку дійшли понад 50 керівників уряду, технологічних компаній та експертів із кібербезпеки. Найбільший хедж-фонд світу Bridgewater Associates уже закладає у свої стратегії ймовірність економічно дестабілізуючої атаки протягом року на рівні один до трьох.",
+    "published": "2027-01-01T17:00:00",
+    "fetched": "2027-01-01T21:58:32.262346",
+    "title_uk": "Кібератаки можуть загрожувати економіці протягом року",
+    "summary_uk": "Експерти прогнозують, що кібератаки на бізнес і критичну інфраструктуру стануть частішими і складнішими. Хедж-фонд Bridgewater Associates оцінює ймовірність економічно дестабілізуючої атаки на рівні 33%. Більше 50 фахівців з урядів і технологічних компаній підтвердили цю загрозу.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Кібератаки можуть загрожувати економіці протягом року",
+    "summary": "Експерти прогнозують, що кібератаки на бізнес і критичну інфраструктуру стануть частішими і складнішими. Хедж-фонд Bridgewater Associates оцінює ймовірність економічно дестабілізуючої атаки на рівні 33%. Більше 50 фахівців з урядів і технологічних компаній підтвердили цю загрозу.",
+    "link": "https://speka.ua/news/ai-cyberattacks-2027-critical-infrastructure-axios-9x16mw",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a2ce1bd97701",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/artificial-intelligence/oracle-broadcom-kredyt-chipy-openai-jalapeno-9ezn11",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Oracle позичить до $15,7 млрд у Broadcom на чипи OpenAI Jalapeño: що відомо",
+    "body_orig": "Oracle, за даними The Information, домовилася позичити в Broadcom майже $16 млрд, щоб купувати ШІ-чипи Jalapeño. Цей чип OpenAI розробила разом із самою Broadcom.",
+    "published": "2027-01-01T16:29:00",
+    "fetched": "2027-01-01T21:58:32.262362",
+    "title_uk": "Oracle позичить $16 млрд у Broadcom для купівлі чипів Jalapeño",
+    "summary_uk": "Oracle планує позичити майже $16 млрд у Broadcom для закупівлі чипів Jalapeño, розроблених у співпраці з OpenAI. Це рішення дозволить Oracle зміцнити свої позиції на ринку штучного інтелекту. Очікується, що угода вплине на розвиток технологій у цій сфері.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "стартапи"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Oracle позичить $16 млрд у Broadcom для купівлі чипів Jalapeño",
+    "summary": "Oracle планує позичити майже $16 млрд у Broadcom для закупівлі чипів Jalapeño, розроблених у співпраці з OpenAI. Це рішення дозволить Oracle зміцнити свої позиції на ринку штучного інтелекту. Очікується, що угода вплине на розвиток технологій у цій сфері.",
+    "link": "https://speka.ua/artificial-intelligence/oracle-broadcom-kredyt-chipy-openai-jalapeno-9ezn11",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
