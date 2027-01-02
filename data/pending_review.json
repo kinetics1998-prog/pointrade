@@ -653676,5 +653676,686 @@
     "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
     "editor_flag": "ai_flagged",
     "editor_status": "pending"
+  },
+  {
+    "id": "e846d4b9c154",
+    "source": "Bankier — wiadomości",
+    "source_url": "https://www.bankier.pl/wiadomosc/iran-grozi-blokada-zatoki-perskiej-odwet-wywolal-wzrost-cen-ropy-o-7-procent-9245018.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Iran grozi blokadą Zatoki Perskiej. Odwet wywołał wzrost cen ropy o 7 procent",
+    "body_orig": "Analitycy prognozują, że ceny ropy mogą ponownie przekroczyć poziom 100 dolarów za baryłkę w związku z nowymi amerykańskimi uderzeniami na Iran. Surowiec drożał już w czwartek, po tym jak \"The New York Times\" poinformował, że prezydent Donald Trump rozważa nową falę dużych uderzeń na Iran.",
+    "published": "2027-01-02T11:51:00",
+    "fetched": "2027-01-02T20:31:07.179845",
+    "title_uk": "Іран погрожує блокадою Перської затоки, ціни на нафту зросли на 7%",
+    "summary_uk": "Ціни на нафту зросли на 7% через нові американські удари по Ірану. Аналітики прогнозують, що вартість може перевищити $100 за барель. Це сталося після повідомлень про можливі нові військові дії з боку США.",
+    "what_it_means": {
+      "ua_importer": "Зростання цін на нафту вплине на вартість імпортованих товарів, особливо енергетичних. Імпортерам варто переглянути свої ціни.",
+      "pl_distributor": "Зростання цін на нафту може призвести до підвищення витрат на логістику. Розгляньте можливість перегляду цін на продукцію.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "ціни-сировина",
+      "логістика",
+      "імпорт"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Іран погрожує блокадою Перської затоки, ціни на нафту зросли на 7%",
+    "summary": "Ціни на нафту зросли на 7% через нові американські удари по Ірану. Аналітики прогнозують, що вартість може перевищити $100 за барель. Це сталося після повідомлень про можливі нові військові дії з боку США.",
+    "link": "https://www.bankier.pl/wiadomosc/iran-grozi-blokada-zatoki-perskiej-odwet-wywolal-wzrost-cen-ropy-o-7-procent-9245018.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "dcf37e7f6206",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/gospodarka/polski-biznes-odwazniej-przejmuje-za-granica-prezes-citi-handlowego-o-ekspansji/8j9wp16",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Eksport to za mało. Dlaczego 2027 r. może być przełomowy dla polskich firm? [FELIETON]",
+    "body_orig": "Prawdziwa rewolucja dokonuje się jednak głębiej: nie w samych wolumenach handlu, lecz w strategiach zarządów. Polski biznes przestał zadowalać się rolą dostawcy i coraz śmielej przejmuje zagraniczne aktywa. Budowa pozycji globalnego właściciela wymaga czasu, kapitału i determinacji. Polski biznes jest na ten krok w pełni gotowy — pisze Elżbieta Czetwertyńska, prezeska Citi Handlowego, w felietonie dla Business Insidera.",
+    "published": "2027-01-02T14:18:00",
+    "fetched": "2027-01-02T20:31:08.576626",
+    "title_uk": "Польські компанії активно інвестують за кордоном",
+    "summary_uk": "Польський бізнес переходить від ролі постачальника до глобального власника активів. Це вимагає часу, капіталу та рішучості. Експерти вважають, що 2027 рік може стати переломним моментом для польських компаній.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Польські компанії активно інвестують за кордоном",
+    "summary": "Польський бізнес переходить від ролі постачальника до глобального власника активів. Це вимагає часу, капіталу та рішучості. Експерти вважають, що 2027 рік може стати переломним моментом для польських компаній.",
+    "link": "https://businessinsider.com.pl/gospodarka/polski-biznes-odwazniej-przejmuje-za-granica-prezes-citi-handlowego-o-ekspansji/8j9wp16",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b5bfd244fac2",
+    "source": "Business Insider Polska",
+    "source_url": "https://businessinsider.com.pl/biznes/ropa-drozeje-po-nalotach-usa-i-izraela-na-iran-kierowcy-musza-przygotowac-sie-na/0jtlxem",
+    "market": "pl",
+    "source_lang": "pl",
+    "niche": "general",
+    "title_orig": "Ropa naftowa może podrożeć do ponad 100 dol. za baryłkę. Tak urosłyby ceny paliw",
+    "body_orig": "Po ponownych atakach na Iran analitycy prognozują, że ceny ropy mogą znów przekroczyć 100 dol. za baryłkę. To kiepskie wieści dla kierowców, którzy widząc spadki cen jesienią, liczyli na ulgę w 2027 r. Ograniczony program CPN tylko częściowo złagodził w styczniu skutki wzrostu cen ropy, a dodatkowym problemem jest słabszy złoty.",
+    "published": "2027-01-02T14:05:55",
+    "fetched": "2027-01-02T20:31:08.576632",
+    "title_uk": "Ціни на нафту можуть перевищити $100 за барель",
+    "summary_uk": "Аналіз показує, що через нові атаки на Іран ціни на нафту можуть знову перевищити $100 за барель. Це негативно вплине на водіїв, які сподівалися на зниження цін. Слабкий злотий також ускладнює ситуацію.",
+    "what_it_means": {
+      "ua_importer": "Зростання цін на нафту може призвести до підвищення вартості імпортних товарів, особливо паливозалежних. Рекомендується переглянути ціни на продукцію.",
+      "pl_distributor": "Зростання цін на нафту вплине на витрати на логістику. Дистриб'юторам слід підготуватися до можливого підвищення цін на паливо.",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Зростання цін на нафту може вплинути на витрати на транспортування товарів. Рекомендується врахувати це при плануванні бюджетів на Q1 2027."
+    },
+    "tags": [
+      "ціни-сировина",
+      "логістика",
+      "FMCG"
+    ],
+    "impact_score": 2,
+    "category": "market-data",
+    "title": "Ціни на нафту можуть перевищити $100 за барель",
+    "summary": "Аналіз показує, що через нові атаки на Іран ціни на нафту можуть знову перевищити $100 за барель. Це негативно вплине на водіїв, які сподівалися на зниження цін. Слабкий злотий також ускладнює ситуацію.",
+    "link": "https://businessinsider.com.pl/biznes/ropa-drozeje-po-nalotach-usa-i-izraela-na-iran-kierowcy-musza-przygotowac-sie-na/0jtlxem",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 6,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "7fa0e9da7eed",
+    "source": "Anadolu Ajansı TR",
+    "source_url": "https://www.aa.com.tr/tr/ekonomi/teslanin-arac-teslimatlari-2026da-rekor-seviyeye-ulasti/4180490",
+    "market": "tr",
+    "source_lang": "tr",
+    "niche": "general",
+    "title_orig": "Tesla'nın araç teslimatları 2026'da rekor seviyeye ulaştı",
+    "body_orig": "ABD'li elektrikli araç üreticisi Tesla'nın 2026'da gerçekleştirdiği araç teslimatları 1 milyon 835 bin 718'e çıkarak tüm zamanların en yüksek seviyesine ulaştı.",
+    "published": "2027-01-02T15:55:59",
+    "fetched": "2027-01-02T20:31:19.759963",
+    "title_uk": "Tesla досягла рекорду з доставки автомобілів у 2026 році",
+    "summary_uk": "Tesla доставила 1.84 млн автомобілів у 2026 році, що є найвищим показником за всю історію компанії. Це свідчить про зростання попиту на електромобілі. Компанія продовжує розширювати виробництво та покращувати логістику.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Зростання попиту на електромобілі може відкрити нові можливості для турецьких виробників, які планують вихід на ринок електротранспорту.",
+      "category_manager": "Зростання поставок Tesla може вплинути на конкурентне середовище в сегменті електромобілів. Рекомендується переглянути асортимент та стратегії продажів у відповідь на нові тренди."
+    },
+    "tags": [
+      "виробництво",
+      "логістика",
+      "інвестиції"
+    ],
+    "impact_score": 1,
+    "category": "market-data",
+    "title": "Tesla досягла рекорду з доставки автомобілів у 2026 році",
+    "summary": "Tesla доставила 1.84 млн автомобілів у 2026 році, що є найвищим показником за всю історію компанії. Це свідчить про зростання попиту на електромобілі. Компанія продовжує розширювати виробництво та покращувати логістику.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/teslanin-arac-teslimatlari-2026da-rekor-seviyeye-ulasti/4180490",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "384c010af502",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/business-international/petrolul-se-pregateste-sa-sara-de-100-de-dolari-pe-baril-dupa-atacurile-asupra-iranului-analistii-avertizeaza-asupra-unui-nou-soc-energetic-global-23325693",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Petrolul se pregăteşte să sară de 100 de dolari pe baril după atacurile asupra Iranului. Analiştii avertizează asupra unui nou şoc energetic global",
+    "body_orig": "",
+    "published": "2027-01-02T19:51:30",
+    "fetched": "2027-01-02T20:31:21.647911",
+    "title_uk": "Ціни на нафту можуть перевищити 100 доларів за барель через події в Ірані",
+    "summary_uk": "Аналітики прогнозують, що ціни на нафту можуть перевищити $100 за барель через напади в Ірані. Це може призвести до нового глобального енергетичного шоку. Ринок вже реагує на ці події, що викликає занепокоєння серед споживачів.",
+    "what_it_means": {
+      "ua_importer": "Зростання цін на нафту вплине на вартість імпортованих товарів, особливо енергетичних. Імпортерам слід переглянути ціни на продукцію.",
+      "pl_distributor": "Польські дистриб'ютори можуть зіштовхнутися з підвищенням витрат на логістику та транспортування. Рекомендується переглянути контракти з постачальниками.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Зростання цін на нафту може призвести до підвищення витрат на транспортування товарів. Це варто врахувати при плануванні цінової політики."
+    },
+    "tags": [
+      "ціни-сировина",
+      "логістика",
+      "FMCG"
+    ],
+    "impact_score": 2,
+    "category": "warning",
+    "title": "Ціни на нафту можуть перевищити 100 доларів за барель через події в Ірані",
+    "summary": "Аналітики прогнозують, що ціни на нафту можуть перевищити $100 за барель через напади в Ірані. Це може призвести до нового глобального енергетичного шоку. Ринок вже реагує на ці події, що викликає занепокоєння серед споживачів.",
+    "link": "https://www.zf.ro/business-international/petrolul-se-pregateste-sa-sara-de-100-de-dolari-pe-baril-dupa-atacurile-asupra-iranului-analistii-avertizeaza-asupra-unui-nou-soc-energetic-global-23325693",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 6,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "603333d9c51e",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/eveniment/posta-romana-a-schimbat-tarifele-cat-costa-sa-trimiti-o-scrisoare-in-2027-23325674",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Poşta Română a schimbat tarifele. Cât costă să trimiţi o scrisoare în 2027",
+    "body_orig": "Românii care trimit scrisori şi colete prin Poşta Română trebuie să scoată mai mulţi bani din buzunar în 2027. Compania a modificat tarifele începând cu 1 ianuarie, dar şi modul în care sunt calculate costurile expedierilor.",
+    "published": "2027-01-02T19:13:20",
+    "fetched": "2027-01-02T20:31:21.647925",
+    "title_uk": "Poşta Română підвищує тарифи на відправлення з 1 січня 2027",
+    "summary_uk": "Poşta Română змінила тарифи на відправлення листів та посилок, які вступили в силу з 1 січня 2027. Вартість послуг зросла, а також змінився підрахунок витрат на експедицію. Це вплине на всіх, хто користується послугами компанії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "логістика",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Poşta Română підвищує тарифи на відправлення з 1 січня 2027",
+    "summary": "Poşta Română змінила тарифи на відправлення листів та посилок, які вступили в силу з 1 січня 2027. Вартість послуг зросла, а також змінився підрахунок витрат на експедицію. Це вплине на всіх, хто користується послугами компанії.",
+    "link": "https://www.zf.ro/eveniment/posta-romana-a-schimbat-tarifele-cat-costa-sa-trimiti-o-scrisoare-in-2027-23325674",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "1a6dc2fee8e9",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/business-international/va-plangeti-ca-sunt-mari-dobanzile-ipotecare-din-romania-stati-sa-vedeti-unde-au-ajuns-dobanzile-ipotecare-din-sua-vanzarile-de-locuinte-au-cazut-la-minimul-ultimilor-16-ani-23323814",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Vă plângeţi ca sunt mari dobânzile ipotecare din România? Staţi să vedeţi unde au ajuns dobânzile ipotecare din SUA. Vânzările de locuinţe au căzut la minimul ultimilor 16 ani",
+    "body_orig": "",
+    "published": "2027-01-02T19:01:00",
+    "fetched": "2027-01-02T20:31:21.647934",
+    "title_uk": "Іпотечні ставки в США досягли рекорду, продажі житла впали",
+    "summary_uk": "В США іпотечні ставки досягли найвищого рівня за 16 років, що призвело до падіння продажів житла. Вартість іпотечних кредитів зросла до 7%, що негативно вплинуло на ринок. Це викликало занепокоєння серед покупців та інвесторів.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ринок",
+      "ціни-сировина"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Іпотечні ставки в США досягли рекорду, продажі житла впали",
+    "summary": "В США іпотечні ставки досягли найвищого рівня за 16 років, що призвело до падіння продажів житла. Вартість іпотечних кредитів зросла до 7%, що негативно вплинуло на ринок. Це викликало занепокоєння серед покупців та інвесторів.",
+    "link": "https://www.zf.ro/business-international/va-plangeti-ca-sunt-mari-dobanzile-ipotecare-din-romania-stati-sa-vedeti-unde-au-ajuns-dobanzile-ipotecare-din-sua-vanzarile-de-locuinte-au-cazut-la-minimul-ultimilor-16-ani-23323814",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "d3b0d0d9052c",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/banci-si-asigurari/planurile-raiffeisen-romania-dupa-preluarea-garanti-bbva-michael-h-llerer-ceo-acum-ne-vom-concentra-integrare-avem-trei-segmente-unde-vrem-crestem-retail-intreprinderi-mici-mijlocii-clienti-23325415",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Care sunt planurile Raiffeisen pentru România după preluarea Garanti BBVA? Michael Höllerer, CEO: Acum ne vom concentra pe integrare şi avem trei segmente unde vrem să creştem - retail, întreprinderi mici şi mijlocii şi clienţi corporativi",
+    "body_orig": "",
+    "published": "2027-01-02T18:01:00",
+    "fetched": "2027-01-02T20:31:21.647956",
+    "title_uk": "Raiffeisen планує зростання в Румунії після купівлі Garanti BBVA",
+    "summary_uk": "Raiffeisen зосередиться на інтеграції Garanti BBVA та розвитку в трьох сегментах: роздрібній торгівлі, малому та середньому бізнесі, а також корпоративних клієнтах. CEO Michael Höllerer зазначив, що це стратегічний крок для зміцнення позицій на ринку Румунії.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "інвестиції",
+      "ритейл"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Raiffeisen планує зростання в Румунії після купівлі Garanti BBVA",
+    "summary": "Raiffeisen зосередиться на інтеграції Garanti BBVA та розвитку в трьох сегментах: роздрібній торгівлі, малому та середньому бізнесі, а також корпоративних клієнтах. CEO Michael Höllerer зазначив, що це стратегічний крок для зміцнення позицій на ринку Румунії.",
+    "link": "https://www.zf.ro/banci-si-asigurari/planurile-raiffeisen-romania-dupa-preluarea-garanti-bbva-michael-h-llerer-ceo-acum-ne-vom-concentra-integrare-avem-trei-segmente-unde-vrem-crestem-retail-intreprinderi-mici-mijlocii-clienti-23325415",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "a012810effa8",
+    "source": "Ziarul Financiar",
+    "source_url": "https://www.zf.ro/business-international/incident-de-confidentialitate-la-anthropic-datele-oamenilor-trimise-din-greseala-unei-alte-companii-23325598",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Incident de confidenţialitate la Anthropic.Datele oamenilor, trimise din greşeală unei alte companii",
+    "body_orig": "Anthropic, compania care dezvoltă asistentul de inteligenţă artificială Claude, a recunoscut că a transmis din greşeală unei firme externe informaţii despre conversaţiile şi proiectele utilizatorilor. În anumite cazuri, au fost partajate şi date privind localizarea dispozitivelor mobile.",
+    "published": "2027-01-02T17:35:00",
+    "fetched": "2027-01-02T20:31:21.647969",
+    "title_uk": "Anthropic випадково передала дані користувачів сторонній компанії",
+    "summary_uk": "Компанія Anthropic визнала, що випадково передала сторонній фірмі дані про розмови та проекти користувачів. У деяких випадках були також розкриті дані про місцезнаходження мобільних пристроїв. Інцидент викликав занепокоєння щодо конфіденційності даних.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Anthropic випадково передала дані користувачів сторонній компанії",
+    "summary": "Компанія Anthropic визнала, що випадково передала сторонній фірмі дані про розмови та проекти користувачів. У деяких випадках були також розкриті дані про місцезнаходження мобільних пристроїв. Інцидент викликав занепокоєння щодо конфіденційності даних.",
+    "link": "https://www.zf.ro/business-international/incident-de-confidentialitate-la-anthropic-datele-oamenilor-trimise-din-greseala-unei-alte-companii-23325598",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "c514108e647a",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/planul-de-produs-dacia-pana-in-2028-facelift-pentru-duster-sandero-electric_1009632.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Planul de produs Dacia până în 2028: facelift pentru Duster, Sandero electric",
+    "body_orig": "În fața ofensivei producătorilor auto din China pe piața europeană și a scăderii vânzărilor, Dacia își recalibrează investițiile și politica de prețuri pentru perioada 2027 – 2028, combinând disciplină financiară cu extinderea ofertei electrice și hibride. Totodată, sunt pregătite să apară noi versiuni ale modelelor deja existente.",
+    "published": "2027-01-02T19:15:52",
+    "fetched": "2027-01-02T20:31:23.991776",
+    "title_uk": "Dacia планує оновлення моделей до 2028 року",
+    "summary_uk": "Dacia адаптує свої інвестиції та цінову політику на 2027-2028 роки. Компанія планує випустити нові версії Duster та Sandero, зокрема електричну версію Sandero. Це відповідь на зростаючу конкуренцію з боку китайських виробників в Європі.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "виробництво",
+      "інвестиції"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Dacia планує оновлення моделей до 2028 року",
+    "summary": "Dacia адаптує свої інвестиції та цінову політику на 2027-2028 роки. Компанія планує випустити нові версії Duster та Sandero, зокрема електричну версію Sandero. Це відповідь на зростаючу конкуренцію з боку китайських виробників в Європі.",
+    "link": "https://www.economica.net/planul-de-produs-dacia-pana-in-2028-facelift-pentru-duster-sandero-electric_1009632.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "ebfb11168908",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/hidroelectrica-mentine-preturile-mici-din-ofertele-de-energie-pentru-casnici-si-in-ianuarie-2027_1009976.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Hidroelectrica menține prețurile mici din ofertele de energie pentru casnici și în ianuarie 2027. Cât costă acum curentul electric",
+    "body_orig": "Hidroelectrica, cel mai mare producător de energie electrică din România, și care a ajuns și cel mai mare furnizor de pe piața concurențială, menține prețul din oferta pentru clienții noi la același preț în luna ianuarie 2027, potrivit datelor de pe site-ul companiei.",
+    "published": "2027-01-02T18:43:18",
+    "fetched": "2027-01-02T20:31:23.991790",
+    "title_uk": "Hidroelectrica зберігає низькі ціни на електроенергію до січня 2027",
+    "summary_uk": "Hidroelectrica, найбільший виробник електроенергії в Румунії, зберігає ціни для нових клієнтів на рівні січня 2027. Це рішення підтверджує стабільність цін на електроенергію для домогосподарств. Компанія стала також найбільшим постачальником на конкурентному ринку.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Це може вплинути на плани закупівель електроенергії для рітейлерів, оскільки стабільні ціни можуть зменшити витрати на комунальні послуги."
+    },
+    "tags": [
+      "ціни-сировина",
+      "виробництво"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Hidroelectrica зберігає низькі ціни на електроенергію до січня 2027",
+    "summary": "Hidroelectrica, найбільший виробник електроенергії в Румунії, зберігає ціни для нових клієнтів на рівні січня 2027. Це рішення підтверджує стабільність цін на електроенергію для домогосподарств. Компанія стала також найбільшим постачальником на конкурентному ринку.",
+    "link": "https://www.economica.net/hidroelectrica-mentine-preturile-mici-din-ofertele-de-energie-pentru-casnici-si-in-ianuarie-2027_1009976.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "606507eabd27",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/noi-scumpiri-la-benzina-si-motorina-la-inceput-de-2027-petrolul-ar-putea-sari-de-100-de-dolari-pe-baril-iar-scenariul-pesimist-indica-130-de-dolari-ce-ii-asteapta-pe-soferii-romani_1009970.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Noi scumpiri la benzină și motorină  la început de 2027? Petrolul ar putea sări de 100 de dolari pe baril, iar scenariul pesimist indică 130 de dolari. Ce îi așteaptă pe șoferii români",
+    "body_orig": "Românii riscă să plătească din nou mai mult pentru benzină și motorină, după reluarea atacurilor Statelor Unite și Israelului asupra Iranului. Analiștii internaționali avertizează că petrolul ar putea depăși rapid pragul de 100 de dolari pe baril, iar o escaladare a conflictului din Orientul Mijlociu ar putea împinge cotațiile chiar către 130 de dolari. Veștile proaste vin într-un moment în care motorina s-a scumpit deja în România, chiar din prima zi a anului, ca urmare a modificării accizei.",
+    "published": "2027-01-02T18:25:24",
+    "fetched": "2027-01-02T20:31:23.991798",
+    "title_uk": "Румунів чекають нові підвищення цін на бензин і дизель",
+    "summary_uk": "Ціни на бензин і дизель в Румунії можуть знову зрости через атаки США та Ізраїлю на Іран. Аналітики прогнозують, що вартість нафти може перевищити $100 за барель, а в разі ескалації конфлікту — досягти $130. Це відбувається на фоні вже існуючого підвищення цін на дизель з початку року через зміну акцизу.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "Підвищення цін на нафту може вплинути на вартість логістики та закупівель в ритейлі. Рекомендується переглянути плани на Q1 2027."
+    },
+    "tags": [
+      "ціни-сировина",
+      "логістика"
+    ],
+    "impact_score": 1,
+    "category": "warning",
+    "title": "Румунів чекають нові підвищення цін на бензин і дизель",
+    "summary": "Ціни на бензин і дизель в Румунії можуть знову зрости через атаки США та Ізраїлю на Іран. Аналітики прогнозують, що вартість нафти може перевищити $100 за барель, а в разі ескалації конфлікту — досягти $130. Це відбувається на фоні вже існуючого підвищення цін на дизель з початку року через зміну акцизу.",
+    "link": "https://www.economica.net/noi-scumpiri-la-benzina-si-motorina-la-inceput-de-2027-petrolul-ar-putea-sari-de-100-de-dolari-pe-baril-iar-scenariul-pesimist-indica-130-de-dolari-ce-ii-asteapta-pe-soferii-romani_1009970.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "6837c04399d9",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/romania-iese-in-evidenta-intr-un-clasament-al-bancii-mondiale-suntem-primii-in-ue-si-locul-8-in-lume-la-plata-in-numerar-a-coletelor-online_1009048.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "România iese în evidență într-un clasament al Băncii Mondiale. Suntem primii în UE și locul 8 în lume la plata în numerar a coletelor online",
+    "body_orig": "Comerțul electronic câștigă teren în România, unde numărul cumpărătorilor online a depășit nouă milioane în 2026, însă digitalizarea cumpărăturilor nu este însoțită în aceeași măsură de digitalizarea plăților. România ocupă locul al optulea la nivel mondial și prima poziție în rândul statelor membre ale Uniunii Europene incluse într-un clasament privind utilizarea numerarului pentru achitarea comenzilor online, realizat de Visual Capitalist pe baza datelor Băncii Mondiale.",
+    "published": "2027-01-02T17:12:41",
+    "fetched": "2027-01-02T20:31:23.991813",
+    "title_uk": "Румунія лідирує в ЄС за використанням готівки для онлайн-покупок",
+    "summary_uk": "Румунія займає перше місце в ЄС та восьме у світі за використанням готівки для оплати онлайн-замовлень. Кількість онлайн-покупців у країні перевищила дев'ять мільйонів у 2026 році. Це свідчить про повільну цифровізацію платіжних систем у порівнянні з ростом електронної комерції.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "ритейл",
+      "FMCG"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "Румунія лідирує в ЄС за використанням готівки для онлайн-покупок",
+    "summary": "Румунія займає перше місце в ЄС та восьме у світі за використанням готівки для оплати онлайн-замовлень. Кількість онлайн-покупців у країні перевищила дев'ять мільйонів у 2026 році. Це свідчить про повільну цифровізацію платіжних систем у порівнянні з ростом електронної комерції.",
+    "link": "https://www.economica.net/romania-iese-in-evidenta-intr-un-clasament-al-bancii-mondiale-suntem-primii-in-ue-si-locul-8-in-lume-la-plata-in-numerar-a-coletelor-online_1009048.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "8d61e358b260",
+    "source": "Economica.net",
+    "source_url": "https://www.economica.net/noile-atacuri-asupra-iranului-paralizeaza-activitatea-energetica-in-toata-zona-golfului-persic-urmeaza-o-noua-criza-globala_1009966.html",
+    "market": "ro",
+    "source_lang": "ro",
+    "niche": "general",
+    "title_orig": "Noile atacuri asupra Iranului paralizează activitatea energetică în toată zona Golfului Persic. Urmează o nouă criză globală?",
+    "body_orig": "Operațiunile de export de petrol și gaze din Orientul Mijlociu se confruntă cu noi perturbări pe măsură ce războiul dintre SUA și Israel, pe de o parte, și Iran, pe de cealaltă parte, escaladează, provocând închideri de urgență ale porturilor, evacuări ale petrolierelor și opriri ale producției în mai multe țări, scrie Oil Price.",
+    "published": "2027-01-02T17:12:12",
+    "fetched": "2027-01-02T20:31:23.991821",
+    "title_uk": "Ескалація конфлікту в Ірані вплине на енергетичний ринок",
+    "summary_uk": "Конфлікт між США, Ізраїлем та Іраном призвів до зупинок експорту нафти та газу в регіоні. Відзначено закриття портів та евакуацію танкерів, що може спричинити нову глобальну кризу. Виробництво зупинено в кількох країнах Близького Сходу.",
+    "what_it_means": {
+      "ua_importer": "Не впливає.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Не впливає."
+    },
+    "tags": [
+      "експорт",
+      "логістика"
+    ],
+    "impact_score": 0,
+    "category": "news",
+    "title": "Ескалація конфлікту в Ірані вплине на енергетичний ринок",
+    "summary": "Конфлікт між США, Ізраїлем та Іраном призвів до зупинок експорту нафти та газу в регіоні. Відзначено закриття портів та евакуацію танкерів, що може спричинити нову глобальну кризу. Виробництво зупинено в кількох країнах Близького Сходу.",
+    "link": "https://www.economica.net/noile-atacuri-asupra-iranului-paralizeaza-activitatea-energetica-in-toata-zona-golfului-persic-urmeaza-o-noua-criza-globala_1009966.html",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "2f43c5c5a000",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/news/bronyuvannia-zaporizka-oblast-kvoty-2027-9q4nl2",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Бронювання працівників в прифронтових регіонах змінять: хто зможе отримати квоту 95%",
+    "body_orig": "Бронювання працівників в прифронтових регіонах змінюється з 1 січня 2027 року: квоту для критично важливих підприємств автоматично встановлять на рівні 75% військовозобов’язаних. Компанії зможуть просити про збільшення до 95%, пише Kadroland.",
+    "published": "2027-01-02T16:04:00",
+    "fetched": "2027-01-02T20:31:13.386594",
+    "title_uk": "Зміни в бронюванні працівників в прифронтових регіонах з 2027",
+    "summary_uk": "З 1 січня 2027 року квота для критично важливих підприємств становитиме 75% військовозобов’язаних. Компанії зможуть просити про збільшення квоти до 95%. Це рішення вплине на кадрову політику підприємств у прифронтових регіонах.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "регуляція"
+    ],
+    "impact_score": 0,
+    "category": "regulation",
+    "title": "Зміни в бронюванні працівників в прифронтових регіонах з 2027",
+    "summary": "З 1 січня 2027 року квота для критично важливих підприємств становитиме 75% військовозобов’язаних. Компанії зможуть просити про збільшення квоти до 95%. Це рішення вплине на кадрову політику підприємств у прифронтових регіонах.",
+    "link": "https://speka.ua/news/bronyuvannia-zaporizka-oblast-kvoty-2027-9q4nl2",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "91a01319aa2a",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/nova-posta-pidnyala-tarifi-z-1-sicnya-skilki-dovedetsya-doplatiti-za-posilku-9w7x24",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "Нова пошта підняла тарифи з 1 січня: скільки доведеться доплатити за посилку",
+    "body_orig": "Нова пошта з 1 січня 2027 року підняла комісію за оголошену цінність посилок і документів із 0,5% до 0,75%. Сама доставка документів і посилок не подорожчала, але дорожчими стали вантажі понад 30 кг, палети, шини й частина пакування.",
+    "published": "2027-01-02T13:14:00",
+    "fetched": "2027-01-02T20:31:13.386621",
+    "title_uk": "Нова пошта підвищила тарифи на оголошену цінність посилок",
+    "summary_uk": "З 1 січня 2027 року Нова пошта підвищила комісію за оголошену цінність з 0,5% до 0,75%. Доставка документів і посилок залишилася без змін, але зросли тарифи на вантажі понад 30 кг, палети, шини та частину пакування.",
+    "what_it_means": {
+      "ua_importer": "Зростання комісії може вплинути на вартість імпортних товарів, що потребують оголошеної цінності. Імпортерам варто переглянути ціни на продукцію.",
+      "pl_distributor": "Не впливає.",
+      "tr_manufacturer": "Не впливає.",
+      "category_manager": "Підвищення комісії може вплинути на формування цін на товари, що потребують оголошеної цінності. Рекомендується переглянути цінову політику для таких товарів."
+    },
+    "tags": [
+      "логістика",
+      "ціни-сировина",
+      "дистрибуція"
+    ],
+    "impact_score": 1,
+    "category": "news",
+    "title": "Нова пошта підвищила тарифи на оголошену цінність посилок",
+    "summary": "З 1 січня 2027 року Нова пошта підвищила комісію за оголошену цінність з 0,5% до 0,75%. Доставка документів і посилок залишилася без змін, але зросли тарифи на вантажі понад 30 кг, палети, шини та частину пакування.",
+    "link": "https://speka.ua/business/nova-posta-pidnyala-tarifi-z-1-sicnya-skilki-dovedetsya-doplatiti-za-posilku-9w7x24",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 5,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
+  },
+  {
+    "id": "b062fdedfc45",
+    "source": "SPEKA",
+    "source_url": "https://speka.ua/business/it-eksport-prosiv-do-minimumu-iz-sicnya-ci-zakrila-galuz-2026-rik-u-plyusi-p23ynr",
+    "market": "ua",
+    "source_lang": "uk",
+    "niche": "tech",
+    "title_orig": "ІТ-експорт просів до мінімуму із січня: чи закрила галузь 2026 рік у плюсі",
+    "body_orig": "ІТ-експорт України в листопаді 2026 року становив $527 млн. Це на $33 млн, або 5,9%, менше, ніж у жовтні, і найнижчий місячний показник із січня 2026 року.",
+    "published": "2027-01-02T12:14:00",
+    "fetched": "2027-01-02T20:31:13.386629",
+    "title_uk": "ІТ-експорт України знизився до мінімуму з початку року",
+    "summary_uk": "У листопаді 2026 року ІТ-експорт України склав $527 млн, що на $33 млн, або 6%, менше, ніж у жовтні. Це найнижчий показник з січня 2026 року. Ситуація свідчить про зменшення активності в галузі.",
+    "what_it_means": {
+      "ua_importer": "не впливає",
+      "pl_distributor": "не впливає",
+      "tr_manufacturer": "не впливає",
+      "category_manager": "не впливає"
+    },
+    "tags": [
+      "експорт"
+    ],
+    "impact_score": 0,
+    "category": "market-data",
+    "title": "ІТ-експорт України знизився до мінімуму з початку року",
+    "summary": "У листопаді 2026 року ІТ-експорт України склав $527 млн, що на $33 млн, або 6%, менше, ніж у жовтні. Це найнижчий показник з січня 2026 року. Ситуація свідчить про зменшення активності в галузі.",
+    "link": "https://speka.ua/business/it-eksport-prosiv-do-minimumu-iz-sicnya-ci-zakrila-galuz-2026-rik-u-plyusi-p23ynr",
+    "validator_score": 7,
+    "validator_flags": [
+      "validator_error"
+    ],
+    "validator_suggestions": "validator виключення: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "validator_verdict": "review",
+    "editor_decision": "to_human_review",
+    "editor_priority": 4,
+    "editor_reasoning": "AI-редактор: QA=7/10 — потрібна перевірка",
+    "editor_flag": "ai_flagged",
+    "editor_status": "pending"
   }
 ]
